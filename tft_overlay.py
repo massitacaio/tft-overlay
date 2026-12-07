@@ -501,8 +501,9 @@ class Overlay:
         for i, c in enumerate(comps):
             sel = i == self.comp_idx
             carry = next((ch["nome"] for ch in c.get("campeoes", []) if ch.get("carry")), "")
-            short = c.get("nome", "").split(" ")[0]
-            b = self.chip(bar, short, "campeoes", carry, 20, 7, 50,
+            short = c.get("curto") or c.get("nome", "").split(" ")[0]
+            wpx = max(38, (WIDTH - 30) // len(comps) - 4)
+            b = self.chip(bar, short, "campeoes", carry, 20, 6, wpx,
                           bg=ACC if sel else BG2, fg=BG if sel else SOFT,
                           font=(FONT, 7, "bold"), compound_side="top", pady=2, cursor="hand2")
             b.pack(side="left", padx=1, expand=True, fill="x")
@@ -545,6 +546,16 @@ class Overlay:
         if not c:
             self.label("Nenhuma comp no comps.json.", fg=DIM)
             return
+        if c.get("experimental"):
+            box = tk.Frame(self.body, bg="#2b2140", padx=6, pady=4)
+            box.pack(fill="x", pady=(2, 4))
+            tk.Label(box, text="🧪 EXPERIMENTAL: comp criada pela análise da IA", bg="#2b2140", fg=ACC,
+                     font=(FONT, 8, "bold"), anchor="w").pack(fill="x")
+            tk.Label(box, text=c.get("analise", ""), bg="#2b2140", fg=SOFT, font=(FONT, 7),
+                     anchor="w", justify="left", wraplength=WIDTH - 40).pack(fill="x", pady=(2, 0))
+            if c.get("ganhar_lobby"):
+                tk.Label(box, text="🏆 " + c["ganhar_lobby"], bg="#2b2140", fg=GOLD, font=(FONT, 7, "bold"),
+                         anchor="w", justify="left", wraplength=WIDTH - 40).pack(fill="x", pady=(3, 0))
         if c.get("plano"):
             self.label(c["plano"], fg=DIM, size=8)
         niveis = c.get("niveis", {})

@@ -2427,6 +2427,419 @@
     ]
    },
    "dica_posicao": "Jinx no canto de trás com Shyvana na frente dela. A Mel fica perto pra ajudar no dano."
+  },
+  {
+   "nome": "Coreógrafo 5 (IA)  [experimental]",
+   "experimental": true,
+   "analise": "Comp montada pelo Claude a partir dos dados do patch 19.1 (SeeMeta): força média de cada unidade + sinergias ativas, com frente e carries suficientes. Ela não está entre as comps dos sites. Garen é a unidade de custo 4 mais forte do patch e aqui o Coreógrafo chega a 5 (as comps conhecidas usam 3-4). Ainda não foi testada em partidas: é uma aposta.",
+   "ganhar_lobby": "Pra ganhar o lobby: Ahri e Garen 2★ com os 3 itens certos, Nidalee no nível 8 e Leona no 9. Ahri 3★ é o teto da comp.",
+   "plano": "Começa de Hyperpop (o time mais forte do early) e vira Coreógrafo. Nível 6 no 3-2, 7 no 4-1 (Coreógrafo 5 já ativa), 8 no 4-2 e rola pra Ahri e Garen 2★.",
+   "campeoes": [
+    {
+     "nome": "Ahri",
+     "carry": true,
+     "itens": [
+      "Lança de Shojin",
+      "Manopla Adornada",
+      "Capuz da Morte de Rabadon"
+     ]
+    },
+    {
+     "nome": "Garen",
+     "carry": true,
+     "itens": [
+      "Placa Gargolítica",
+      "Sinal de Sterak",
+      "Armadura de Warmog"
+     ]
+    },
+    {
+     "nome": "Nidalee",
+     "carry": true,
+     "itens": []
+    },
+    {
+     "nome": "Mel",
+     "itens": [
+      "Cajado do Vazio",
+      "Morellonomicon"
+     ]
+    },
+    {
+     "nome": "Viego",
+     "itens": []
+    },
+    {
+     "nome": "Yone",
+     "itens": []
+    },
+    {
+     "nome": "Lulu",
+     "itens": []
+    },
+    {
+     "nome": "Ziggs",
+     "itens": []
+    },
+    {
+     "nome": "Leona",
+     "itens": []
+    }
+   ],
+   "augments": {
+    "Prata": [
+     "Vida Cotidiana",
+     "Itens de Pandora",
+     "Lágrimas Abundantes"
+    ],
+    "Ouro": [
+     "Pacote de Reforço++",
+     "Fabricante de Bastões"
+    ],
+    "Prismático": [
+     "Capuzes Mais Mortais",
+     "Mobilidade Crescente"
+    ]
+   },
+   "dicas": "Se não achar a Nidalee no nível 8, deixe a Renata no lugar dela: o Coreógrafo continua em 5. Item que sobrar de AP vai na Mel; de tanque, no Viego.",
+   "niveis": {
+    "4": [
+     "Ziggs",
+     "Kobuko",
+     "Lulu",
+     "Tristana"
+    ],
+    "5": [
+     "Ziggs",
+     "Kobuko",
+     "Lulu",
+     "Tristana",
+     "Renata Glasc"
+    ],
+    "6": [
+     "Ziggs",
+     "Kobuko",
+     "Lulu",
+     "Tristana",
+     "Renata Glasc",
+     "Viego"
+    ],
+    "7": [
+     "Ziggs",
+     "Kobuko",
+     "Lulu",
+     "Renata Glasc",
+     "Viego",
+     "Garen",
+     "Ahri"
+    ],
+    "8": [
+     "Ahri",
+     "Garen",
+     "Lulu",
+     "Mel",
+     "Nidalee",
+     "Viego",
+     "Yone",
+     "Ziggs"
+    ],
+    "9": [
+     "Ahri",
+     "Garen",
+     "Lulu",
+     "Mel",
+     "Nidalee",
+     "Viego",
+     "Yone",
+     "Ziggs",
+     "Leona"
+    ]
+   },
+   "economia": "Começo de Hyperpop forte: ganhe rodadas e segure a sequência. Nível 6 no 3-2, 7 no 4-1 e rola até Coreógrafo 5 com Garen. 8 no 4-2 pra Ahri/Garen 2★ e Nidalee. 9 quando tiver 50+ de ouro e vida boa.",
+   "itens_plano": {
+    "prioridade": "CARRY e TANQUE juntos: itens da Ahri começam no Ziggs, e item de tanque no Kobuko até o Garen chegar.",
+    "componentes": [
+     "Bastão",
+     "Cinto",
+     "Luvas",
+     "Lágrima",
+     "Cota de Malha"
+    ],
+    "niveis": {
+     "4": "Ziggs segura os itens da Ahri: Lança de Shojin ou Manopla Adornada. Kobuko: Placa Gargolítica ou Armadura de Warmog.",
+     "5": "Continue montando: 1 item de AP no Ziggs e 1 de tanque no Kobuko. Não guarde componente no banco.",
+     "6": "Viego entra na frente. Ideal ter 3 itens: 2 da Ahri + 1 de tanque.",
+     "7": "Garen e Ahri chegaram: passe os itens de AP do Ziggs pra Ahri (vender o Ziggs devolve os itens) e o tanque do Kobuko pro Garen.",
+     "8": "Itens finais: Ahri (Lança de Shojin, Manopla Adornada, Capuz da Morte de Rabadon) e Garen (Placa Gargolítica, Sinal de Sterak, Armadura de Warmog). AP que sobrar na Mel.",
+     "9": "Leona entra como segundo tanque. Itens extras de tanque vão nela ou no Viego."
+    }
+   },
+   "posicao": [
+    [
+     0,
+     2,
+     "Leona"
+    ],
+    [
+     0,
+     3,
+     "Garen"
+    ],
+    [
+     0,
+     4,
+     "Viego"
+    ],
+    [
+     1,
+     5,
+     "Yone"
+    ],
+    [
+     2,
+     2,
+     "Lulu"
+    ],
+    [
+     3,
+     0,
+     "Mel"
+    ],
+    [
+     3,
+     1,
+     "Ahri"
+    ],
+    [
+     3,
+     5,
+     "Nidalee"
+    ],
+    [
+     3,
+     6,
+     "Ziggs"
+    ]
+   ],
+   "posicoes": {
+    "Padrão": [
+     [
+      0,
+      2,
+      "Leona"
+     ],
+     [
+      0,
+      3,
+      "Garen"
+     ],
+     [
+      0,
+      4,
+      "Viego"
+     ],
+     [
+      1,
+      5,
+      "Yone"
+     ],
+     [
+      2,
+      2,
+      "Lulu"
+     ],
+     [
+      3,
+      0,
+      "Mel"
+     ],
+     [
+      3,
+      1,
+      "Ahri"
+     ],
+     [
+      3,
+      5,
+      "Nidalee"
+     ],
+     [
+      3,
+      6,
+      "Ziggs"
+     ]
+    ],
+    "vs Assassinos": [
+     [
+      0,
+      0,
+      "Garen"
+     ],
+     [
+      0,
+      1,
+      "Leona"
+     ],
+     [
+      1,
+      0,
+      "Yone"
+     ],
+     [
+      2,
+      0,
+      "Ahri"
+     ],
+     [
+      2,
+      1,
+      "Nidalee"
+     ],
+     [
+      3,
+      1,
+      "Mel"
+     ],
+     [
+      3,
+      2,
+      "Lulu"
+     ],
+     [
+      3,
+      3,
+      "Ziggs"
+     ],
+     [
+      3,
+      0,
+      "Viego"
+     ]
+    ],
+    "vs Magos/Área": [
+     [
+      0,
+      0,
+      "Garen"
+     ],
+     [
+      0,
+      2,
+      "Leona"
+     ],
+     [
+      0,
+      4,
+      "Viego"
+     ],
+     [
+      1,
+      1,
+      "Yone"
+     ],
+     [
+      3,
+      0,
+      "Ahri"
+     ],
+     [
+      3,
+      6,
+      "Nidalee"
+     ],
+     [
+      3,
+      3,
+      "Mel"
+     ],
+     [
+      2,
+      1,
+      "Lulu"
+     ],
+     [
+      2,
+      5,
+      "Ziggs"
+     ]
+    ],
+    "Canto": [
+     [
+      3,
+      0,
+      "Ahri"
+     ],
+     [
+      3,
+      1,
+      "Nidalee"
+     ],
+     [
+      2,
+      0,
+      "Mel"
+     ],
+     [
+      3,
+      2,
+      "Lulu"
+     ],
+     [
+      2,
+      1,
+      "Ziggs"
+     ],
+     [
+      2,
+      2,
+      "Yone"
+     ],
+     [
+      1,
+      0,
+      "Garen"
+     ],
+     [
+      1,
+      1,
+      "Leona"
+     ],
+     [
+      1,
+      2,
+      "Viego"
+     ]
+    ]
+   },
+   "dica_posicao": "Coreógrafo: quem começa nas 2 fileiras da frente ganha escudo, o resto ganha dano. Garen, Viego e Leona na frente; Ahri, Mel e Nidalee atrás.",
+   "codigos": {
+    "4": {
+     "codigo": "02410416434444000000000000000000TFTSet19",
+     "faltando": []
+    },
+    "5": {
+     "codigo": "02410416423434444000000000000000TFTSet19",
+     "faltando": []
+    },
+    "6": {
+     "codigo": "02410416423434439444000000000000TFTSet19",
+     "faltando": []
+    },
+    "7": {
+     "codigo": "023e9401410416423439444000000000TFTSet19",
+     "faltando": []
+    },
+    "8": {
+     "codigo": "023e940141641941d43943e444000000TFTSet19",
+     "faltando": []
+    },
+    "9": {
+     "codigo": "023e940141241641941d43943e444000TFTSet19",
+     "faltando": []
+    }
+   },
+   "codigo": "023e940141241641941d43943e444000TFTSet19",
+   "curto": "IA"
   }
  ],
  "componentes": [
@@ -3518,7 +3931,8 @@
    "Tibbers": "DA_Tibbers19.png",
    "Jax": "DA_Jax19.png",
    "Zoe": "DA_Zoe19.png",
-   "Kennen": "DA_Kennen19.png"
+   "Kennen": "DA_Kennen19.png",
+   "Nidalee": "DA_Nidalee19.png"
   }
  },
  "artefatos": [
