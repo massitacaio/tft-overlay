@@ -1,5 +1,5 @@
 {
- "versao": 5,
+ "versao": 6,
  "arquivos": [
   "tft_overlay.py",
   "comps.json",

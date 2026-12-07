@@ -85,6 +85,7 @@ class Overlay:
         self.have_units = set()
         self.show_help = True
         self.minimized = False
+        self.qual_msg = None
         self.open_cost = set()
         self.open_boards = False
         self.open_units = False
@@ -851,6 +852,10 @@ class Overlay:
         self.render_early_boards()
         self.render_early_units()
 
+        if self.qual_msg:
+            self.label("✔ " + self.qual_msg, fg=GREEN, size=8, bold=True, pady=(8, 0))
+            self.qual_msg = None
+
         # ---- seus componentes (recolhível) ----
         n_comp = sum(self.have_comps.values())
         h1 = tk.Label(self.body, text=("▼ " if self.open_mycomps else "▶ ") + "Seus componentes"
@@ -878,8 +883,11 @@ class Overlay:
         h2.pack(fill="x", pady=(3, 0))
         h2.bind("<Button-1>", lambda e: self._toggle_pick("units"))
         if self.open_myunits:
-            units = sorted({clean(n) for c in self.data.get("comps", [])
-                            for t in c.get("niveis", {}).values() for n in t}, key=self.pt)
+            units = {clean(n) for c in self.data.get("comps", [])
+                     for t in c.get("niveis", {}).values() for n in t}
+            units |= {u for b in self.data.get("times_early", []) for u in b["unidades"]}
+            units |= {u["nome"] for v in self.data.get("early_unidades", {}).values() for u in v}
+            units = sorted(units, key=self.pt)
             ug = tk.Frame(self.body, bg=BG)
             ug.pack(fill="x", pady=(2, 0))
             for i, u in enumerate(units):
@@ -937,8 +945,12 @@ class Overlay:
             top = tk.Frame(self.body, bg=BG)
             top.pack(fill="x", pady=(5, 0))
             tk.Label(top, text=b["nome"], bg=BG, fg=GOLD, font=(FONT, 8, "bold")).pack(side="left")
+            use = tk.Label(top, text="Usar ▸", bg=ACC, fg=BG, font=(FONT, 7, "bold"), padx=6,
+                           cursor="hand2")
+            use.pack(side="right")
+            use.bind("<Button-1>", lambda e, bb=b: self.use_board(bb))
             if b.get("leva_pra"):
-                tk.Label(top, text="→ " + b["leva_pra"], bg=BG, fg=DIM, font=(FONT, 7)).pack(side="right")
+                tk.Label(top, text="→ " + b["leva_pra"], bg=BG, fg=DIM, font=(FONT, 7)).pack(side="right", padx=(0, 6))
             row = tk.Frame(self.body, bg=BG)
             row.pack(fill="x")
             for u in b["unidades"]:
@@ -952,6 +964,18 @@ class Overlay:
                 tk.Label(cell, text=short, bg=BG, fg=SOFT, font=(FONT, 7)).pack()
         if self.data.get("times_early_info"):
             self.label(self.data["times_early_info"], fg=DIM, size=7, pady=(3, 0))
+
+    def use_board(self, b):
+        """Marca as unidades do time em 'Suas unidades' e abre os componentes."""
+        self.have_units = set(b["unidades"])
+        self.open_boards = False
+        self.open_units = False
+        self.open_cost = set()
+        self.show_help = False
+        self.open_mycomps = True
+        self.open_myunits = False
+        self.qual_msg = f"Time {b['nome']} marcado! Agora marque seus componentes."
+        self.render()
 
     def _toggle_boards(self):
         self.open_boards = not self.open_boards
