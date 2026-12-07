@@ -15,6 +15,7 @@ import os
 import re
 import sys
 import threading
+import time
 import tkinter as tk
 import tkinter.font as tkfont
 import urllib.request
@@ -83,6 +84,7 @@ class Overlay:
         self.have_comps = {}
         self.have_units = set()
         self.show_help = True
+        self.minimized = False
         self.open_cost = set()
         self.open_boards = False
         self.open_units = False
@@ -95,6 +97,8 @@ class Overlay:
         self._icon_pack = None
         self.update_msg = None
         self._update_ready = False
+        self._checking = False
+        self._msg_temp = False
         self.reload()
 
         self._build_header()
@@ -116,12 +120,32 @@ class Overlay:
         except Exception:
             return 0
 
-    def check_update(self):
+    def manual_update(self):
+        """Botão ⟳: procura atualização no GitHub agora."""
+        if not UPDATE_URL:
+            self.reload()
+            self.render()
+            return
+        if self._checking:
+            return
+        self._checking = True
+        self.update_msg = "Procurando atualização..."
+        self.render()
+        threading.Thread(target=self.check_update, args=(True,), daemon=True).start()
+
+    def check_update(self, manual=False):
         """Baixa os arquivos novos se a versão no GitHub for maior que a local."""
         try:
-            with urllib.request.urlopen(UPDATE_URL + "versao.json", timeout=15) as r:
+            # evita receber uma cópia antiga guardada em cache
+            url = UPDATE_URL + "versao.json" + ("?t=%d" % int(time.time()) if manual else "")
+            with urllib.request.urlopen(url, timeout=15) as r:
                 remote = json.loads(r.read().decode("utf-8"))
-            if int(remote.get("versao", 0)) <= self.local_version():
+            local = self.local_version()
+            if int(remote.get("versao", 0)) <= local:
+                if manual:
+                    self.update_msg = f"Você já está na versão mais nova (versão {local})."
+                    self._msg_temp = True
+                    self._update_ready = True
                 return
             code_changed = False
             for rel in remote.get("arquivos", []):
@@ -148,15 +172,30 @@ class Overlay:
                 self.update_msg = f"Atualizado pra versão {v}! Feche e abra o overlay de novo."
             else:
                 self.update_msg = f"Dados atualizados (versão {v})."
+            self._msg_temp = not code_changed
             self._update_ready = True
         except Exception:
-            pass  # sem internet ou GitHub fora: segue com a versão local
+            # sem internet ou GitHub fora: segue com a versão local
+            if manual:
+                self.update_msg = "Não consegui verificar agora. Confira a internet e tente de novo."
+                self._msg_temp = True
+                self._update_ready = True
+        finally:
+            self._checking = False
 
     def _poll_update(self):
         if self._update_ready:
             self._update_ready = False
             self._after_update()
+            if self._msg_temp:
+                msg = self.update_msg
+                self.root.after(6000, lambda: self._clear_msg(msg))
         self.root.after(500, self._poll_update)
+
+    def _clear_msg(self, msg):
+        if self.update_msg == msg:
+            self.update_msg = None
+            self.render()
 
     def _after_update(self):
         self._img.clear()
@@ -201,10 +240,10 @@ class Overlay:
                 self._img[key] = None
         return self._img[key]
 
-    def chip(self, parent, text, kind, name, size, width_chars, width_px, **kw):
+    def chip(self, parent, text, kind, name, size, width_chars, width_px, compound_side="left", **kw):
         img = self.icon(kind, name, size)
         if img:
-            return tk.Label(parent, text=text, image=img, compound="left", width=width_px, **kw)
+            return tk.Label(parent, text=text, image=img, compound=compound_side, width=width_px, **kw)
         return tk.Label(parent, text=text, width=width_chars, **kw)
 
     def item_row(self, items, parent=None, indent=18):
@@ -375,14 +414,17 @@ class Overlay:
         close.pack(side="right")
         close.bind("<Button-1>", lambda e: self.root.destroy())
 
+        self.min_btn = tk.Label(h, text="—", bg=BG2, fg=DIM, font=(FONT, 10, "bold"), padx=4, cursor="hand2")
+        self.min_btn.bind("<Button-1>", lambda e: self.toggle_min())
         rel = tk.Label(h, text="⟳", bg=BG2, fg=DIM, font=(FONT, 11), padx=3, cursor="hand2")
         rel.pack(side="right")
-        rel.bind("<Button-1>", lambda e: (self.reload(), self.render()))
+        rel.bind("<Button-1>", lambda e: self.manual_update())
+        self.min_btn.pack(side="right")
 
         self.tab_btns = {}
         for key, label in TABS:
             b = tk.Label(h, text=label, bg=BG2, fg=DIM, font=(FONT, 8, "bold"),
-                         padx=5, pady=4, cursor="hand2")
+                         padx=4, pady=4, cursor="hand2")
             b.pack(side="left")
             b.bind("<Button-1>", lambda e, k=key: self.set_tab(k))
             self.tab_btns[key] = b
@@ -440,12 +482,43 @@ class Overlay:
                     txt = "✔ " + txt
             self.label(txt, fg=GOLD if active else DIM, size=8)
 
+    def toggle_min(self):
+        self.minimized = not self.minimized
+        if self.minimized:
+            self.body.pack_forget()
+        else:
+            self.body.pack(fill="both", expand=True, padx=10, pady=(4, 10))
+        self.render()
+
+    def comp_bar(self):
+        """Botões das comps logo abaixo da barra principal."""
+        comps = self.data.get("comps", [])
+        if not comps:
+            return
+        bar = tk.Frame(self.body, bg=BG)
+        bar.pack(fill="x", pady=(0, 4))
+        for i, c in enumerate(comps):
+            sel = i == self.comp_idx
+            carry = next((ch["nome"] for ch in c.get("campeoes", []) if ch.get("carry")), "")
+            short = c.get("nome", "").split(" ")[0]
+            b = self.chip(bar, short, "campeoes", carry, 20, 7, 50,
+                          bg=ACC if sel else BG2, fg=BG if sel else SOFT,
+                          font=(FONT, 7, "bold"), compound_side="top", pady=2, cursor="hand2")
+            b.pack(side="left", padx=1, expand=True, fill="x")
+            b.bind("<Button-1>", lambda e, idx=i: (setattr(self, "comp_idx", idx), self.render()))
+
     def render(self):
         self._tip_hide()
         for w in self.body.winfo_children():
             w.destroy()
         for k, b in self.tab_btns.items():
             b.configure(fg=ACC if k == self.tab else DIM)
+        self.min_btn.configure(text="▢" if self.minimized else "—")
+        if self.minimized:
+            self.root.update_idletasks()
+            hdr = self.root.winfo_children()[0]
+            self.root.geometry(f"{WIDTH}x{hdr.winfo_reqheight()}")
+            return
         if self.update_msg:
             self.label("⬆ " + self.update_msg, fg=GREEN, size=8, bold=True, pady=(0, 4))
         if self.error:
@@ -453,13 +526,14 @@ class Overlay:
         else:
             c = self.comp()
             if self.tab in ("comp", "niveis", "posicao") and c:
+                self.comp_bar()
                 self.label(c.get("nome", "Comp"), fg=ACC, size=11, bold=True)
             {"comp": self.render_comp, "niveis": self.render_levels,
              "posicao": self.render_board, "itens": self.render_items,
              "eco": self.render_eco, "qual": self.render_qual}[self.tab]()
             if self.tab in ("comp", "niveis", "posicao"):
                 n = len(self.data.get("comps", []))
-                self.label(f"F9: próxima comp ({self.comp_idx + 1}/{n})    F8: esconder",
+                self.label(f"Clique numa comp acima ou F9 pra trocar ({self.comp_idx + 1}/{n})    F8: esconder",
                            fg=DIM, size=7, pady=(8, 0))
         self.root.update_idletasks()
         self.root.geometry(f"{WIDTH}x{self.root.winfo_reqheight()}")
