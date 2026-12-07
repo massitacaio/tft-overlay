@@ -16,6 +16,7 @@ import re
 import sys
 import threading
 import tkinter as tk
+import tkinter.font as tkfont
 import urllib.request
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -316,13 +317,22 @@ class Overlay:
                 t.tag_bind(tag, "<Enter>", lambda e, it=real: self._tip_schedule(e, it))
                 t.tag_bind(tag, "<Leave>", lambda e: self._tip_hide())
         t.configure(state="disabled")
-        t.pack(fill="x", padx=(indent, 0), pady=pady)
-        t.update_idletasks()
-        try:
-            lines = t.count("1.0", "end", "displaylines")[0]
-        except Exception:
-            lines = max(1, len(text) // 55 + 1)
+        # altura calculada medindo as palavras (não depende da janela já estar desenhada)
+        f = tkfont.Font(font=t.cget("font"))
+        avail = WIDTH - 24 - indent
+        lines = 0
+        for para in text.split("\n"):
+            lines += 1
+            cur = 0
+            for word in para.split(" "):
+                w = f.measure(word + " ")
+                if cur and cur + w > avail:
+                    lines += 1
+                    cur = w
+                else:
+                    cur += w
         t.configure(height=max(1, lines))
+        t.pack(fill="x", padx=(indent, 0), pady=pady)
         return t
 
     def traits_of(self, name):
