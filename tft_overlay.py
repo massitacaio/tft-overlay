@@ -927,19 +927,25 @@ class Overlay:
                        fg=DIM, size=7)
             items = [r[2] for r in self.data.get("receitas", [])
                      if not r[2].startswith("Emblema") and "Estrategista" not in r[2]]
-            ig = tk.Frame(self.body, bg=BG)
-            ig.pack(fill="x", pady=(2, 0))
-            for i, it in enumerate(items):
-                qty = self.have_items.get(it, 0)
-                img = self.icon("itens", it, 20)
-                cell = tk.Label(ig, image=img, text=(f"{qty}" if qty else ""), compound="top" if not qty else "left",
-                                bg=GOLD if qty else BG2, fg=BG, font=(FONT, 7, "bold"),
-                                width=34, height=24, cursor="hand2") if img else \
-                       tk.Label(ig, text=it[:4], bg=GOLD if qty else BG2, fg=FG, width=4, cursor="hand2")
-                cell.grid(row=i // 9, column=i % 9, padx=1, pady=1)
-                cell.bind("<Button-1>", lambda e, x=it: self._bump_item(x, 1))
-                cell.bind("<Button-3>", lambda e, x=it: self._bump_item(x, -1))
-                self.tip(cell, it)
+            arts = list(self.data.get("artefatos", []))
+            for title, lst in (("Itens", items), ("Artefatos", arts)):
+                if not lst:
+                    continue
+                tk.Label(self.body, text=title, bg=BG, fg=GOLD if title == "Itens" else "#ff9f43",
+                         font=(FONT, 7, "bold"), anchor="w").pack(fill="x", pady=(3, 0))
+                ig = tk.Frame(self.body, bg=BG)
+                ig.pack(fill="x", pady=(1, 0))
+                for i, it in enumerate(lst):
+                    qty = self.have_items.get(it, 0)
+                    img = self.icon("itens", it, 20)
+                    cell = tk.Label(ig, image=img, text=(f"{qty}" if qty else ""), compound="top" if not qty else "left",
+                                    bg=GOLD if qty else BG2, fg=BG, font=(FONT, 7, "bold"),
+                                    width=34, height=24, cursor="hand2") if img else \
+                           tk.Label(ig, text=it[:4], bg=GOLD if qty else BG2, fg=FG, width=4, cursor="hand2")
+                    cell.grid(row=i // 9, column=i % 9, padx=1, pady=1)
+                    cell.bind("<Button-1>", lambda e, x=it: self._bump_item(x, 1))
+                    cell.bind("<Button-3>", lambda e, x=it: self._bump_item(x, -1))
+                    self.tip(cell, it)
         elif self.have_items:
             self.rich("Marcados: " + ", ".join(f"{k}" + (f" ×{v}" if v > 1 else "") for k, v in self.have_items.items()),
                       fg=SOFT, size=7, indent=6)
@@ -957,7 +963,9 @@ class Overlay:
             units |= {clean(n) for c in self.data.get("comps", [])
                       for t in c.get("niveis", {}).values() for n in t
                       if clean(n) not in {clean(x) for x in custos}}
-            cost_colors = {1: "#8f9bb3", 2: "#3fbf7f", 3: "#3fa0ff", 4: "#c77dff", 5: "#f2c94c", 7: "#ff7b7b"}
+            # custo 7 (Barão, Rakan, Smeech, Sona) só aparece no late: fora da lista do early
+            units = {u for u in units if custos.get(u, 0) < 6}
+            cost_colors = {1: "#8f9bb3", 2: "#3fbf7f", 3: "#3fa0ff", 4: "#c77dff", 5: "#f2c94c"}
             for cost in sorted({custos.get(u, 0) for u in units}):
                 group = sorted([u for u in units if custos.get(u, 0) == cost], key=self.pt)
                 tk.Label(self.body, text=(f"Custo {cost}" if cost else "Outras"), bg=BG,
