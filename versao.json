@@ -1,0 +1,9 @@
+{
+ "versao": 1,
+ "arquivos": [
+  "tft_overlay.py",
+  "comps.json",
+  "icones.json",
+  "LEIA-ME.txt"
+ ]
+}

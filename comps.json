@@ -1,0 +1,3391 @@
+{
+ "atualizado": "Patch 19.1 (Set 19 - Turnê Prismática) - dados de 7/dez/2026",
+ "comps": [
+  {
+   "nome": "Jhin (Música Clássica)  [S+]",
+   "plano": "Fast 8: nível 6 no 3-2, 7 no 4-1, sobe pro 8 no 4-2 e rola pra Jhin e Thresh 2★. Se a vida tiver abaixo de 40, gasta até 10 de ouro pra estabilizar.",
+   "campeoes": [
+    {
+     "nome": "Jhin",
+     "carry": true,
+     "itens": [
+      "Gume do Infinito",
+      "Último Sussurro",
+      "Lâmina Mortal"
+     ]
+    },
+    {
+     "nome": "Thresh",
+     "carry": true,
+     "itens": [
+      "Placa Gargolítica",
+      "Semblante Espiritual",
+      "Stemmaguarda"
+     ]
+    },
+    {
+     "nome": "Vladimir",
+     "carry": true,
+     "itens": [
+      "Morellonomicon",
+      "Efeito Azul",
+      "Elmo Adaptativo"
+     ]
+    },
+    {
+     "nome": "Mel",
+     "itens": []
+    },
+    {
+     "nome": "Galio",
+     "itens": []
+    },
+    {
+     "nome": "K'Sante",
+     "itens": []
+    },
+    {
+     "nome": "Nasus",
+     "itens": []
+    },
+    {
+     "nome": "Lucian",
+     "itens": []
+    },
+    {
+     "nome": "Smeech",
+     "itens": []
+    }
+   ],
+   "augments": {
+    "Prata": [
+     "Abra o Caminho",
+     "Bando de Ladrões"
+    ],
+    "Ouro": [
+     "Personalização Exclusiva II",
+     "Fabricante de Espadas"
+    ],
+    "Prismático": [
+     "Covil do Barão",
+     "Mobilidade Crescente",
+     "Promoção de Espadas"
+    ]
+   },
+   "dicas": "Jhin na última fileira. Thresh e o tanque na frente.",
+   "niveis": {
+    "4": [
+     "Nasus",
+     "Renata Glasc",
+     "Katarina",
+     "Samira"
+    ],
+    "5": [
+     "Nasus",
+     "Renata Glasc",
+     "Katarina",
+     "Samira",
+     "K'Sante"
+    ],
+    "6": [
+     "Nasus",
+     "Renata Glasc",
+     "Samira",
+     "K'Sante",
+     "Lucian",
+     "Katarina"
+    ],
+    "7": [
+     "Nasus",
+     "Renata Glasc",
+     "K'Sante",
+     "Lucian",
+     "Galio",
+     "Jhin",
+     "Thresh"
+    ],
+    "8": [
+     "Jhin",
+     "Thresh",
+     "Mel",
+     "Galio",
+     "K'Sante",
+     "Nasus",
+     "Lucian",
+     "Renata Glasc"
+    ],
+    "9": [
+     "Jhin",
+     "Thresh",
+     "Vladimir",
+     "Mel",
+     "Galio",
+     "K'Sante",
+     "Nasus",
+     "Lucian",
+     "Smeech"
+    ]
+   },
+   "economia": "Fast 8. Nível 4 no 2-1, 5 no 2-5, 6 no 3-2 (30+ de ouro), 7 no 4-1 (50+), 8 no 4-2 (30+) e rola. Comp de fim de jogo: segure os 50 de juros no meio do jogo. Desbloqueie o Vladimir de preferência num round de PvE.",
+   "posicao": [
+    [
+     0,
+     1,
+     "Galio"
+    ],
+    [
+     0,
+     2,
+     "Thresh"
+    ],
+    [
+     0,
+     3,
+     "K'Sante"
+    ],
+    [
+     0,
+     4,
+     "Nasus"
+    ],
+    [
+     0,
+     5,
+     "Smeech"
+    ],
+    [
+     1,
+     2,
+     "Vladimir"
+    ],
+    [
+     3,
+     0,
+     "Jhin"
+    ],
+    [
+     3,
+     1,
+     "Mel"
+    ],
+    [
+     3,
+     5,
+     "Lucian"
+    ]
+   ],
+   "codigo": "0240040841141541942a43243a44a000TFTSet19",
+   "codigos": {
+    "4": {
+     "codigo": "0240c42342544a000000000000000000TFTSet19",
+     "faltando": []
+    },
+    "5": {
+     "codigo": "0240c41142342544a000000000000000TFTSet19",
+     "faltando": []
+    },
+    "6": {
+     "codigo": "0240c41141542342544a000000000000TFTSet19",
+     "faltando": []
+    },
+    "7": {
+     "codigo": "0240040841141542343244a000000000TFTSet19",
+     "faltando": []
+    },
+    "8": {
+     "codigo": "0240040841141541942343244a000000TFTSet19",
+     "faltando": []
+    },
+    "9": {
+     "codigo": "0240040841141541942a43243a44a000TFTSet19",
+     "faltando": []
+    }
+   },
+   "itens_plano": {
+    "prioridade": "TANQUE primeiro. Fast 8 só funciona se você chegar no 4-2 com vida. Um item de tanque cedo segura as rodadas; os itens do Jhin vão ficando na Samira.",
+    "componentes": [
+     "Espada G.p.C.",
+     "Cinto",
+     "Luvas",
+     "Lágrima",
+     "Cota de Malha"
+    ],
+    "niveis": {
+     "4": "Monte 1 item de tanque já (Placa Gargolítica ou Semblante Espiritual) no Nasus. Se tiver Espada + Luvas, faça Gume do Infinito na Samira. Não guarde componente no banco.",
+     "5": "Tanque fica no Nasus ou passa pra K'Sante (o que aguentar mais). Segundo item: Lâmina Mortal ou Último Sussurro na Samira.",
+     "6": "Ideal ter 3 itens prontos: 1-2 de tanque + 1-2 do Jhin na Samira. Lágrima/Bastão viram Efeito Azul ou Morellonomicon na Renata.",
+     "7": "Jhin e Thresh chegaram: venda a Samira (os itens voltam pro banco) e passe Gume/Último Sussurro/Lâmina Mortal pro Jhin. Item de tanque vai pro Thresh.",
+     "8": "Itens finais: Jhin (Gume do Infinito, Último Sussurro, Lâmina Mortal), Thresh (Placa, Semblante, Stemmaguarda). Itens de AP ficam na Renata/Mel até o Vladimir.",
+     "9": "Passe os itens de AP pro Vladimir. Tudo que sobrar vai pro Smeech (Sedenta por Sangue, Sinal de Sterak)."
+    }
+   },
+   "posicoes": {
+    "Padrão": [
+     [
+      0,
+      1,
+      "Galio"
+     ],
+     [
+      0,
+      2,
+      "Thresh"
+     ],
+     [
+      0,
+      3,
+      "K'Sante"
+     ],
+     [
+      0,
+      4,
+      "Nasus"
+     ],
+     [
+      0,
+      5,
+      "Smeech"
+     ],
+     [
+      1,
+      2,
+      "Vladimir"
+     ],
+     [
+      3,
+      0,
+      "Jhin"
+     ],
+     [
+      3,
+      1,
+      "Mel"
+     ],
+     [
+      3,
+      5,
+      "Lucian"
+     ]
+    ],
+    "vs Assassinos": [
+     [
+      0,
+      0,
+      "Thresh"
+     ],
+     [
+      0,
+      1,
+      "Galio"
+     ],
+     [
+      0,
+      2,
+      "K'Sante"
+     ],
+     [
+      0,
+      3,
+      "Smeech"
+     ],
+     [
+      1,
+      0,
+      "Vladimir"
+     ],
+     [
+      2,
+      0,
+      "Jhin"
+     ],
+     [
+      3,
+      1,
+      "Mel"
+     ],
+     [
+      3,
+      2,
+      "Lucian"
+     ],
+     [
+      3,
+      0,
+      "Nasus"
+     ]
+    ],
+    "vs Magos/Área": [
+     [
+      0,
+      0,
+      "Thresh"
+     ],
+     [
+      0,
+      2,
+      "Galio"
+     ],
+     [
+      0,
+      4,
+      "K'Sante"
+     ],
+     [
+      0,
+      6,
+      "Nasus"
+     ],
+     [
+      0,
+      1,
+      "Smeech"
+     ],
+     [
+      1,
+      1,
+      "Vladimir"
+     ],
+     [
+      3,
+      0,
+      "Jhin"
+     ],
+     [
+      3,
+      6,
+      "Mel"
+     ],
+     [
+      3,
+      3,
+      "Lucian"
+     ]
+    ],
+    "Canto": [
+     [
+      3,
+      0,
+      "Jhin"
+     ],
+     [
+      3,
+      1,
+      "Mel"
+     ],
+     [
+      2,
+      0,
+      "Lucian"
+     ],
+     [
+      3,
+      2,
+      "Vladimir"
+     ],
+     [
+      1,
+      0,
+      "Thresh"
+     ],
+     [
+      1,
+      1,
+      "Galio"
+     ],
+     [
+      1,
+      2,
+      "K'Sante"
+     ],
+     [
+      1,
+      3,
+      "Nasus"
+     ],
+     [
+      2,
+      3,
+      "Smeech"
+     ]
+    ]
+   },
+   "dica_posicao": "Jhin no canto de trás: ele precisa de alcance pra acertar o tiro que atravessa. Thresh na frente, do lado do Jhin."
+  },
+  {
+   "nome": "Ahri (Coreógrafo)  [S+]",
+   "plano": "Padrão: nível 6 no 3-2, 7 no 4-1, 8 no 4-2. Não fica segurando ouro pro 9 com Ahri e Garen 1★.",
+   "campeoes": [
+    {
+     "nome": "Ahri",
+     "carry": true,
+     "itens": [
+      "Manopla Adornada",
+      "Capuz da Morte de Rabadon",
+      "Lança de Shojin"
+     ]
+    },
+    {
+     "nome": "Alune",
+     "carry": true,
+     "itens": [
+      "Manopla Adornada",
+      "Morellonomicon",
+      "Lança de Shojin"
+     ]
+    },
+    {
+     "nome": "Garen",
+     "carry": true,
+     "itens": [
+      "Placa Gargolítica",
+      "Sinal de Sterak",
+      "Armadura de Warmog"
+     ]
+    },
+    {
+     "nome": "Viego",
+     "itens": []
+    },
+    {
+     "nome": "Malzahar",
+     "itens": []
+    },
+    {
+     "nome": "K'Sante",
+     "itens": []
+    },
+    {
+     "nome": "Yone",
+     "itens": []
+    },
+    {
+     "nome": "Leona",
+     "itens": []
+    },
+    {
+     "nome": "Dr. Mundo",
+     "itens": []
+    }
+   ],
+   "augments": {
+    "Prata": [
+     "Vida Cotidiana",
+     "Itens de Pandora",
+     "Lágrimas Abundantes"
+    ],
+    "Ouro": [
+     "Pacote de Reforço++",
+     "Fabricante de Bastões"
+    ],
+    "Prismático": [
+     "Capuzes Mais Mortais",
+     "Promoção de Cintos",
+     "Mobilidade Crescente"
+    ]
+   },
+   "dicas": "Ahri na 3ª ou 4ª fileira, uma casa pra dentro do canto. Garen na frente. O bônus do Coreógrafo depende da fileira onde a unidade começa.",
+   "niveis": {
+    "4": [
+     "Lillia",
+     "Neeko",
+     "Evelynn",
+     "Kai'Sa"
+    ],
+    "5": [
+     "Lillia",
+     "Neeko",
+     "Evelynn",
+     "Kai'Sa",
+     "Gragas"
+    ],
+    "6": [
+     "Lillia",
+     "Neeko",
+     "Evelynn",
+     "Kai'Sa",
+     "Gragas",
+     "Ekko"
+    ],
+    "7": [
+     "Lillia",
+     "Neeko",
+     "Evelynn",
+     "Kai'Sa",
+     "Gragas",
+     "Ekko",
+     "Akali (opcional)"
+    ],
+    "8": [
+     "Ahri",
+     "Alune",
+     "Garen",
+     "Yone",
+     "Leona",
+     "Malzahar",
+     "Viego",
+     "K'Sante"
+    ],
+    "9": [
+     "Ahri",
+     "Alune",
+     "Garen",
+     "Viego",
+     "Malzahar",
+     "K'Sante",
+     "Yone",
+     "Leona",
+     "Dr. Mundo"
+    ]
+   },
+   "economia": "Abre de K/DA e transiciona no nível 8. Nível 6 no 3-2, 7 no 4-1, 8 no 4-2 e rola pra Ahri, Alune, Garen, Yone e Leona. Melhor com aprimoramento de economia. Precisa de componentes de AP.",
+   "posicao": [
+    [
+     0,
+     1,
+     "Dr. Mundo"
+    ],
+    [
+     0,
+     2,
+     "Leona"
+    ],
+    [
+     0,
+     3,
+     "Garen"
+    ],
+    [
+     0,
+     4,
+     "K'Sante"
+    ],
+    [
+     0,
+     5,
+     "Yone"
+    ],
+    [
+     1,
+     5,
+     "Viego"
+    ],
+    [
+     3,
+     1,
+     "Ahri"
+    ],
+    [
+     3,
+     2,
+     "Alune"
+    ],
+    [
+     3,
+     5,
+     "Malzahar"
+    ]
+   ],
+   "codigos": {
+    "4": {
+     "codigo": "023fe40a41341c000000000000000000TFTSet19",
+     "faltando": []
+    },
+    "5": {
+     "codigo": "023fe40340a41341c000000000000000TFTSet19",
+     "faltando": []
+    },
+    "6": {
+     "codigo": "023fc3fe40340a41341c000000000000TFTSet19",
+     "faltando": []
+    },
+    "7": {
+     "codigo": "023ec3fc3fe40340a41341c000000000TFTSet19",
+     "faltando": []
+    },
+    "8": {
+     "codigo": "023e93ee40141141241843943e000000TFTSet19",
+     "faltando": []
+    },
+    "9": {
+     "codigo": "023e93ee3fb40141141241843943e000TFTSet19",
+     "faltando": []
+    }
+   },
+   "codigo": "023e93ee3fb40141141241843943e000TFTSet19",
+   "itens_plano": {
+    "prioridade": "CARRY primeiro (itens da Ahri), e 1 item de tanque. O guia manda priorizar os itens da Ahri no carrossel.",
+    "componentes": [
+     "Bastão",
+     "Cinto",
+     "Luvas",
+     "Lágrima",
+     "Cota de Malha"
+    ],
+    "niveis": {
+     "4": "Monte cedo Lança de Shojin ou Manopla Adornada numa unidade de AP do K/DA (Neeko ou Evelynn). Se vier Cinto + Colete, Capa de Fogo Solar ou Armadura de Warmog na Lillia.",
+     "5": "Continue: 1 item da Ahri + 1 de tanque. Ganhar rodadas no início guarda vida pra transição.",
+     "6": "Ideal 3 itens: Lança de Shojin, Manopla Adornada e Armadura de Warmog. O Ekko pode segurar item de tanque.",
+     "7": "Guarde o Bastão pro Capuz da Morte de Rabadon da Ahri. Não monte AP em outra unidade além do que vai pra Ahri/Alune.",
+     "8": "Transição: venda as unidades do K/DA e passe os itens. Ahri (Lança, Manopla, Capuz de Rabadon), Garen (Placa, Sinal de Sterak, Warmog). Se o Garen estiver disputado, a Leona tanqueia.",
+     "9": "Itens extras de AP na Alune (Manopla, Morellonomicon, Lança). Sobra de tanque no Dr. Mundo."
+    }
+   },
+   "posicoes": {
+    "Padrão": [
+     [
+      0,
+      1,
+      "Dr. Mundo"
+     ],
+     [
+      0,
+      2,
+      "Leona"
+     ],
+     [
+      0,
+      3,
+      "Garen"
+     ],
+     [
+      0,
+      4,
+      "K'Sante"
+     ],
+     [
+      0,
+      5,
+      "Yone"
+     ],
+     [
+      1,
+      5,
+      "Viego"
+     ],
+     [
+      3,
+      1,
+      "Ahri"
+     ],
+     [
+      3,
+      2,
+      "Alune"
+     ],
+     [
+      3,
+      5,
+      "Malzahar"
+     ]
+    ],
+    "vs Assassinos": [
+     [
+      0,
+      0,
+      "Garen"
+     ],
+     [
+      0,
+      1,
+      "Dr. Mundo"
+     ],
+     [
+      0,
+      2,
+      "Leona"
+     ],
+     [
+      0,
+      3,
+      "Yone"
+     ],
+     [
+      1,
+      0,
+      "Viego"
+     ],
+     [
+      2,
+      0,
+      "Ahri"
+     ],
+     [
+      2,
+      1,
+      "Alune"
+     ],
+     [
+      3,
+      1,
+      "Malzahar"
+     ],
+     [
+      3,
+      0,
+      "K'Sante"
+     ]
+    ],
+    "vs Magos/Área": [
+     [
+      0,
+      0,
+      "Garen"
+     ],
+     [
+      0,
+      2,
+      "Dr. Mundo"
+     ],
+     [
+      0,
+      4,
+      "Leona"
+     ],
+     [
+      0,
+      6,
+      "K'Sante"
+     ],
+     [
+      0,
+      1,
+      "Yone"
+     ],
+     [
+      1,
+      1,
+      "Viego"
+     ],
+     [
+      3,
+      0,
+      "Ahri"
+     ],
+     [
+      3,
+      6,
+      "Alune"
+     ],
+     [
+      3,
+      3,
+      "Malzahar"
+     ]
+    ],
+    "Canto": [
+     [
+      3,
+      0,
+      "Ahri"
+     ],
+     [
+      3,
+      1,
+      "Alune"
+     ],
+     [
+      2,
+      0,
+      "Malzahar"
+     ],
+     [
+      3,
+      2,
+      "Viego"
+     ],
+     [
+      1,
+      0,
+      "Garen"
+     ],
+     [
+      1,
+      1,
+      "Dr. Mundo"
+     ],
+     [
+      1,
+      2,
+      "Leona"
+     ],
+     [
+      1,
+      3,
+      "K'Sante"
+     ],
+     [
+      2,
+      3,
+      "Yone"
+     ]
+    ]
+   },
+   "dica_posicao": "Coreógrafo: quem começa nas 2 fileiras da frente ganha escudo, o resto ganha dano. Mantenha a Ahri e a Alune sempre nas 2 fileiras de trás."
+  },
+  {
+   "nome": "Vayne (Trickshot)  [S]",
+   "plano": "Fast 8: guarda ouro, sobe pro 8 no 4-2 (ou 4-5 com 30 de ouro) e rola pra Vayne, Zac e Yorick. Vayne e Zac desbloqueiam no nível 7.",
+   "campeoes": [
+    {
+     "nome": "Vayne",
+     "carry": true,
+     "itens": [
+      "Lâmina da Fúria de Guinsoo",
+      "Gume do Infinito",
+      "Fúria do Cráquem"
+     ]
+    },
+    {
+     "nome": "Zac",
+     "carry": true,
+     "itens": [
+      "Placa Gargolítica",
+      "Semblante Espiritual",
+      "Stemmaguarda"
+     ]
+    },
+    {
+     "nome": "Graves",
+     "itens": [
+      "Mão da Justiça",
+      "Sinal de Sterak",
+      "Mangual do Guerreiro"
+     ]
+    },
+    {
+     "nome": "Twisted Fate",
+     "itens": []
+    },
+    {
+     "nome": "Yorick",
+     "itens": []
+    },
+    {
+     "nome": "Taric",
+     "itens": []
+    },
+    {
+     "nome": "Olaf",
+     "itens": []
+    },
+    {
+     "nome": "Gnar",
+     "itens": []
+    },
+    {
+     "nome": "Pyke",
+     "itens": []
+    }
+   ],
+   "augments": {
+    "Prata": [
+     "Arcos Reserva",
+     "Abra o Caminho",
+     "Fogo Concentrado"
+    ],
+    "Ouro": [
+     "Personalização Exclusiva II"
+    ],
+    "Prismático": [
+     "Despertar da Alma",
+     "Tesouros Enterrados III"
+    ]
+   },
+   "dicas": "Desbloqueio da Vayne: 5 níveis de estrela diferentes de Rock/Trickshot no nível 7+. Pyke: termine um combate com 85+ de ouro.",
+   "niveis": {
+    "4": [
+     "Olaf",
+     "Gnar",
+     "Varus",
+     "Camille"
+    ],
+    "5": [
+     "Olaf",
+     "Gnar",
+     "Varus",
+     "Camille",
+     "Taric"
+    ],
+    "6": [
+     "Olaf",
+     "Gnar",
+     "Varus",
+     "Taric",
+     "Draven",
+     "Annie"
+    ],
+    "7": [
+     "Olaf",
+     "Gnar",
+     "Varus",
+     "Taric",
+     "Draven",
+     "Annie",
+     "Zac"
+    ],
+    "8": [
+     "Vayne",
+     "Twisted Fate",
+     "Yorick",
+     "Zac",
+     "Braum",
+     "Draven",
+     "Olaf",
+     "Gnar"
+    ],
+    "9": [
+     "Vayne",
+     "Twisted Fate",
+     "Zac",
+     "Yorick",
+     "Graves",
+     "Pyke",
+     "Taric",
+     "Olaf",
+     "Gnar"
+    ]
+   },
+   "economia": "Fast 8. Nível 6 no 3-2 (30+), 7 no 4-1 (50+), 8 no 4-2 (30+) e rola pra Vayne, Zac e Yorick. Suba pro 8 com a vida ainda boa. Item que sobrar vai primeiro no Pyke.",
+   "posicao": [
+    [
+     0,
+     1,
+     "Olaf"
+    ],
+    [
+     0,
+     2,
+     "Yorick"
+    ],
+    [
+     0,
+     3,
+     "Zac"
+    ],
+    [
+     0,
+     4,
+     "Taric"
+    ],
+    [
+     0,
+     6,
+     "Pyke"
+    ],
+    [
+     1,
+     4,
+     "Graves"
+    ],
+    [
+     3,
+     0,
+     "Vayne"
+    ],
+    [
+     3,
+     1,
+     "Twisted Fate"
+    ],
+    [
+     3,
+     6,
+     "Gnar"
+    ]
+   ],
+   "codigo": "0240242043043543743f442447449000TFTSet19",
+   "codigos": {
+    "4": {
+     "codigo": "023f8402436447000000000000000000TFTSet19",
+     "faltando": []
+    },
+    "5": {
+     "codigo": "023f8402430436447000000000000000TFTSet19",
+     "faltando": []
+    },
+    "6": {
+     "codigo": "023f0402430436447000000000000000TFTSet19",
+     "faltando": [
+      "Draven"
+     ]
+    },
+    "7": {
+     "codigo": "023f0402430436442447000000000000TFTSet19",
+     "faltando": [
+      "Draven"
+     ]
+    },
+    "8": {
+     "codigo": "023f640243543743f442447000000000TFTSet19",
+     "faltando": [
+      "Draven"
+     ]
+    },
+    "9": {
+     "codigo": "0240242043043543743f442447449000TFTSet19",
+     "faltando": []
+    }
+   },
+   "itens_plano": {
+    "prioridade": "CARRY primeiro (Lâmina da Fúria de Guinsoo e Fúria do Cráquem). Os itens da Vayne ficam no Varus e depois no Draven até ela chegar no nível 7-8.",
+    "componentes": [
+     "Arco Recurvo",
+     "Luvas",
+     "Espada G.p.C.",
+     "Cinto",
+     "Bastão"
+    ],
+    "niveis": {
+     "4": "Monte Lâmina da Fúria de Guinsoo ou Fúria do Cráquem no Varus. Se tiver item de tanque, coloque no Olaf (ele cura e aguenta bem com item).",
+     "5": "Segundo item de dano no Varus ou no Gnar. Taric pode segurar tanque.",
+     "6": "Draven entra: passe os itens de dano do Varus pro Draven. Ideal: 2 de dano + 1 de tanque.",
+     "7": "Zac desbloqueia: item de tanque (Placa, Semblante, Stemmaguarda) vai pra ele.",
+     "8": "Vayne chegou: passe Guinsoo, Cráquem e Gume do Infinito pra ela. Zac fica com os 3 de tanque.",
+     "9": "Item que sobrar vai primeiro no Pyke. Graves usa Mão da Justiça, Sinal de Sterak e Mangual."
+    }
+   },
+   "posicoes": {
+    "Padrão": [
+     [
+      0,
+      1,
+      "Olaf"
+     ],
+     [
+      0,
+      2,
+      "Yorick"
+     ],
+     [
+      0,
+      3,
+      "Zac"
+     ],
+     [
+      0,
+      4,
+      "Taric"
+     ],
+     [
+      0,
+      6,
+      "Pyke"
+     ],
+     [
+      1,
+      4,
+      "Graves"
+     ],
+     [
+      3,
+      0,
+      "Vayne"
+     ],
+     [
+      3,
+      1,
+      "Twisted Fate"
+     ],
+     [
+      3,
+      6,
+      "Gnar"
+     ]
+    ],
+    "vs Assassinos": [
+     [
+      0,
+      0,
+      "Zac"
+     ],
+     [
+      0,
+      1,
+      "Yorick"
+     ],
+     [
+      0,
+      2,
+      "Taric"
+     ],
+     [
+      0,
+      3,
+      "Pyke"
+     ],
+     [
+      1,
+      0,
+      "Graves"
+     ],
+     [
+      2,
+      0,
+      "Vayne"
+     ],
+     [
+      3,
+      1,
+      "Twisted Fate"
+     ],
+     [
+      3,
+      2,
+      "Gnar"
+     ],
+     [
+      3,
+      0,
+      "Olaf"
+     ]
+    ],
+    "vs Magos/Área": [
+     [
+      0,
+      0,
+      "Zac"
+     ],
+     [
+      0,
+      2,
+      "Olaf"
+     ],
+     [
+      0,
+      4,
+      "Yorick"
+     ],
+     [
+      0,
+      6,
+      "Taric"
+     ],
+     [
+      0,
+      1,
+      "Pyke"
+     ],
+     [
+      1,
+      1,
+      "Graves"
+     ],
+     [
+      3,
+      0,
+      "Vayne"
+     ],
+     [
+      3,
+      6,
+      "Twisted Fate"
+     ],
+     [
+      3,
+      3,
+      "Gnar"
+     ]
+    ],
+    "Canto": [
+     [
+      3,
+      0,
+      "Vayne"
+     ],
+     [
+      3,
+      1,
+      "Twisted Fate"
+     ],
+     [
+      2,
+      0,
+      "Gnar"
+     ],
+     [
+      3,
+      2,
+      "Graves"
+     ],
+     [
+      1,
+      0,
+      "Zac"
+     ],
+     [
+      1,
+      1,
+      "Olaf"
+     ],
+     [
+      1,
+      2,
+      "Yorick"
+     ],
+     [
+      1,
+      3,
+      "Taric"
+     ],
+     [
+      2,
+      3,
+      "Pyke"
+     ]
+    ]
+   },
+   "dica_posicao": "Vayne e Twisted Fate do mesmo lado, com o Zac na frente deles. Pyke na ponta da frente pra pular no fundo inimigo."
+  },
+  {
+   "nome": "Kayle (Jazz)  [S]",
+   "plano": "Nível 6 no 3-2, 7 no 4-1, 8 no 4-2, 9 no 5-5 e rola pelos carries.",
+   "campeoes": [
+    {
+     "nome": "Kayle",
+     "carry": true,
+     "itens": [
+      "Lâmina da Fúria de Guinsoo",
+      "Manopla Adornada",
+      "Mangual do Guerreiro"
+     ]
+    },
+    {
+     "nome": "Yorick",
+     "carry": true,
+     "itens": [
+      "Placa Gargolítica",
+      "Armadura de Warmog",
+      "Semblante Espiritual"
+     ]
+    },
+    {
+     "nome": "Mel",
+     "carry": true,
+     "itens": [
+      "Cajado do Vazio",
+      "Lança de Shojin",
+      "Morellonomicon"
+     ]
+    },
+    {
+     "nome": "Smeech",
+     "itens": [
+      "Sedenta por Sangue",
+      "Sinal de Sterak",
+      "Determinação Titânica"
+     ]
+    },
+    {
+     "nome": "Galio",
+     "itens": []
+    },
+    {
+     "nome": "Bard",
+     "itens": []
+    },
+    {
+     "nome": "Swain",
+     "itens": []
+    },
+    {
+     "nome": "Camille",
+     "itens": []
+    },
+    {
+     "nome": "Olaf",
+     "itens": []
+    }
+   ],
+   "augments": {
+    "Prata": [
+     "Quebrando Galhos",
+     "Um, Dois, Cinco!",
+     "Vida Cotidiana"
+    ],
+    "Ouro": [
+     "Raízes Alastradas",
+     "Sede de Riqueza"
+    ],
+    "Prismático": [
+     "Árvore de Características",
+     "Mobilidade Crescente"
+    ]
+   },
+   "dicas": "Se aparecer Coroa de Jazz ou Coroa do Pentakill, pega. Item de AP que sobrar vai na Mel.",
+   "niveis": {
+    "4": [
+     "Gnar",
+     "Olaf",
+     "Karthus",
+     "Annie"
+    ],
+    "5": [
+     "Gnar",
+     "Olaf",
+     "Karthus",
+     "Annie",
+     "Swain"
+    ],
+    "6": [
+     "Swain",
+     "Annie",
+     "Olaf",
+     "Galio",
+     "Camille",
+     "Bard"
+    ],
+    "7": [
+     "Swain",
+     "Annie",
+     "Olaf",
+     "Galio",
+     "Camille",
+     "Bard",
+     "Kayle"
+    ],
+    "8": [
+     "Kayle",
+     "Mel",
+     "Yorick",
+     "Galio",
+     "Bard",
+     "Swain",
+     "Camille",
+     "Olaf"
+    ],
+    "9": [
+     "Kayle",
+     "Yorick",
+     "Mel",
+     "Smeech",
+     "Galio",
+     "Bard",
+     "Swain",
+     "Camille",
+     "Olaf"
+    ]
+   },
+   "economia": "Nível 6 no 3-2, 7 no 4-1 (a Kayle desbloqueia no 7), 8 no 4-2, 9 no 5-5 pra desbloquear o Smeech. Comp de fim de jogo: cuide da economia.",
+   "posicao": [
+    [
+     0,
+     1,
+     "Smeech"
+    ],
+    [
+     0,
+     2,
+     "Galio"
+    ],
+    [
+     0,
+     3,
+     "Yorick"
+    ],
+    [
+     0,
+     4,
+     "Olaf"
+    ],
+    [
+     0,
+     5,
+     "Camille"
+    ],
+    [
+     1,
+     3,
+     "Swain"
+    ],
+    [
+     3,
+     0,
+     "Kayle"
+    ],
+    [
+     3,
+     1,
+     "Mel"
+    ],
+    [
+     3,
+     2,
+     "Bard"
+    ]
+   ],
+   "codigo": "023f43f840040d41942a42d43f447000TFTSet19",
+   "codigos": {
+    "4": {
+     "codigo": "023f040240b447000000000000000000TFTSet19",
+     "faltando": []
+    },
+    "5": {
+     "codigo": "023f040240b42d447000000000000000TFTSet19",
+     "faltando": []
+    },
+    "6": {
+     "codigo": "023f03f43f840042d447000000000000TFTSet19",
+     "faltando": []
+    },
+    "7": {
+     "codigo": "023f03f43f840040d42d447000000000TFTSet19",
+     "faltando": []
+    },
+    "8": {
+     "codigo": "023f43f840040d41942d43f447000000TFTSet19",
+     "faltando": []
+    },
+    "9": {
+     "codigo": "023f43f840040d41942a42d43f447000TFTSet19",
+     "faltando": []
+    }
+   },
+   "itens_plano": {
+    "prioridade": "TANQUE e economia primeiro. É comp de fim de jogo (Kayle só no nível 7, Smeech no 9): perder pouca vida no começo é o mais importante.",
+    "componentes": [
+     "Cinto",
+     "Espada G.p.C.",
+     "Capa Negatron",
+     "Cota de Malha",
+     "Luvas"
+    ],
+    "niveis": {
+     "4": "Monte 1 item de tanque cedo (Placa Gargolítica ou Armadura de Warmog) no Olaf. Item de AP (Cajado do Vazio, Lança) no Karthus.",
+     "5": "Swain entra e pode segurar o tanque. Itens de dano de ataque (Sedenta por Sangue, Sinal de Sterak) ficam guardados no Gnar pro Smeech.",
+     "6": "Ideal 3 itens: 2 de tanque (Galio/Swain) + 1 que vá pra Kayle (Lâmina da Fúria de Guinsoo).",
+     "7": "Kayle desbloqueia: dê a ela Guinsoo, Manopla Adornada e Mangual do Guerreiro.",
+     "8": "Yorick fica com os de tanque (Placa, Warmog, Semblante). AP que sobrar vai na Mel.",
+     "9": "Smeech desbloqueia: Sedenta por Sangue, Sinal de Sterak e Determinação Titânica."
+    }
+   },
+   "posicoes": {
+    "Padrão": [
+     [
+      0,
+      1,
+      "Smeech"
+     ],
+     [
+      0,
+      2,
+      "Galio"
+     ],
+     [
+      0,
+      3,
+      "Yorick"
+     ],
+     [
+      0,
+      4,
+      "Olaf"
+     ],
+     [
+      0,
+      5,
+      "Camille"
+     ],
+     [
+      1,
+      3,
+      "Swain"
+     ],
+     [
+      3,
+      0,
+      "Kayle"
+     ],
+     [
+      3,
+      1,
+      "Mel"
+     ],
+     [
+      3,
+      2,
+      "Bard"
+     ]
+    ],
+    "vs Assassinos": [
+     [
+      0,
+      0,
+      "Yorick"
+     ],
+     [
+      0,
+      1,
+      "Smeech"
+     ],
+     [
+      0,
+      2,
+      "Galio"
+     ],
+     [
+      0,
+      3,
+      "Camille"
+     ],
+     [
+      1,
+      0,
+      "Swain"
+     ],
+     [
+      2,
+      0,
+      "Kayle"
+     ],
+     [
+      2,
+      1,
+      "Mel"
+     ],
+     [
+      3,
+      1,
+      "Bard"
+     ],
+     [
+      3,
+      0,
+      "Olaf"
+     ]
+    ],
+    "vs Magos/Área": [
+     [
+      0,
+      0,
+      "Yorick"
+     ],
+     [
+      0,
+      2,
+      "Smeech"
+     ],
+     [
+      0,
+      4,
+      "Galio"
+     ],
+     [
+      0,
+      6,
+      "Olaf"
+     ],
+     [
+      0,
+      1,
+      "Camille"
+     ],
+     [
+      1,
+      1,
+      "Swain"
+     ],
+     [
+      3,
+      0,
+      "Kayle"
+     ],
+     [
+      3,
+      6,
+      "Mel"
+     ],
+     [
+      3,
+      3,
+      "Bard"
+     ]
+    ],
+    "Canto": [
+     [
+      3,
+      0,
+      "Kayle"
+     ],
+     [
+      3,
+      1,
+      "Mel"
+     ],
+     [
+      2,
+      0,
+      "Bard"
+     ],
+     [
+      3,
+      2,
+      "Swain"
+     ],
+     [
+      1,
+      0,
+      "Yorick"
+     ],
+     [
+      1,
+      1,
+      "Smeech"
+     ],
+     [
+      1,
+      2,
+      "Galio"
+     ],
+     [
+      1,
+      3,
+      "Olaf"
+     ],
+     [
+      2,
+      3,
+      "Camille"
+     ]
+    ]
+   },
+   "dica_posicao": "Kayle no canto de trás. Yorick na frente dela pra segurar quem vier."
+  },
+  {
+   "nome": "Ziggs (Hyperpop)  [S+ / fácil]",
+   "plano": "Reroll: NÃO compra XP cedo. Nível 5 no 3-2 com 50+ de ouro e rola devagar acima de 50 pra Ziggs, Seraphine e Kobuko 3★. Depois: 6 no 3-7, 7 no 4-5, 8 no 5-2.",
+   "campeoes": [
+    {
+     "nome": "Ziggs",
+     "carry": true,
+     "itens": [
+      "Lâmina da Fúria de Guinsoo",
+      "Manopla Adornada",
+      "Mangual do Guerreiro"
+     ]
+    },
+    {
+     "nome": "Seraphine",
+     "carry": true,
+     "itens": [
+      "Lança de Shojin",
+      "Cajado do Vazio",
+      "Morellonomicon"
+     ]
+    },
+    {
+     "nome": "Kobuko",
+     "carry": true,
+     "itens": [
+      "Placa Gargolítica",
+      "Armadura de Warmog",
+      "Semblante Espiritual"
+     ]
+    },
+    {
+     "nome": "Teemo",
+     "itens": [
+      "Dente de Na'Shor",
+      "Manopla Adornada",
+      "Mangual do Guerreiro"
+     ]
+    },
+    {
+     "nome": "Lulu",
+     "itens": []
+    },
+    {
+     "nome": "Tristana",
+     "itens": []
+    },
+    {
+     "nome": "Garen",
+     "itens": []
+    },
+    {
+     "nome": "Swain",
+     "itens": []
+    }
+   ],
+   "augments": {
+    "Prata": [
+     "Cintos Adicionais",
+     "Conexões Perdidas"
+    ],
+    "Ouro": [
+     "Personalização Exclusiva II"
+    ],
+    "Prismático": [
+     "Covil do Barão"
+    ]
+   },
+   "dicas": "Atualize a loja 4 vezes antes do carrossel do estágio 2 pra desbloquear a Seraphine. Kobuko: Ziggs 2★ com 1 item. A Lulu segura os itens do Teemo até ele chegar.",
+   "niveis": {
+    "4": [
+     "Ziggs",
+     "Seraphine",
+     "Kobuko",
+     "Lulu"
+    ],
+    "5": [
+     "Ziggs",
+     "Seraphine",
+     "Kobuko",
+     "Lulu",
+     "Tristana"
+    ],
+    "6": [
+     "Ziggs",
+     "Seraphine",
+     "Kobuko",
+     "Lulu",
+     "Tristana",
+     "Swain"
+    ],
+    "7": [
+     "Ziggs",
+     "Seraphine",
+     "Kobuko",
+     "Lulu",
+     "Tristana",
+     "Swain",
+     "Garen"
+    ],
+    "8": [
+     "Ziggs",
+     "Kobuko",
+     "Seraphine",
+     "Teemo",
+     "Lulu",
+     "Tristana",
+     "Garen",
+     "Swain"
+    ]
+   },
+   "economia": "Reroll. Não compre XP cedo. No nível 5 (3-2), role devagar acima de 50 de ouro pra Kobuko e Ziggs 3★. No 6, role pra Seraphine, Tristana e Lulu. Depois: 7 no 4-5 e 8 no 5-2. Ziggs 2★ cedo é essencial.",
+   "posicao": [
+    [
+     0,
+     2,
+     "Garen"
+    ],
+    [
+     0,
+     3,
+     "Kobuko"
+    ],
+    [
+     0,
+     4,
+     "Swain"
+    ],
+    [
+     3,
+     0,
+     "Teemo"
+    ],
+    [
+     3,
+     1,
+     "Ziggs"
+    ],
+    [
+     3,
+     2,
+     "Seraphine"
+    ],
+    [
+     3,
+     3,
+     "Lulu"
+    ],
+    [
+     3,
+     6,
+     "Tristana"
+    ]
+   ],
+   "codigo": "0240141041642742d431434444000000TFTSet19",
+   "codigos": {
+    "4": {
+     "codigo": "02410416427444000000000000000000TFTSet19",
+     "faltando": []
+    },
+    "5": {
+     "codigo": "02410416427434444000000000000000TFTSet19",
+     "faltando": []
+    },
+    "6": {
+     "codigo": "0241041642742d434444000000000000TFTSet19",
+     "faltando": []
+    },
+    "7": {
+     "codigo": "0240141041642742d434444000000000TFTSet19",
+     "faltando": []
+    },
+    "8": {
+     "codigo": "0240141041642742d431434444000000TFTSet19",
+     "faltando": []
+    }
+   },
+   "itens_plano": {
+    "prioridade": "CARRY (Ziggs) e TANQUE (Kobuko) juntos desde o começo. Comp de reroll: o time do início é o time final, então os itens já vão direto nas unidades certas.",
+    "componentes": [
+     "Cinto",
+     "Luvas",
+     "Arco Recurvo",
+     "Cota de Malha",
+     "Bastão"
+    ],
+    "niveis": {
+     "4": "Ziggs: Lâmina da Fúria de Guinsoo ou Manopla Adornada. Kobuko: Placa Gargolítica ou Armadura de Warmog. O Kobuko só desbloqueia com Ziggs 2★ segurando 1 item, então dê item ao Ziggs cedo.",
+     "5": "Role devagar acima de 50 de ouro. Mangual do Guerreiro completa o Ziggs. Segundo item de tanque no Kobuko.",
+     "6": "Seraphine: Lança de Shojin, Cajado do Vazio, Morellonomicon.",
+     "7": "A Lulu segura os itens do Teemo: Dente de Na'Shor, Manopla Adornada e Mangual do Guerreiro.",
+     "8": "Teemo chegou: venda a Lulu ou passe os itens dela pro Teemo. Garen pode levar o tanque que sobrar."
+    }
+   },
+   "posicoes": {
+    "Padrão": [
+     [
+      0,
+      2,
+      "Garen"
+     ],
+     [
+      0,
+      3,
+      "Kobuko"
+     ],
+     [
+      0,
+      4,
+      "Swain"
+     ],
+     [
+      3,
+      0,
+      "Teemo"
+     ],
+     [
+      3,
+      1,
+      "Ziggs"
+     ],
+     [
+      3,
+      2,
+      "Seraphine"
+     ],
+     [
+      3,
+      3,
+      "Lulu"
+     ],
+     [
+      3,
+      6,
+      "Tristana"
+     ]
+    ],
+    "vs Assassinos": [
+     [
+      0,
+      0,
+      "Kobuko"
+     ],
+     [
+      0,
+      1,
+      "Garen"
+     ],
+     [
+      2,
+      0,
+      "Ziggs"
+     ],
+     [
+      2,
+      1,
+      "Seraphine"
+     ],
+     [
+      3,
+      1,
+      "Teemo"
+     ],
+     [
+      3,
+      2,
+      "Lulu"
+     ],
+     [
+      3,
+      3,
+      "Tristana"
+     ],
+     [
+      3,
+      0,
+      "Swain"
+     ]
+    ],
+    "vs Magos/Área": [
+     [
+      0,
+      0,
+      "Kobuko"
+     ],
+     [
+      0,
+      2,
+      "Garen"
+     ],
+     [
+      0,
+      4,
+      "Swain"
+     ],
+     [
+      3,
+      0,
+      "Ziggs"
+     ],
+     [
+      3,
+      6,
+      "Seraphine"
+     ],
+     [
+      3,
+      3,
+      "Teemo"
+     ],
+     [
+      2,
+      1,
+      "Lulu"
+     ],
+     [
+      2,
+      5,
+      "Tristana"
+     ]
+    ],
+    "Canto": [
+     [
+      3,
+      0,
+      "Ziggs"
+     ],
+     [
+      3,
+      1,
+      "Seraphine"
+     ],
+     [
+      2,
+      0,
+      "Teemo"
+     ],
+     [
+      3,
+      2,
+      "Lulu"
+     ],
+     [
+      2,
+      1,
+      "Tristana"
+     ],
+     [
+      1,
+      0,
+      "Kobuko"
+     ],
+     [
+      1,
+      1,
+      "Garen"
+     ],
+     [
+      1,
+      2,
+      "Swain"
+     ]
+    ]
+   },
+   "dica_posicao": "Ziggs e Seraphine juntos atrás do Kobuko. Teemo no canto oposto ao maior perigo."
+  },
+  {
+   "nome": "Jinx (Jazz)  [A]",
+   "plano": "Fast 8/9: nível 6 no 3-2, 7 no 4-1, 8 no 4-2 pra estabilizar, 9 no 5-2 pra rolar pelos 5 custos. Comp de late game, então cuide da economia.",
+   "campeoes": [
+    {
+     "nome": "Jinx",
+     "carry": true,
+     "itens": [
+      "Lâmina da Fúria de Guinsoo",
+      "Gume do Infinito",
+      "Último Sussurro"
+     ]
+    },
+    {
+     "nome": "Shyvana",
+     "carry": true,
+     "itens": [
+      "Placa Gargolítica",
+      "Semblante Espiritual",
+      "Armadura de Warmog"
+     ]
+    },
+    {
+     "nome": "Mel",
+     "itens": [
+      "Cajado do Vazio",
+      "Morellonomicon",
+      "Efeito Azul"
+     ]
+    },
+    {
+     "nome": "Smeech",
+     "itens": [
+      "Sinal de Sterak",
+      "Sedenta por Sangue",
+      "Determinação Titânica"
+     ]
+    },
+    {
+     "nome": "Yuumi",
+     "itens": []
+    },
+    {
+     "nome": "Galio",
+     "itens": []
+    },
+    {
+     "nome": "Braum",
+     "itens": []
+    },
+    {
+     "nome": "Lucian",
+     "itens": []
+    },
+    {
+     "nome": "Annie",
+     "itens": []
+    }
+   ],
+   "augments": {
+    "Prata": [
+     "Especialista em Fim de Jogo",
+     "Entrega de Campeão",
+     "Um, Dois, Cinco!"
+    ],
+    "Ouro": [
+     "Personalização Exclusiva II",
+     "Bronze é Vida II"
+    ],
+    "Prismático": [
+     "Mobilidade Crescente"
+    ]
+   },
+   "dicas": "Não coloque emblema na Jinx, ela precisa dos 3 itens de dano. Chegando no nível 10, coloque Rell ou Yone.",
+   "niveis": {
+    "4": [
+     "Elise",
+     "Yunara",
+     "Annie",
+     "Sett"
+    ],
+    "5": [
+     "Elise",
+     "Yunara",
+     "Annie",
+     "Sett",
+     "Galio"
+    ],
+    "6": [
+     "Elise",
+     "Yunara",
+     "Annie",
+     "Sett",
+     "Galio",
+     "Briar"
+    ],
+    "7": [
+     "Annie",
+     "Sett",
+     "Galio",
+     "Briar",
+     "Elise",
+     "Yunara",
+     "Jinx"
+    ],
+    "8": [
+     "Jinx",
+     "Mel",
+     "Yuumi",
+     "Shyvana",
+     "Galio",
+     "Annie",
+     "Braum",
+     "Lucian"
+    ],
+    "9": [
+     "Jinx",
+     "Shyvana",
+     "Mel",
+     "Yuumi",
+     "Smeech",
+     "Galio",
+     "Braum",
+     "Lucian",
+     "Annie"
+    ]
+   },
+   "economia": "Fast 8/9. Nível 6 no 3-2, 7 no 4-1, 8 no 4-2 pra estabilizar, 9 no 5-2 pra rolar pelos 5 custos. Comp de fim de jogo: economia é o mais importante.",
+   "posicao": [
+    [
+     0,
+     2,
+     "Galio"
+    ],
+    [
+     0,
+     3,
+     "Shyvana"
+    ],
+    [
+     0,
+     4,
+     "Braum"
+    ],
+    [
+     0,
+     5,
+     "Smeech"
+    ],
+    [
+     1,
+     3,
+     "Annie"
+    ],
+    [
+     3,
+     0,
+     "Jinx"
+    ],
+    [
+     3,
+     1,
+     "Mel"
+    ],
+    [
+     3,
+     2,
+     "Yuumi"
+    ],
+    [
+     3,
+     6,
+     "Lucian"
+    ]
+   ],
+   "codigo": "023f03f640040941541942942a441000TFTSet19",
+   "codigos": {
+    "4": {
+     "codigo": "023f03fd428440000000000000000000TFTSet19",
+     "faltando": []
+    },
+    "5": {
+     "codigo": "023f03fd400428440000000000000000TFTSet19",
+     "faltando": []
+    },
+    "6": {
+     "codigo": "023f03f73fd400428440000000000000TFTSet19",
+     "faltando": []
+    },
+    "7": {
+     "codigo": "023f03f73fd400409428440000000000TFTSet19",
+     "faltando": []
+    },
+    "8": {
+     "codigo": "023f03f6400409415419429441000000TFTSet19",
+     "faltando": []
+    },
+    "9": {
+     "codigo": "023f03f640040941541942942a441000TFTSet19",
+     "faltando": []
+    }
+   },
+   "itens_plano": {
+    "prioridade": "TANQUE e economia primeiro. É comp de fim de jogo: os itens da Jinx ficam guardados na Yunara.",
+    "componentes": [
+     "Cinto",
+     "Lágrima",
+     "Arco Recurvo",
+     "Espada G.p.C.",
+     "Luvas"
+    ],
+    "niveis": {
+     "4": "Item de tanque no Sett ou na Elise (Placa Gargolítica, Semblante Espiritual). Se tiver Arco + Bastão, Lâmina da Fúria de Guinsoo na Yunara.",
+     "5": "Itens de AP (Cajado do Vazio, Efeito Azul) na Annie. Galio pode segurar tanque.",
+     "6": "Ideal 3 itens: 1-2 de tanque + Guinsoo na Yunara. A Briar entra e ajuda na linha de frente.",
+     "7": "Jinx entrou: passe Guinsoo, Gume do Infinito e Último Sussurro da Yunara pra ela.",
+     "8": "Shyvana fica com os de tanque (Placa, Semblante, Warmog). Itens de AP vão pra Mel.",
+     "9": "Smeech: Sinal de Sterak, Sedenta por Sangue, Determinação Titânica."
+    }
+   },
+   "posicoes": {
+    "Padrão": [
+     [
+      0,
+      2,
+      "Galio"
+     ],
+     [
+      0,
+      3,
+      "Shyvana"
+     ],
+     [
+      0,
+      4,
+      "Braum"
+     ],
+     [
+      0,
+      5,
+      "Smeech"
+     ],
+     [
+      1,
+      3,
+      "Annie"
+     ],
+     [
+      3,
+      0,
+      "Jinx"
+     ],
+     [
+      3,
+      1,
+      "Mel"
+     ],
+     [
+      3,
+      2,
+      "Yuumi"
+     ],
+     [
+      3,
+      6,
+      "Lucian"
+     ]
+    ],
+    "vs Assassinos": [
+     [
+      0,
+      0,
+      "Shyvana"
+     ],
+     [
+      0,
+      1,
+      "Braum"
+     ],
+     [
+      0,
+      2,
+      "Smeech"
+     ],
+     [
+      1,
+      0,
+      "Annie"
+     ],
+     [
+      2,
+      0,
+      "Jinx"
+     ],
+     [
+      3,
+      1,
+      "Mel"
+     ],
+     [
+      3,
+      2,
+      "Yuumi"
+     ],
+     [
+      3,
+      3,
+      "Lucian"
+     ],
+     [
+      3,
+      0,
+      "Galio"
+     ]
+    ],
+    "vs Magos/Área": [
+     [
+      0,
+      0,
+      "Shyvana"
+     ],
+     [
+      0,
+      2,
+      "Galio"
+     ],
+     [
+      0,
+      4,
+      "Braum"
+     ],
+     [
+      0,
+      6,
+      "Smeech"
+     ],
+     [
+      1,
+      1,
+      "Annie"
+     ],
+     [
+      3,
+      0,
+      "Jinx"
+     ],
+     [
+      3,
+      6,
+      "Mel"
+     ],
+     [
+      3,
+      3,
+      "Yuumi"
+     ],
+     [
+      2,
+      1,
+      "Lucian"
+     ]
+    ],
+    "Canto": [
+     [
+      3,
+      0,
+      "Jinx"
+     ],
+     [
+      3,
+      1,
+      "Mel"
+     ],
+     [
+      2,
+      0,
+      "Yuumi"
+     ],
+     [
+      3,
+      2,
+      "Lucian"
+     ],
+     [
+      2,
+      1,
+      "Annie"
+     ],
+     [
+      1,
+      0,
+      "Shyvana"
+     ],
+     [
+      1,
+      1,
+      "Galio"
+     ],
+     [
+      1,
+      2,
+      "Braum"
+     ],
+     [
+      1,
+      3,
+      "Smeech"
+     ]
+    ]
+   },
+   "dica_posicao": "Jinx no canto de trás com Shyvana na frente dela. A Mel fica perto pra ajudar no dano."
+  }
+ ],
+ "componentes": [
+  "Espada G.p.C.",
+  "Arco Recurvo",
+  "Bastão",
+  "Lágrima",
+  "Cota de Malha",
+  "Capa Negatron",
+  "Cinto",
+  "Luvas",
+  "Espátula"
+ ],
+ "receitas": [
+  [
+   "Espada G.p.C.",
+   "Espada G.p.C.",
+   "Lâmina Mortal"
+  ],
+  [
+   "Espada G.p.C.",
+   "Arco Recurvo",
+   "Mata-Gigantes"
+  ],
+  [
+   "Espada G.p.C.",
+   "Bastão",
+   "Pistola Laminar Hextec"
+  ],
+  [
+   "Espada G.p.C.",
+   "Lágrima",
+   "Lança de Shojin"
+  ],
+  [
+   "Espada G.p.C.",
+   "Cota de Malha",
+   "Limiar da Noite"
+  ],
+  [
+   "Espada G.p.C.",
+   "Capa Negatron",
+   "Sedenta por Sangue"
+  ],
+  [
+   "Espada G.p.C.",
+   "Cinto",
+   "Sinal de Sterak"
+  ],
+  [
+   "Espada G.p.C.",
+   "Luvas",
+   "Gume do Infinito"
+  ],
+  [
+   "Arco Recurvo",
+   "Arco Recurvo",
+   "Efeito Vermelho"
+  ],
+  [
+   "Arco Recurvo",
+   "Bastão",
+   "Lâmina da Fúria de Guinsoo"
+  ],
+  [
+   "Arco Recurvo",
+   "Lágrima",
+   "Cajado do Vazio"
+  ],
+  [
+   "Arco Recurvo",
+   "Cota de Malha",
+   "Determinação Titânica"
+  ],
+  [
+   "Arco Recurvo",
+   "Capa Negatron",
+   "Fúria do Cráquem"
+  ],
+  [
+   "Arco Recurvo",
+   "Cinto",
+   "Dente de Na'Shor"
+  ],
+  [
+   "Arco Recurvo",
+   "Luvas",
+   "Último Sussurro"
+  ],
+  [
+   "Arco Recurvo",
+   "Espátula",
+   "Emblema de Música Clássica"
+  ],
+  [
+   "Bastão",
+   "Bastão",
+   "Capuz da Morte de Rabadon"
+  ],
+  [
+   "Bastão",
+   "Lágrima",
+   "Cajado do Arcanjo"
+  ],
+  [
+   "Bastão",
+   "Cota de Malha",
+   "Stemmaguarda"
+  ],
+  [
+   "Bastão",
+   "Capa Negatron",
+   "Centelha Iônica"
+  ],
+  [
+   "Bastão",
+   "Cinto",
+   "Morellonomicon"
+  ],
+  [
+   "Bastão",
+   "Luvas",
+   "Manopla Adornada"
+  ],
+  [
+   "Lágrima",
+   "Lágrima",
+   "Efeito Azul"
+  ],
+  [
+   "Lágrima",
+   "Cota de Malha",
+   "Juramento do Protetor"
+  ],
+  [
+   "Lágrima",
+   "Capa Negatron",
+   "Elmo Adaptativo"
+  ],
+  [
+   "Lágrima",
+   "Cinto",
+   "Semblante Espiritual"
+  ],
+  [
+   "Lágrima",
+   "Luvas",
+   "Mão da Justiça"
+  ],
+  [
+   "Cota de Malha",
+   "Cota de Malha",
+   "Colete Espinhoso"
+  ],
+  [
+   "Cota de Malha",
+   "Capa Negatron",
+   "Placa Gargolítica"
+  ],
+  [
+   "Cota de Malha",
+   "Cinto",
+   "Capa de Fogo Solar"
+  ],
+  [
+   "Cota de Malha",
+   "Luvas",
+   "Coração Inabalável"
+  ],
+  [
+   "Capa Negatron",
+   "Capa Negatron",
+   "Garra do Dragão"
+  ],
+  [
+   "Capa Negatron",
+   "Cinto",
+   "Proteção Imutável"
+  ],
+  [
+   "Capa Negatron",
+   "Luvas",
+   "Mercúrio"
+  ],
+  [
+   "Capa Negatron",
+   "Espátula",
+   "Emblema do Ionic Spark"
+  ],
+  [
+   "Cinto",
+   "Cinto",
+   "Armadura de Warmog"
+  ],
+  [
+   "Cinto",
+   "Luvas",
+   "Mangual do Guerreiro"
+  ],
+  [
+   "Luvas",
+   "Luvas",
+   "Luvas do Ladrão"
+  ],
+  [
+   "Espátula",
+   "Espátula",
+   "Coroa de Estrategista"
+  ]
+ ],
+ "economia_geral": [
+  "Juros: +1 de ouro a cada 10 guardados (máx. +5 com 50).",
+  "Sequência de vitórias ou derrotas dá ouro extra. Evite ficar alternando.",
+  "Níveis padrão: 4 no 2-1, 5 no 2-5, 6 no 3-2, 7 no 4-1, 8 no 4-2.",
+  "Só role abaixo de 50 se for reroll ou se a vida estiver baixa.",
+  "Vida abaixo de 40: gaste pra estabilizar o time.",
+  "Venda unidades do banco que não vai usar. Ouro parado no banco não dá juros.",
+  "Antes de rolar forte, suba de nível primeiro (mais chance de custo alto)."
+ ],
+ "tracos": {
+  "Miss Fortune": [
+   "8-bit",
+   "Hitmaker"
+  ],
+  "Taric": [
+   "Pop Praiano",
+   "Colosso"
+  ],
+  "Zoe": [
+   "Pop Praiano",
+   "Arcanista"
+  ],
+  "Ashe": [
+   "Pop Praiano",
+   "Acelerado"
+  ],
+  "Renekton": [
+   "Pop Praiano",
+   "Líder de Banda"
+  ],
+  "Syndra": [
+   "Pop Praiano",
+   "Coreógrafo"
+  ],
+  "Graves": [
+   "Pop Praiano",
+   "Renegado"
+  ],
+  "Zac": [
+   "Pop Praiano",
+   "Colosso"
+  ],
+  "Taliyah": [
+   "Pop Praiano",
+   "Bis"
+  ],
+  "Rell": [
+   "Mestra das Batidas",
+   "R&B"
+  ],
+  "Rakan": [
+   "Boy Band",
+   "Coreógrafo"
+  ],
+  "Katarina": [
+   "Música Clássica",
+   "Dizimador"
+  ],
+  "Nasus": [
+   "Música Clássica",
+   "Guarda-costas"
+  ],
+  "Renata Glasc": [
+   "Música Clássica",
+   "Coreógrafo"
+  ],
+  "Samira": [
+   "Música Clássica",
+   "Renegado",
+   "Disparador Elusivo"
+  ],
+  "Jhin": [
+   "Música Clássica",
+   "Bis"
+  ],
+  "Thresh": [
+   "Música Clássica",
+   "Líder de Banda"
+  ],
+  "Vladimir": [
+   "Música Clássica",
+   "Arcanista"
+  ],
+  "Malzahar": [
+   "Compositor",
+   "Prodígio"
+  ],
+  "Alistar": [
+   "Country"
+  ],
+  "Nunu & Willump": [
+   "Discoteca",
+   "Líder de Banda"
+  ],
+  "Jax": [
+   "EDM",
+   "Guarda-costas",
+   "Acelerado"
+  ],
+  "Vi": [
+   "EDM",
+   "Colosso"
+  ],
+  "Amumu": [
+   "Emo"
+  ],
+  "Akali": [
+   "Freestyle",
+   "K/DA",
+   "True Damage"
+  ],
+  "Zeri": [
+   "Gótica",
+   "Acelerado"
+  ],
+  "Wukong": [
+   "Gu Feng"
+  ],
+  "Xayah": [
+   "Gu Feng",
+   "Hitmaker"
+  ],
+  "Janna": [
+   "Gu Feng",
+   "Abençoada pelo Vento",
+   "Prodígio"
+  ],
+  "Lee Sin": [
+   "Gu Feng"
+  ],
+  "Kayn": [
+   "Heartsteel",
+   "Dizimador"
+  ],
+  "Sett": [
+   "Heartsteel",
+   "Líder de Banda"
+  ],
+  "Ezreal": [
+   "Heartsteel",
+   "Bis"
+  ],
+  "K'Sante": [
+   "Heartsteel",
+   "Guarda-costas"
+  ],
+  "Alune": [
+   "Heartsteel",
+   "Empresário",
+   "Prodígio"
+  ],
+  "Yone": [
+   "Heartsteel",
+   "Dizimador"
+  ],
+  "Aphelios": [
+   "Heartsteel"
+  ],
+  "Teemo": [
+   "Hypador",
+   "Hyperpop"
+  ],
+  "Kobuko": [
+   "Hyperpop",
+   "Líder de Banda"
+  ],
+  "Ziggs": [
+   "Hyperpop",
+   "Arcanista",
+   "Acelerado"
+  ],
+  "Lulu": [
+   "Hyperpop",
+   "Coreógrafo"
+  ],
+  "Tristana": [
+   "Hyperpop",
+   "Hitmaker"
+  ],
+  "Illaoi": [
+   "Illbeats",
+   "Líder de Banda"
+  ],
+  "Braum": [
+   "Illbeats",
+   "Colosso"
+  ],
+  "Draven": [
+   "Illbeats",
+   "Disparador Elusivo"
+  ],
+  "Yuumi": [
+   "Illbeats",
+   "Bis"
+  ],
+  "Seraphine": [
+   "Indie"
+  ],
+  "Elise": [
+   "Ionic Spark",
+   "Líder de Banda"
+  ],
+  "Yunara": [
+   "Ionic Spark",
+   "Acelerado"
+  ],
+  "Annie": [
+   "Ionic Spark",
+   "Arcanista",
+   "Colosso"
+  ],
+  "Lux": [
+   "Ionic Spark",
+   "Prodígio"
+  ],
+  "Briar": [
+   "Ionic Spark",
+   "Dizimador"
+  ],
+  "Tibbers": [
+   "Ionic Spark",
+   "Guarda-costas"
+  ],
+  "Aurora": [
+   "Ionic Spark",
+   "Renegado"
+  ],
+  "Jinx": [
+   "Ionic Spark",
+   "Hitmaker"
+  ],
+  "Shyvana": [
+   "Ionic Spark",
+   "Líder de Banda"
+  ],
+  "Gwen": [
+   "Ionic Spark",
+   "Coração Melódico"
+  ],
+  "Lucian": [
+   "Jazz",
+   "Bis",
+   "Hitmaker"
+  ],
+  "Bard": [
+   "Jazz",
+   "Acelerado"
+  ],
+  "Galio": [
+   "Jazz",
+   "Líder de Banda"
+  ],
+  "Smeech": [
+   "Jazz",
+   "Dizimador"
+  ],
+  "Lillia": [
+   "K/DA",
+   "Guarda-costas"
+  ],
+  "Neeko": [
+   "K/DA",
+   "Bis",
+   "Prodígio"
+  ],
+  "Gragas": [
+   "K/DA",
+   "Colosso"
+  ],
+  "Evelynn": [
+   "K/DA",
+   "Renegado"
+  ],
+  "Kai'Sa": [
+   "K/DA",
+   "Disparador Elusivo"
+  ],
+  "Ahri": [
+   "K/DA",
+   "Coreógrafo"
+  ],
+  "Leona": [
+   "K/DA",
+   "Guarda-costas",
+   "Empresário"
+  ],
+  "Nidalee": [
+   "Mariachi",
+   "Coreógrafo"
+  ],
+  "Baron Nashor": [
+   "Banda de um Monstro Só"
+  ],
+  "Gnar": [
+   "Pentakill",
+   "Disparador Elusivo"
+  ],
+  "Olaf": [
+   "Pentakill",
+   "Rock",
+   "Colosso"
+  ],
+  "Karthus": [
+   "Pentakill",
+   "Arcanista"
+  ],
+  "Viego": [
+   "Pentakill",
+   "Coreógrafo",
+   "Dizimador"
+  ],
+  "Kayle": [
+   "Pentakill",
+   "Acelerado"
+  ],
+  "Yorick": [
+   "Pentakill",
+   "Colosso"
+  ],
+  "Mordekaiser": [
+   "Pentakill"
+  ],
+  "Sona": [
+   "Produtora",
+   "Collab"
+  ],
+  "Mel": [
+   "R&B",
+   "Arcanista"
+  ],
+  "Dr. Mundo": [
+   "Magnata das Gravações",
+   "Empresário"
+  ],
+  "Varus": [
+   "Rock",
+   "Bis"
+  ],
+  "Camille": [
+   "Rock",
+   "Dizimador"
+  ],
+  "Swain": [
+   "Rock",
+   "Arcanista",
+   "Líder de Banda"
+  ],
+  "Locke": [
+   "Rock",
+   "Acelerado"
+  ],
+  "Vayne": [
+   "Rock",
+   "Disparador Elusivo"
+  ],
+  "Pyke": [
+   "Rock",
+   "Renegado"
+  ],
+  "Garen": [
+   "Synthwave",
+   "Coreógrafo"
+  ],
+  "Twisted Fate": [
+   "Dançarino de Tango",
+   "Disparador Elusivo"
+  ],
+  "Kennen": [
+   "True Damage",
+   "Guarda-costas"
+  ],
+  "Qiyana": [
+   "True Damage",
+   "Renegado"
+  ],
+  "Ekko": [
+   "True Damage",
+   "Colosso",
+   "Prodígio"
+  ],
+  "Senna": [
+   "True Damage",
+   "Hitmaker"
+  ],
+  "Yasuo": [
+   "True Damage",
+   "Dizimador"
+  ]
+ },
+ "limiares": {
+  "8-bit": [
+   1
+  ],
+  "Pop Praiano": [
+   3,
+   5,
+   7
+  ],
+  "Mestra das Batidas": [
+   1
+  ],
+  "Boy Band": [
+   1
+  ],
+  "Música Clássica": [
+   2,
+   4,
+   6
+  ],
+  "Compositor": [
+   1
+  ],
+  "Country": [
+   1
+  ],
+  "Discoteca": [
+   1
+  ],
+  "EDM": [
+   2
+  ],
+  "Emo": [
+   1
+  ],
+  "Freestyle": [
+   1
+  ],
+  "Gótica": [
+   1
+  ],
+  "Gu Feng": [
+   2,
+   3,
+   4
+  ],
+  "Heartsteel": [
+   1,
+   3,
+   5,
+   7,
+   10
+  ],
+  "Hypador": [
+   1
+  ],
+  "Hyperpop": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "Illbeats": [
+   2,
+   3,
+   4
+  ],
+  "Indie": [
+   1
+  ],
+  "Ionic Spark": [
+   3,
+   5,
+   7,
+   10
+  ],
+  "Jazz": [
+   2,
+   3,
+   4
+  ],
+  "K/DA": [
+   3,
+   5,
+   7,
+   10,
+   13,
+   15,
+   21
+  ],
+  "Mariachi": [
+   1
+  ],
+  "Coração Melódico": [
+   1
+  ],
+  "Banda de um Monstro Só": [
+   1
+  ],
+  "Pentakill": [
+   3,
+   5,
+   7
+  ],
+  "Produtora": [
+   1
+  ],
+  "R&B": [
+   1,
+   2
+  ],
+  "Magnata das Gravações": [
+   1
+  ],
+  "Rock": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "Synthwave": [
+   1
+  ],
+  "Dançarino de Tango": [
+   1
+  ],
+  "True Damage": [
+   3,
+   5
+  ],
+  "Abençoada pelo Vento": [
+   1
+  ],
+  "Arcanista": [
+   2,
+   4,
+   6
+  ],
+  "Guarda-costas": [
+   2,
+   4,
+   6
+  ],
+  "Coreógrafo": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "Collab": [
+   3,
+   5
+  ],
+  "Bis": [
+   2,
+   4
+  ],
+  "Líder de Banda": [
+   2,
+   4,
+   6
+  ],
+  "Hitmaker": [
+   2,
+   4
+  ],
+  "Colosso": [
+   2,
+   4,
+   6
+  ],
+  "Empresário": [
+   2,
+   3,
+   4
+  ],
+  "Prodígio": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "Renegado": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "Dizimador": [
+   2,
+   4,
+   6
+  ],
+  "Acelerado": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "Disparador Elusivo": [
+   2,
+   3,
+   4
+  ]
+ },
+ "nomes_pt": {
+  "Bard": "Bardo",
+  "Baron Nashor": "Barão Na'Shor",
+  "Nunu & Willump": "Nunu e Willump"
+ },
+ "dicas_itens_gerais": [
+  "Monte itens cedo: ganhar rodadas no estágio 2 e 3 economiza muita vida. Componente parado no banco não ajuda.",
+  "Na dúvida, item de tanque é o mais flexível: serve em quase qualquer linha de frente.",
+  "Vender um campeão devolve os itens dele pro banco. Assim você passa os itens do segurador pro carry final.",
+  "No carrossel, pegue o componente da lista da comp. Se ele não estiver lá, pegue Cinto ou Luvas.",
+  "Top 4 é o objetivo: se a vida cair abaixo de 40, monte o que der e estabilize, mesmo fugindo um pouco da comp."
+ ],
+ "confrontos": {
+  "Padrão": {
+   "contra": "Uso geral, quando não sabe o que vai enfrentar.",
+   "dicas": [
+    "Tanques na frente, carry no canto de trás.",
+    "Olhe o tabuleiro do adversário no começo da rodada (clique no nome dele) e troque se precisar."
+   ]
+  },
+  "vs Assassinos": {
+   "contra": "Viego (Dizimador), Qiyana/Evelynn (Renegado), Yone/Yasuo, Pyke: unidades que pulam no fundo.",
+   "dicas": [
+    "Assassino pula pro fundo: coloque uma isca (unidade barata ou tanque) no canto de trás.",
+    "Traga o carry uma fileira pra frente e deixe o time junto pra ele receber ajuda.",
+    "Mercúrio no carry ou um tanque com provocação do lado ajudam muito."
+   ]
+  },
+  "vs Magos/Área": {
+   "contra": "Ziggs/Seraphine (Hyperpop), Ahri/Alune (Coreógrafo), Taliyah (Pop Praiano), Jinx com foguetes.",
+   "dicas": [
+    "Espalhe o time: deixe uma casa vazia entre as unidades pro dano em área pegar menos gente.",
+    "Carries em cantos opostos: a magia não pega os dois.",
+    "Garra do Dragão e Elmo Adaptativo ajudam contra AP."
+   ]
+  },
+  "Canto": {
+   "contra": "Front to front (Jax Guarda-costas, Viego Dizimador) e atiradores de longe (Vayne, Jhin, Jinx).",
+   "dicas": [
+    "Todo mundo num canto: o inimigo precisa andar e só alguns alcançam o seu time.",
+    "Tanques formam uma parede em volta do carry.",
+    "Coloque o canto do lado oposto ao carry inimigo pra ele demorar a chegar."
+   ]
+  }
+ },
+ "icones": {
+  "itens": {
+   "Emblema de Música Clássica": "DA_Virtuosos19_Emblem.png",
+   "Luvas do Ladrão": "DA_ThiefsGloves.png",
+   "Sinal de Sterak": "DA_SteraksGage.png",
+   "Garra do Dragão": "DA_DragonsClaw.png",
+   "Gume do Infinito": "DA_InfinityEdge.png",
+   "Cinto": "DA_Component_GiantsBelt.png",
+   "Espátula": "DA_Component_Spatula.png",
+   "Cajado do Vazio": "DA_VoidStaff.png",
+   "Cajado do Arcanjo": "DA_ArchangelsStaff.png",
+   "Juramento do Protetor": "DA_ProtectorsVow.png",
+   "Último Sussurro": "DA_LastWhisper.png",
+   "Lança de Shojin": "DA_SpearOfShojin.png",
+   "Mercúrio": "DA_Quicksilver.png",
+   "Coroa de Estrategista": "DA_TacticiansCrown.png",
+   "Sedenta por Sangue": "DA_Bloodthirster.png",
+   "Efeito Azul": "DA_BlueBuff.png",
+   "Capa Negatron": "DA_Component_NegatronCloak.png",
+   "Colete Espinhoso": "DA_BrambleVest.png",
+   "Lâmina Mortal": "DA_Deathblade.png",
+   "Espada G.p.C.": "DA_Component_BFSword.png",
+   "Limiar da Noite": "DA_EdgeOfNight.png",
+   "Efeito Vermelho": "DA_RedBuff.png",
+   "Placa Gargolítica": "DA_GargoyleStoneplate.png",
+   "Capuz da Morte de Rabadon": "DA_RabadonsDeathcap.png",
+   "Centelha Iônica": "DA_IonicSpark.png",
+   "Stemmaguarda": "DA_Crownguard.png",
+   "Emblema do Ionic Spark": "DA_IonicSpark19_Emblem.png",
+   "Luvas": "DA_Component_SparringGloves.png",
+   "Lâmina da Fúria de Guinsoo": "DA_GuinsoosRageblade.png",
+   "Bastão": "DA_Component_NeedlesslyLargeRod.png",
+   "Semblante Espiritual": "DA_SpiritVisage.png",
+   "Cota de Malha": "DA_Component_ChainVest.png",
+   "Armadura de Warmog": "DA_WarmogsArmor.png",
+   "Pistola Laminar Hextec": "DA_HextechGunblade.png",
+   "Mangual do Guerreiro": "DA_StrikersFlail.png",
+   "Mata-Gigantes": "DA_GiantSlayer.png",
+   "Mão da Justiça": "DA_HandOfJustice.png",
+   "Elmo Adaptativo": "DA_AdaptiveHelm.png",
+   "Fúria do Cráquem": "DA_KrakensFury.png",
+   "Determinação Titânica": "DA_TitansResolve.png",
+   "Proteção Imutável": "DA_Evenshroud.png",
+   "Capa de Fogo Solar": "DA_SunfireCape.png",
+   "Morellonomicon": "DA_Morellonomicon.png",
+   "Arco Recurvo": "DA_Component_RecurveBow.png",
+   "Coração Inabalável": "DA_SteadfastHeart.png",
+   "Manopla Adornada": "DA_JeweledGauntlet.png",
+   "Lágrima": "DA_Component_TearOfTheGoddess.png",
+   "Dente de Na'Shor": "DA_NashorsTooth.png"
+  },
+  "campeoes": {
+   "Katarina": "DA_Katarina19.png",
+   "Alune": "DA_Alune19.png",
+   "Jinx": "DA_Jinx19.png",
+   "Bard": "DA_Bard19.png",
+   "Sett": "DA_Sett19.png",
+   "Evelynn": "DA_Evelynn19.png",
+   "Tristana": "DA_Tristana19.png",
+   "Varus": "DA_Varus19.png",
+   "Twisted Fate": "DA_TwistedFate19.png",
+   "Lulu": "DA_Lulu19.png",
+   "Draven": "DA_Draven19.png",
+   "Zac": "DA_Zac19.png",
+   "Lillia": "DA_Lillia19.png",
+   "Teemo": "DA_Teemo19.png",
+   "Pyke": "DA_Pyke19.png",
+   "Kobuko": "DA_Kobuko19.png",
+   "Leona": "DA_Leona19.png",
+   "Ahri": "DA_19_Ahri.png",
+   "Garen": "DA_Garen19.png",
+   "Yorick": "DA_Yorick19.png",
+   "Neeko": "DA_Neeko19.png",
+   "Kayle": "DA_Kayle19.png",
+   "Yuumi": "DA_Yuumi19.png",
+   "Jhin": "DA_Jhin19.png",
+   "Gnar": "DA_Gnar19.png",
+   "Taric": "DA_Taric19.png",
+   "Viego": "DA_Viego19.png",
+   "Lucian": "DA_Lucian19.png",
+   "Galio": "DA_Galio19.png",
+   "Kai'Sa": "DA_Kaisa19.png",
+   "Olaf": "DA_Olaf19.png",
+   "Renata Glasc": "DA_RenataGlasc19.png",
+   "Mel": "DA_Mel19.png",
+   "Braum": "DA_Braum19.png",
+   "Annie": "DA_Annie19.png",
+   "Nasus": "DA_Nasus19.png",
+   "Seraphine": "DA_Seraphine19_Indie.png",
+   "K'Sante": "DA_KSante19.png",
+   "Elise": "DA_Elise19.png",
+   "Vayne": "DA_Vayne19.png",
+   "Vladimir": "DA_Vladimir19.png",
+   "Karthus": "DA_Karthus19.png",
+   "Gragas": "DA_Gragas19.png",
+   "Smeech": "DA_Smeech19.png",
+   "Camille": "DA_Camille19.png",
+   "Yone": "DA_Yone19.png",
+   "Yunara": "DA_Yunara19.png",
+   "Briar": "DA_Briar19.png",
+   "Graves": "DA_Graves19.png",
+   "Akali": "DA_AkaliKDA19.png",
+   "Dr. Mundo": "DA_DrMundo19.png",
+   "Swain": "DA_Swain19.png",
+   "Shyvana": "DA_Shyvana19.png",
+   "Ekko": "DA_Ekko19.png",
+   "Ziggs": "DA_Ziggs19.png",
+   "Malzahar": "DA_Malzahar19.png",
+   "Thresh": "DA_Thresh19.png",
+   "Samira": "DA_Samira19.png"
+  }
+ }
+}
