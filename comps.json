@@ -2438,7 +2438,8 @@
   "Capa Negatron",
   "Cinto",
   "Luvas",
-  "Espátula"
+  "Espátula",
+  "Frigideira"
  ],
  "receitas": [
   [
@@ -2515,11 +2516,6 @@
    "Arco Recurvo",
    "Luvas",
    "Último Sussurro"
-  ],
-  [
-   "Arco Recurvo",
-   "Espátula",
-   "Emblema de Música Clássica"
   ],
   [
    "Bastão",
@@ -2612,11 +2608,6 @@
    "Mercúrio"
   ],
   [
-   "Capa Negatron",
-   "Espátula",
-   "Emblema do Ionic Spark"
-  ],
-  [
    "Cinto",
    "Cinto",
    "Armadura de Warmog"
@@ -2633,8 +2624,98 @@
   ],
   [
    "Espátula",
+   "Espada G.p.C.",
+   "Emblema do Pentakill"
+  ],
+  [
+   "Espátula",
+   "Arco Recurvo",
+   "Emblema de Música Clássica"
+  ],
+  [
+   "Espátula",
+   "Bastão",
+   "Emblema do K/DA"
+  ],
+  [
+   "Espátula",
+   "Lágrima",
+   "Emblema de Pop Praiano"
+  ],
+  [
+   "Espátula",
+   "Cota de Malha",
+   "Emblema do Heartsteel"
+  ],
+  [
+   "Espátula",
+   "Capa Negatron",
+   "Emblema do Ionic Spark"
+  ],
+  [
+   "Espátula",
+   "Cinto",
+   "Emblema de Illbeats"
+  ],
+  [
+   "Espátula",
+   "Luvas",
+   "Emblema de Rock"
+  ],
+  [
+   "Frigideira",
+   "Espada G.p.C.",
+   "Emblema de Hitmaker"
+  ],
+  [
+   "Frigideira",
+   "Arco Recurvo",
+   "Emblema de Acelerado"
+  ],
+  [
+   "Frigideira",
+   "Bastão",
+   "Emblema de Arcanista"
+  ],
+  [
+   "Frigideira",
+   "Lágrima",
+   "Emblema de Prodígio"
+  ],
+  [
+   "Frigideira",
+   "Cota de Malha",
+   "Emblema de Guarda-costas"
+  ],
+  [
+   "Frigideira",
+   "Capa Negatron",
+   "Emblema de Dizimador"
+  ],
+  [
+   "Frigideira",
+   "Cinto",
+   "Emblema de Líder de Banda"
+  ],
+  [
+   "Frigideira",
+   "Luvas",
+   "Emblema de Renegado"
+  ],
+  [
+   "Espátula",
    "Espátula",
    "Coroa de Estrategista"
+  ],
+  [
+   "Espátula",
+   "Frigideira",
+   "Capa de Estrategista"
+  ],
+  [
+   "Frigideira",
+   "Frigideira",
+   "Escudo do Estrategista"
   ]
  ],
  "economia_geral": [
@@ -3325,7 +3406,55 @@
    "Coração Inabalável": "DA_SteadfastHeart.png",
    "Manopla Adornada": "DA_JeweledGauntlet.png",
    "Lágrima": "DA_Component_TearOfTheGoddess.png",
-   "Dente de Na'Shor": "DA_NashorsTooth.png"
+   "Dente de Na'Shor": "DA_NashorsTooth.png",
+   "Emblema do Pentakill": "DA_Pentakill19_Emblem.png",
+   "Emblema do K/DA": "DA_KDA19_Emblem.png",
+   "Emblema de Pop Praiano": "DA_Oceansong19_Emblem.png",
+   "Emblema do Heartsteel": "DA_Heartsteel19_Emblem.png",
+   "Emblema de Illbeats": "DA_IllBeats19_Emblem.png",
+   "Emblema de Rock": "DA_DemonVision19_Emblem.png",
+   "Emblema de Hitmaker": "DA_Hitmaker19_Emblem.png",
+   "Emblema de Acelerado": "DA_Swiftstriker19_Emblem.png",
+   "Emblema de Arcanista": "DA_Arcanist19_Emblem.png",
+   "Emblema de Prodígio": "TFT_Emblem_CHANGEME.png",
+   "Emblema de Guarda-costas": "DA_Bodyguard19_Emblem.png",
+   "Emblema de Dizimador": "DA_Mosher19_Emblem.png",
+   "Emblema de Líder de Banda": "DA_Frontman19_Emblem.png",
+   "Emblema de Renegado": "DA_Renegade19_Emblem.png",
+   "Capa de Estrategista": "DA_TacticiansCape.png",
+   "Escudo do Estrategista": "DA_TacticiansShield.png",
+   "Frigideira": "DA_Component_FryingPan.png",
+   "Adagas Oscilantes": "DA_Artifact_NavoriFlickerblade.png",
+   "Alvorada de Pratânia": "DA_Artifact_SilvermereDawn.png",
+   "Armaguarda da Caçadora": "DA_Artifact_SeekersArmguard.png",
+   "Auronúcleo": "DA_Artifact_Dawncore.png",
+   "Canhão Fumegante": "DA_Artifact_RapidFireCannon.png",
+   "Carapaça do Manda-Chuva": "DA_Artifact_MogulsMail.png",
+   "Coletor de Ouro": "DA_Artifact_GoldCollector.png",
+   "Desafio da Morte": "DA_Artifact_DeathsDefiance.png",
+   "Esmagacascos": "DA_Artifact_Hullcrusher.png",
+   "Faca de Statikk": "DA_Artifact_StatikkShiv.png",
+   "Fishbones": "DA_Artifact_Fishbones.png",
+   "Foco do Horizonte": "DA_Artifact_HorizonFocus.png",
+   "Força do Infinito": "DA_Artifact_InfinityForce.png",
+   "Hidra Titânica": "DA_Artifact_TitanicHydra.png",
+   "Imbatível": "DA_Artifact_TheIndomitable.png",
+   "Insígnia do Lumescudo": "DA_Artifact_LightshieldCrest.png",
+   "Joia da Ruína": "DA_Artifact_BlightingJewel.png",
+   "Limite da Razão": "DA_Artifact_WitsEnd.png",
+   "Luvinhas": "DA_Artifact_Mittens.png",
+   "Lâmina do Apostador": "DA_Artifact_GamblersBlade.png",
+   "Machadinha Infernal": "DA_Artifact_HellfireHatchet.png",
+   "Manazane": "DA_Artifact_Manazane.png",
+   "Manopla do Vazio": "DA_Artifact_VoidGauntlet.png",
+   "Pacto Eterno": "DA_Artifact_EternalPact.png",
+   "Paradoxo de Zhonya": "DA_Artifact_ZhonyasParadox.png",
+   "Perdição de Lich": "DA_Artifact_LichBane.png",
+   "Suco de Chapéu": "DA_Artifact_CappaJuice.png",
+   "Tormenta de Luden": "DA_Artifact_LudensTempest.png",
+   "Égide da Alvorada": "DA_Artifact_AegisOfDawn.png",
+   "Égide do Crepúsculo": "DA_Artifact_AegisOfDusk.png",
+   "Ídolo Proibido": "DA_Artifact_ForbiddenIdol.png"
   },
   "campeoes": {
    "Katarina": "DA_Katarina19.png",
@@ -3386,6 +3515,430 @@
    "Malzahar": "DA_Malzahar19.png",
    "Thresh": "DA_Thresh19.png",
    "Samira": "DA_Samira19.png"
+  }
+ },
+ "artefatos": [
+  "Adagas Oscilantes",
+  "Alvorada de Pratânia",
+  "Armaguarda da Caçadora",
+  "Auronúcleo",
+  "Canhão Fumegante",
+  "Carapaça do Manda-Chuva",
+  "Coletor de Ouro",
+  "Desafio da Morte",
+  "Esmagacascos",
+  "Faca de Statikk",
+  "Fishbones",
+  "Foco do Horizonte",
+  "Força do Infinito",
+  "Hidra Titânica",
+  "Imbatível",
+  "Insígnia do Lumescudo",
+  "Joia da Ruína",
+  "Limite da Razão",
+  "Luvinhas",
+  "Lâmina do Apostador",
+  "Machadinha Infernal",
+  "Manazane",
+  "Manopla do Vazio",
+  "Pacto Eterno",
+  "Paradoxo de Zhonya",
+  "Perdição de Lich",
+  "Suco de Chapéu",
+  "Tormenta de Luden",
+  "Égide da Alvorada",
+  "Égide do Crepúsculo",
+  "Ídolo Proibido"
+ ],
+ "descricao_itens": {
+  "emblema": "Emblema dá a característica escrita nele pra unidade que usar.",
+  "estrategista": "Coroa, Capa e Escudo de Estrategista: +1 unidade no tabuleiro (cada um num jeito).",
+  "artefatos": "Artefatos não se montam: vêm de bigorna de artefato, aprimoramentos ou portais."
+ },
+ "descricoes": {
+  "Espada G.p.C.": {
+   "efeito": "",
+   "atributos": "+10% Dano de Ataque"
+  },
+  "Arco Recurvo": {
+   "efeito": "",
+   "atributos": "+10% Velocidade de Ataque"
+  },
+  "Bastão": {
+   "efeito": "",
+   "atributos": "+10% Poder de Habilidade"
+  },
+  "Lágrima": {
+   "efeito": "",
+   "atributos": "+1 Regeneração de Mana"
+  },
+  "Cota de Malha": {
+   "efeito": "",
+   "atributos": "+20 Armadura"
+  },
+  "Capa Negatron": {
+   "efeito": "",
+   "atributos": "+20 Resistência Mágica"
+  },
+  "Cinto": {
+   "efeito": "",
+   "atributos": "+150 Vida"
+  },
+  "Luvas": {
+   "efeito": "",
+   "atributos": "+20% Chance de Acerto Crítico"
+  },
+  "Espátula": {
+   "efeito": "Isso deve fazer alguma coisa... Junta com outro componente pra virar um emblema de origem.",
+   "atributos": ""
+  },
+  "Frigideira": {
+   "efeito": "... por que mais estaria aqui? Junta com outro componente pra virar um emblema de classe.",
+   "atributos": ""
+  },
+  "Armadura de Warmog": {
+   "efeito": "Recebe 18% de Vida máxima.",
+   "atributos": "Vida 550"
+  },
+  "Cajado do Arcanjo": {
+   "efeito": "Recebe 20% de Poder de Habilidade a cada 5s em combate.",
+   "atributos": "Poder de Habilidade 30%, Regeneração de Mana 1"
+  },
+  "Cajado do Vazio": {
+   "efeito": "Ataques e habilidades causam 30% de Fragmentação no alvo por 5s (não acumula).",
+   "atributos": "Poder de Habilidade 35%, Velocidade de Ataque 15%, Regeneração de Mana 1"
+  },
+  "Capa de Estrategista": {
+   "efeito": "+1 no tamanho máximo do time. 10% de chance de ganhar 1 de ouro após 10s de combate.",
+   "atributos": ""
+  },
+  "Capa de Fogo Solar": {
+   "efeito": "+8% de Vida máxima. A cada 2s, causa 1% de Queimadura e 33% de Ferimento a um inimigo a até 2 casas.",
+   "atributos": "Vida 150, Armadura 20"
+  },
+  "Capuz da Morte de Rabadon": {
+   "efeito": "+15% de Poder de Habilidade de todas as fontes.",
+   "atributos": "Poder de Habilidade 60%"
+  },
+  "Centelha Iônica": {
+   "efeito": "30% de Fragmentação em inimigos a até 2 casas. Quando eles conjuram, sofrem dano mágico igual a 150% da Mana gasta.",
+   "atributos": "Vida 350, Poder de Habilidade 15%, Resistência Mágica 35"
+  },
+  "Colete Espinhoso": {
+   "efeito": "+6% de Vida máxima e 5% menos dano de ataques. Ao ser atingido, causa 100 de dano mágico aos inimigos adjacentes (recarga 2s).",
+   "atributos": "Armadura 50"
+  },
+  "Coração Inabalável": {
+   "efeito": "+5% de Durabilidade, ou 15% enquanto estiver acima de 50% de Vida.",
+   "atributos": "Armadura 20, Chance de Acerto Crítico 20%"
+  },
+  "Coroa de Estrategista": {
+   "efeito": "+1 no tamanho máximo do time. 10% de chance de ganhar 1 de ouro ao vencer o combate.",
+   "atributos": ""
+  },
+  "Dente de Na'Shor": {
+   "efeito": "Ataques dão 2 de Mana extra (4 em Acerto Crítico).",
+   "atributos": "Vida 150, Poder de Habilidade 15%, Velocidade de Ataque 10%, Chance de Acerto Crítico 20%"
+  },
+  "Determinação Titânica": {
+   "efeito": "Ganha 2% de Dano de Ataque e Poder de Habilidade ao atacar ou levar dano, até 25 vezes. No máximo: +15% de Vida máxima e fica Implacável.",
+   "atributos": "Armadura 20, Velocidade de Ataque 10%"
+  },
+  "Efeito Azul": {
+   "efeito": "Começa o combate com +10 de Mana.",
+   "atributos": "Dano de Ataque 15%, Poder de Habilidade 15%, Regeneração de Mana 6"
+  },
+  "Efeito Vermelho": {
+   "efeito": "Ataques e habilidades causam 1% de Queimadura e 33% de Ferimento por 5s.",
+   "atributos": "Velocidade de Ataque 45%, Amplificação de Dano 3%"
+  },
+  "Elmo Adaptativo": {
+   "efeito": "+15% de Mana de todas as fontes. Tanques e Lutadores ganham 80 de Armadura e Resistência Mágica; os outros ganham 10% de Dano de Ataque e Poder de Habilidade.",
+   "atributos": "Resistência Mágica 20, Regeneração de Mana 3"
+  },
+  "Escudo do Estrategista": {
+   "efeito": "+1 no tamanho máximo do time. 10% de chance de ganhar 1 de ouro quando o portador morre.",
+   "atributos": ""
+  },
+  "Fúria do Cráquem": {
+   "efeito": "Cada ataque dá +3,5% de Dano de Ataque (até 15 vezes). Depois disso, +15% de Velocidade de Ataque.",
+   "atributos": "Dano de Ataque 10%, Resistência Mágica 20, Velocidade de Ataque 10%"
+  },
+  "Garra do Dragão": {
+   "efeito": "+6% de Vida máxima. A cada 2s, cura 2,5% da Vida máxima.",
+   "atributos": "Resistência Mágica 60"
+  },
+  "Gume do Infinito": {
+   "efeito": "Concede Precisão: o dano das habilidades pode causar Acerto Crítico, e +10% de Dano Crítico.",
+   "atributos": "Dano de Ataque 35%, Chance de Acerto Crítico 35%"
+  },
+  "Juramento do Protetor": {
+   "efeito": "Começa o combate com +20 de Mana. Ao chegar a 40% de Vida, ganha 15 de Mana e um Escudo de 20% da Vida máxima.",
+   "atributos": "Armadura 25, Resistência Mágica 25, Regeneração de Mana 1"
+  },
+  "Lâmina da Fúria de Guinsoo": {
+   "efeito": "Ganha +7% de Velocidade de Ataque a cada segundo (acumula).",
+   "atributos": "Poder de Habilidade 10%, Velocidade de Ataque 10%"
+  },
+  "Lâmina Mortal": {
+   "efeito": "+15% de Dano de Ataque de todas as fontes.",
+   "atributos": "Dano de Ataque 60%"
+  },
+  "Lança de Shojin": {
+   "efeito": "Ataques dão +5 de Mana.",
+   "atributos": "Dano de Ataque 18%, Poder de Habilidade 18%, Regeneração de Mana 1"
+  },
+  "Limiar da Noite": {
+   "efeito": "Ao chegar a 40% de Vida, fica um instante inalvejável, remove efeitos negativos e cura 15% da Vida perdida.",
+   "atributos": "Dano de Ataque 10%, Poder de Habilidade 10%, Armadura 20, Velocidade de Ataque 15%"
+  },
+  "Luvas do Ladrão": {
+   "efeito": "A cada rodada, equipa 2 itens aleatórios. Ocupa os 3 espaços de item.",
+   "atributos": "Vida 150, Chance de Acerto Crítico 20%"
+  },
+  "Mangual do Guerreiro": {
+   "efeito": "Acertos Críticos dão +5% de Amplificação de Dano por 5s (até 4 vezes).",
+   "atributos": "Vida 150, Velocidade de Ataque 10%, Chance de Acerto Crítico 20%, Amplificação de Dano 10%"
+  },
+  "Manopla Adornada": {
+   "efeito": "Concede Precisão: o dano das habilidades pode causar Acerto Crítico.",
+   "atributos": "Poder de Habilidade 35%, Chance de Acerto Crítico 35%"
+  },
+  "Mão da Justiça": {
+   "efeito": "+18% de Dano de Ataque e Poder de Habilidade e 12% de Vampirismo Universal. Acima de 50% de Vida, dobra o dano; abaixo, dobra o vampirismo.",
+   "atributos": "Chance de Acerto Crítico 20%, Regeneração de Mana 1"
+  },
+  "Mata-Gigantes": {
+   "efeito": "+15% de Amplificação de Dano contra Tanques.",
+   "atributos": "Dano de Ataque 15%, Poder de Habilidade 15%, Velocidade de Ataque 15%, Amplificação de Dano 15%"
+  },
+  "Mercúrio": {
+   "efeito": "Implacável nos primeiros 18s. Ganha +3% de Velocidade de Ataque a cada segundo (acumula).",
+   "atributos": "Resistência Mágica 20, Velocidade de Ataque 15%, Chance de Acerto Crítico 20%"
+  },
+  "Morellonomicon": {
+   "efeito": "Ataques e habilidades causam 1% de Queimadura e 33% de Ferimento por 10s.",
+   "atributos": "Vida 150, Poder de Habilidade 20%, Regeneração de Mana 1"
+  },
+  "Pistola Laminar Hextec": {
+   "efeito": "Cura o aliado com menos Vida em 20% do dano causado.",
+   "atributos": "Dano de Ataque 20%, Poder de Habilidade 20%, Vampirismo Universal 15%, Regeneração de Mana 1"
+  },
+  "Placa Gargolítica": {
+   "efeito": "+10 de Armadura e +10 de Resistência Mágica para cada inimigo que está atacando o portador.",
+   "atributos": "Vida 100, Armadura 25, Resistência Mágica 25"
+  },
+  "Proteção Imutável": {
+   "efeito": "30% de Fatiamento em inimigos a até 2 casas. +15 de Armadura e Resistência Mágica nos primeiros 15s.",
+   "atributos": "Resistência Mágica 20, Vida 250"
+  },
+  "Sedenta por Sangue": {
+   "efeito": "Uma vez por combate, ao chegar a 50% de Vida, ganha Escudo de 25% da Vida máxima. Depois, +15% de Vampirismo.",
+   "atributos": "Dano de Ataque 15%, Poder de Habilidade 15%, Resistência Mágica 20, Vampirismo Universal 20%"
+  },
+  "Semblante Espiritual": {
+   "efeito": "Regenera 2% da Vida perdida por segundo.",
+   "atributos": "Vida 300, Redução de Dano 10%, Regeneração de Mana 2"
+  },
+  "Sinal de Sterak": {
+   "efeito": "Ao chegar a 60% de Vida, ganha Escudo de 40% da Vida máxima que some em 4s.",
+   "atributos": "Vida 300, Dano de Ataque 45%"
+  },
+  "Stemmaguarda": {
+   "efeito": "Começa o combate com Escudo de 20% da Vida máxima por 8s. Curas e escudos recebidos ficam 25% mais fortes.",
+   "atributos": "Vida 100, Poder de Habilidade 10%, Armadura 20"
+  },
+  "Último Sussurro": {
+   "efeito": "Causa 30% de Fatiamento no alvo por 3s (não acumula).",
+   "atributos": "Dano de Ataque 15%, Velocidade de Ataque 20%, Chance de Acerto Crítico 20%"
+  },
+  "Emblema do K/DA": {
+   "efeito": "O portador ganha a característica K/DA. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema de Guarda-costas": {
+   "efeito": "O portador ganha a característica Guarda-costas. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema de Rock": {
+   "efeito": "O portador ganha a característica Rock. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema de Illbeats": {
+   "efeito": "O portador ganha a característica Illbeats. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema de Pop Praiano": {
+   "efeito": "O portador ganha a característica Pop Praiano. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema do Ionic Spark": {
+   "efeito": "O portador ganha a característica Ionic Spark. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema do Heartsteel": {
+   "efeito": "O portador ganha a característica Heartsteel. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema de Arcanista": {
+   "efeito": "O portador ganha a característica Arcanista. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema de Dizimador": {
+   "efeito": "O portador ganha a característica Dizimador. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema de Hitmaker": {
+   "efeito": "O portador ganha a característica Hitmaker. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema de Renegado": {
+   "efeito": "O portador ganha a característica Renegado. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema de Líder de Banda": {
+   "efeito": "O portador ganha a característica Líder de Banda. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema do Pentakill": {
+   "efeito": "O portador ganha a característica Pentakill. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema de Acelerado": {
+   "efeito": "O portador ganha a característica Acelerado. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema de Prodígio": {
+   "efeito": "O portador ganha a característica Prodígio. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Emblema de Música Clássica": {
+   "efeito": "O portador ganha a característica Música Clássica. Não pode ser colocado numa unidade que já tem essa característica.",
+   "atributos": ""
+  },
+  "Adagas Oscilantes": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Alvorada de Pratânia": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Armaguarda da Caçadora": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Auronúcleo": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Canhão Fumegante": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Carapaça do Manda-Chuva": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Coletor de Ouro": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Desafio da Morte": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Esmagacascos": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Faca de Statikk": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Fishbones": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Foco do Horizonte": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Força do Infinito": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Hidra Titânica": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Imbatível": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Insígnia do Lumescudo": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Joia da Ruína": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Limite da Razão": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Luvinhas": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Lâmina do Apostador": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Machadinha Infernal": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Manazane": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Manopla do Vazio": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Pacto Eterno": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Paradoxo de Zhonya": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Perdição de Lich": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Suco de Chapéu": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Tormenta de Luden": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Égide da Alvorada": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Égide do Crepúsculo": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
+  },
+  "Ídolo Proibido": {
+   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
+   "atributos": ""
   }
  }
 }
