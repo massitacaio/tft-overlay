@@ -1,9 +1,10 @@
 {
- "versao": 3,
+ "versao": 4,
  "arquivos": [
   "tft_overlay.py",
   "comps.json",
   "icones.json",
-  "LEIA-ME.txt"
+  "LEIA-ME.txt",
+  "Abrir Overlay.pyw"
  ]
 }

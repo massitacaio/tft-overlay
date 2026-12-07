@@ -52,6 +52,13 @@ if IS_WIN:
     except Exception:
         pass
     user32 = ctypes.windll.user32
+    # esconde a janela preta do terminal (quando aberto como .py)
+    try:
+        _console = ctypes.windll.kernel32.GetConsoleWindow()
+        if _console:
+            user32.ShowWindow(_console, 0)
+    except Exception:
+        pass
 
 
 def clean(name):
@@ -76,6 +83,11 @@ class Overlay:
         self.have_comps = {}
         self.have_units = set()
         self.show_help = True
+        self.open_cost = set()
+        self.open_boards = False
+        self.open_units = False
+        self.open_mycomps = True
+        self.open_myunits = True
         self.sel_comp = None
         self.key_prev = {KEY_TOGGLE: False, KEY_NEXT: False}
         self.error = None
@@ -762,41 +774,56 @@ class Overlay:
             self.label("Marque componentes (botão direito tira) e unidades do banco/tabuleiro.",
                        fg=DIM, size=7)
 
-        self.section("SEUS COMPONENTES")
-        grid = tk.Frame(self.body, bg=BG)
-        grid.pack(fill="x")
-        for i, comp in enumerate(self.data.get("componentes", [])):
-            qty = self.have_comps.get(comp, 0)
-            b = self.chip(grid, (f" {comp} ×{qty}" if qty else " " + comp), "itens", comp, 20, 15, 100,
-                          bg=ACC if qty else BG2, fg=BG if qty else FG, anchor="w",
-                          font=(FONT, 7, "bold"), padx=2, pady=1, cursor="hand2")
-            b.grid(row=i // 3, column=i % 3, padx=1, pady=1, sticky="ew")
-            b.bind("<Button-1>", lambda e, c=comp: self._bump(c, 1))
-            b.bind("<Button-3>", lambda e, c=comp: self._bump(c, -1))
-            self.tip(b, comp)
+        self.render_early_boards()
+        self.render_early_units()
 
-        self.section("SUAS UNIDADES")
-        units = sorted({clean(n) for c in self.data.get("comps", [])
-                        for t in c.get("niveis", {}).values() for n in t}, key=self.pt)
-        ug = tk.Frame(self.body, bg=BG)
-        ug.pack(fill="x")
-        for i, u in enumerate(units):
-            on = u in self.have_units
-            short = {"Twisted Fate": "TF", "Renata Glasc": "Renata"}.get(u, self.pt(u))
-            b = self.chip(ug, short[:8], "campeoes", u, 20, 8, 58, anchor="w",
-                          bg=GOLD if on else BG2, fg=BG if on else SOFT,
-                          font=(FONT, 7, "bold" if on else "normal"), pady=0, cursor="hand2")
-            b.grid(row=i // 5, column=i % 5, padx=1, pady=1, sticky="ew")
-            b.bind("<Button-1>", lambda e, x=u: self._toggle_unit(x))
+        # ---- seus componentes (recolhível) ----
+        n_comp = sum(self.have_comps.values())
+        h1 = tk.Label(self.body, text=("▼ " if self.open_mycomps else "▶ ") + "Seus componentes"
+                      + (f"  ({n_comp} marcados)" if n_comp else ""),
+                      bg="#2f3d5c", fg=FG, font=(FONT, 8, "bold"), anchor="w", padx=6, pady=3, cursor="hand2")
+        h1.pack(fill="x", pady=(8, 0))
+        h1.bind("<Button-1>", lambda e: self._toggle_pick("comps"))
+        if self.open_mycomps:
+            grid = tk.Frame(self.body, bg=BG)
+            grid.pack(fill="x", pady=(2, 0))
+            for i, comp in enumerate(self.data.get("componentes", [])):
+                qty = self.have_comps.get(comp, 0)
+                b = self.chip(grid, (f" {comp} ×{qty}" if qty else " " + comp), "itens", comp, 20, 15, 100,
+                              bg=ACC if qty else BG2, fg=BG if qty else FG, anchor="w",
+                              font=(FONT, 7, "bold"), padx=2, pady=1, cursor="hand2")
+                b.grid(row=i // 3, column=i % 3, padx=1, pady=1, sticky="ew")
+                b.bind("<Button-1>", lambda e, c=comp: self._bump(c, 1))
+                b.bind("<Button-3>", lambda e, c=comp: self._bump(c, -1))
+                self.tip(b, comp)
 
-        clr = tk.Label(self.body, text="Limpar tudo", bg=BG2, fg=DIM, font=(FONT, 7),
-                       pady=2, cursor="hand2")
-        clr.pack(fill="x", pady=(4, 0))
-        clr.bind("<Button-1>", lambda e: (self.have_comps.clear(), self.have_units.clear(), self.render()))
+        # ---- suas unidades (recolhível) ----
+        h2 = tk.Label(self.body, text=("▼ " if self.open_myunits else "▶ ") + "Suas unidades"
+                      + (f"  ({len(self.have_units)} marcadas)" if self.have_units else ""),
+                      bg="#2f3d5c", fg=FG, font=(FONT, 8, "bold"), anchor="w", padx=6, pady=3, cursor="hand2")
+        h2.pack(fill="x", pady=(3, 0))
+        h2.bind("<Button-1>", lambda e: self._toggle_pick("units"))
+        if self.open_myunits:
+            units = sorted({clean(n) for c in self.data.get("comps", [])
+                            for t in c.get("niveis", {}).values() for n in t}, key=self.pt)
+            ug = tk.Frame(self.body, bg=BG)
+            ug.pack(fill="x", pady=(2, 0))
+            for i, u in enumerate(units):
+                on = u in self.have_units
+                short = {"Twisted Fate": "TF", "Renata Glasc": "Renata"}.get(u, self.pt(u))
+                b = self.chip(ug, short[:8], "campeoes", u, 20, 8, 58, anchor="w",
+                              bg=GOLD if on else BG2, fg=BG if on else SOFT,
+                              font=(FONT, 7, "bold" if on else "normal"), pady=0, cursor="hand2")
+                b.grid(row=i // 5, column=i % 5, padx=1, pady=1, sticky="ew")
+                b.bind("<Button-1>", lambda e, x=u: self._toggle_unit(x))
 
         if not self.have_comps and not self.have_units:
             self.label("Marque o que você tem pra ver a sugestão.", fg=DIM, size=8, pady=(6, 0))
             return
+        clr = tk.Label(self.body, text="Limpar tudo", bg=BG2, fg=DIM, font=(FONT, 7),
+                       pady=2, cursor="hand2")
+        clr.pack(fill="x", pady=(4, 0))
+        clr.bind("<Button-1>", lambda e: (self.have_comps.clear(), self.have_units.clear(), self.render()))
         res = self.score_comps()
         best = res[0]
         total = sum(max(r[0], 0) for r in res) or 1
@@ -821,7 +848,129 @@ class Overlay:
                        fg=DIM, size=7, pady=(3, 0))
         self.label("Clique numa comp pra abrir o passo a passo dela.", fg=DIM, size=7, pady=(3, 0))
 
+    def render_early_boards(self):
+        boards = self.data.get("times_early", [])
+        if not boards:
+            return
+        head = tk.Label(self.body, text=("▼ " if self.open_boards else "▶ ") + "Times mais fortes no early",
+                        bg="#3a2f5c", fg=FG, font=(FONT, 8, "bold"), anchor="w", padx=6, pady=3,
+                        cursor="hand2")
+        head.pack(fill="x", pady=(8, 0))
+        head.bind("<Button-1>", lambda e: self._toggle_boards())
+        if not self.open_boards:
+            return
+        for b in boards:
+            top = tk.Frame(self.body, bg=BG)
+            top.pack(fill="x", pady=(5, 0))
+            tk.Label(top, text=b["nome"], bg=BG, fg=GOLD, font=(FONT, 8, "bold")).pack(side="left")
+            if b.get("leva_pra"):
+                tk.Label(top, text="→ " + b["leva_pra"], bg=BG, fg=DIM, font=(FONT, 7)).pack(side="right")
+            row = tk.Frame(self.body, bg=BG)
+            row.pack(fill="x")
+            for u in b["unidades"]:
+                cell = tk.Frame(row, bg=BG, width=62, height=44)
+                cell.pack(side="left")
+                cell.pack_propagate(False)
+                img = self.icon("campeoes", u, 28)
+                if img:
+                    tk.Label(cell, image=img, bg=BG).pack()
+                short = {"Renata Glasc": "Renata"}.get(u, self.pt(u))
+                tk.Label(cell, text=short, bg=BG, fg=SOFT, font=(FONT, 7)).pack()
+        if self.data.get("times_early_info"):
+            self.label(self.data["times_early_info"], fg=DIM, size=7, pady=(3, 0))
+
+    def _toggle_boards(self):
+        self.open_boards = not self.open_boards
+        if self.open_boards:
+            self.show_help = False
+            self.open_units = False
+            self.open_cost = set()
+            self.open_mycomps = self.open_myunits = False
+        self.render()
+
+    def _toggle_pick(self, which):
+        if which == "comps":
+            self.open_mycomps = not self.open_mycomps
+        else:
+            self.open_myunits = not self.open_myunits
+        if self.open_mycomps or self.open_myunits:
+            self.open_boards = False
+            self.open_units = False
+            self.open_cost = set()
+        self.render()
+
+    def _toggle_units(self):
+        self.open_units = not self.open_units
+        self.open_cost = set()
+        if self.open_units:
+            self.show_help = False
+            self.open_boards = False
+            self.open_mycomps = self.open_myunits = False
+        self.render()
+
+    def render_early_units(self):
+        early = self.data.get("early_unidades", {})
+        if not early:
+            return
+        head = tk.Label(self.body, text=("▼ " if self.open_units else "▶ ") + "Melhores peças pro early game",
+                        bg="#3a2f5c", fg=FG, font=(FONT, 8, "bold"), anchor="w", padx=6, pady=3,
+                        cursor="hand2")
+        head.pack(fill="x", pady=(4, 0))
+        head.bind("<Button-1>", lambda e: self._toggle_units())
+        if not self.open_units:
+            return
+        tier_colors = {"S": "#ff7b7b", "A": "#f2a94c", "B": GOLD, "C": "#9fd3ff", "D": DIM}
+        comps_of = {}
+        for c in self.data.get("comps", []):
+            short = c["nome"].split(" ")[0]
+            for t in c.get("niveis", {}).values():
+                for n in t:
+                    comps_of.setdefault(clean(n), [])
+                    if short not in comps_of[clean(n)]:
+                        comps_of[clean(n)].append(short)
+        for cost in sorted(early, key=int):
+            opened = cost in self.open_cost
+            head = tk.Label(self.body, text=("▼ " if opened else "▶ ") + f"Custo {cost}  ({len(early[cost])} unidades)",
+                            bg=BG2, fg=FG if opened else SOFT, font=(FONT, 8, "bold"), anchor="w",
+                            padx=6, pady=2, cursor="hand2")
+            head.pack(fill="x", pady=(2, 0))
+            head.bind("<Button-1>", lambda e, c=cost: self._toggle_cost(c))
+            if not opened:
+                continue
+            for u in early[cost]:
+                row = tk.Frame(self.body, bg=BG)
+                row.pack(fill="x", pady=(2, 0))
+                img = self.icon("campeoes", u["nome"], 20)
+                if img:
+                    tk.Label(row, image=img, bg=BG).pack(side="left", padx=(4, 4))
+                tk.Label(row, text=u.get("tier", "?"), bg=tier_colors.get(u.get("tier"), DIM), fg=BG,
+                         font=(FONT, 7, "bold"), width=2).pack(side="left", padx=(0, 4))
+                tk.Label(row, text=self.pt(u["nome"]), bg=BG, fg=FG, font=(FONT, 8, "bold")).pack(side="left")
+                tk.Label(row, text=f"média {u['media']:.2f} · top 4 {u['top4']:.0f}%", bg=BG, fg=DIM,
+                         font=(FONT, 7)).pack(side="right")
+                traits = ", ".join(self.traits_of(u["nome"]))
+                extra = traits
+                if comps_of.get(u["nome"]):
+                    extra += "   →  " + ", ".join(comps_of[u["nome"]])
+                tk.Label(self.body, text=extra, bg=BG, fg=SOFT, font=(FONT, 7), anchor="w",
+                         justify="left", wraplength=WIDTH - 60).pack(fill="x", padx=(32, 0))
+                if u.get("nota"):
+                    tk.Label(self.body, text=u["nota"], bg=BG, fg=ACC, font=(FONT, 7), anchor="w",
+                             justify="left", wraplength=WIDTH - 60).pack(fill="x", padx=(32, 0))
+            if self.data.get("early_info"):
+                self.label(self.data["early_info"], fg=DIM, size=7, pady=(3, 0))
+
+    def _toggle_cost(self, c):
+        if c in self.open_cost:
+            self.open_cost = set()
+        else:
+            self.open_cost = {c}
+            self.show_help = False  # fecha o resto pra janela não ficar alta demais
+            self.open_boards = False
+        self.render()
+
     def _bump(self, comp, d):
+        self.show_help = False
         q = max(0, min(9, self.have_comps.get(comp, 0) + d))
         if q:
             self.have_comps[comp] = q
@@ -830,6 +979,7 @@ class Overlay:
         self.render()
 
     def _toggle_unit(self, u):
+        self.show_help = False
         self.have_units.symmetric_difference_update({u})
         self.render()
 

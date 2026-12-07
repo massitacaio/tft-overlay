@@ -3514,7 +3514,11 @@
    "Ziggs": "DA_Ziggs19.png",
    "Malzahar": "DA_Malzahar19.png",
    "Thresh": "DA_Thresh19.png",
-   "Samira": "DA_Samira19.png"
+   "Samira": "DA_Samira19.png",
+   "Tibbers": "DA_Tibbers19.png",
+   "Jax": "DA_Jax19.png",
+   "Zoe": "DA_Zoe19.png",
+   "Kennen": "DA_Kennen19.png"
   }
  },
  "artefatos": [
@@ -3940,5 +3944,175 @@
    "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
    "atributos": ""
   }
- }
+ },
+ "early_unidades": {
+  "1": [
+   {
+    "nome": "Kobuko",
+    "tier": "B",
+    "media": 4.31,
+    "top4": 53.07,
+    "nota": "Precisa desbloquear: Ziggs 2★ segurando 1 item."
+   },
+   {
+    "nome": "Ziggs",
+    "tier": "B",
+    "media": 4.42,
+    "top4": 51.28
+   },
+   {
+    "nome": "Gnar",
+    "tier": "B",
+    "media": 4.43,
+    "top4": 52.57
+   },
+   {
+    "nome": "Olaf",
+    "tier": "B",
+    "media": 4.44,
+    "top4": 52.09
+   },
+   {
+    "nome": "Taric",
+    "tier": "C",
+    "media": 4.55,
+    "top4": 50.45
+   }
+  ],
+  "2": [
+   {
+    "nome": "Seraphine",
+    "tier": "A",
+    "media": 4.18,
+    "top4": 55.35,
+    "nota": "Precisa desbloquear: atualize a loja 4 vezes antes do carrossel do estágio 2."
+   },
+   {
+    "nome": "Lulu",
+    "tier": "A",
+    "media": 4.24,
+    "top4": 54.25
+   },
+   {
+    "nome": "Tristana",
+    "tier": "A",
+    "media": 4.24,
+    "top4": 54.16
+   },
+   {
+    "nome": "Nasus",
+    "tier": "B",
+    "media": 4.44,
+    "top4": 51.01
+   },
+   {
+    "nome": "Lucian",
+    "tier": "C",
+    "media": 4.45,
+    "top4": 50.86
+   }
+  ],
+  "3": [
+   {
+    "nome": "Malzahar",
+    "tier": "B",
+    "media": 4.3,
+    "top4": 54.12
+   },
+   {
+    "nome": "Tibbers",
+    "tier": "B",
+    "media": 4.38,
+    "top4": 52.07
+   },
+   {
+    "nome": "K'Sante",
+    "tier": "B",
+    "media": 4.39,
+    "top4": 51.79
+   },
+   {
+    "nome": "Braum",
+    "tier": "B",
+    "media": 4.42,
+    "top4": 52.17
+   },
+   {
+    "nome": "Viego",
+    "tier": "B",
+    "media": 4.42,
+    "top4": 51.86
+   },
+   {
+    "nome": "Galio",
+    "tier": "B",
+    "media": 4.43,
+    "top4": 50.85
+   }
+  ]
+ },
+ "early_info": "Ordenados pela colocação média em ranqueadas no patch 19.1 (SeeMeta). Quanto menor a média, melhor. No early, prefira unidades que formam par e sinergia com o que você já tem.",
+ "times_early": [
+  {
+   "nome": "Hyperpop",
+   "unidades": [
+    "Ziggs",
+    "Kobuko",
+    "Lulu",
+    "Tristana",
+    "Seraphine"
+   ],
+   "sinergias": "Hyperpop 4",
+   "leva_pra": "Ziggs"
+  },
+  {
+   "nome": "Pentakill + Rock",
+   "unidades": [
+    "Olaf",
+    "Gnar",
+    "Varus",
+    "Karthus",
+    "Camille"
+   ],
+   "sinergias": "Pentakill 3 · Rock 3",
+   "leva_pra": "Vayne ou Kayle"
+  },
+  {
+   "nome": "Colosso",
+   "unidades": [
+    "Taric",
+    "Olaf",
+    "Gragas",
+    "Braum",
+    "Zoe"
+   ],
+   "sinergias": "Colosso 4",
+   "leva_pra": "Vayne ou Jinx"
+  },
+  {
+   "nome": "Guarda-costas",
+   "unidades": [
+    "Lillia",
+    "Kennen",
+    "Nasus",
+    "Jax",
+    "K'Sante"
+   ],
+   "sinergias": "Guarda-costas 5",
+   "leva_pra": "Jhin ou Ahri"
+  },
+  {
+   "nome": "K/DA",
+   "unidades": [
+    "Lillia",
+    "Neeko",
+    "Gragas",
+    "Evelynn",
+    "Kai'Sa"
+   ],
+   "sinergias": "K/DA 5",
+   "leva_pra": "Ahri"
+  }
+ ],
+ "times_early_info": "Montados com as unidades de custo 1 a 3 mais fortes do patch que ativam sinergia juntas. Ordem: média das unidades (SeeMeta). Use no estágio 2 e transicione pra comp indicada."
 }
