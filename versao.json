@@ -1,6 +1,6 @@
 {
- "versao": 12,
- "nome": "1.12",
+ "versao": 13,
+ "nome": "1.13",
  "arquivos": [
   "tft_overlay.py",
   "comps.json",

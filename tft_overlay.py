@@ -114,6 +114,7 @@ class Overlay:
             self.root.after(50, self.poll_keys)
         self.root.after(500, self._poll_update)
         if UPDATE_URL:
+            self._checking = True
             threading.Thread(target=self.check_update, daemon=True).start()
 
     # ---------- atualização automática ----------
@@ -149,7 +150,7 @@ class Overlay:
         """Baixa os arquivos novos se a versão no GitHub for maior que a local."""
         try:
             # evita receber uma cópia antiga guardada em cache
-            url = UPDATE_URL + "versao.json" + ("?t=%d" % int(time.time()) if manual else "")
+            url = UPDATE_URL + "versao.json?t=%d" % int(time.time())
             with urllib.request.urlopen(url, timeout=15) as r:
                 remote = json.loads(r.read().decode("utf-8"))
             local = self.local_version()
@@ -163,7 +164,7 @@ class Overlay:
             for rel in remote.get("arquivos", []):
                 if ".." in rel or rel.startswith(("/", "\\")):
                     continue
-                with urllib.request.urlopen(UPDATE_URL + urllib.request.quote(rel), timeout=30) as r:
+                with urllib.request.urlopen(UPDATE_URL + urllib.request.quote(rel) + "?t=%d" % int(time.time()), timeout=30) as r:
                     data = r.read()
                 dest = os.path.join(BASE, *rel.split("/"))
                 os.makedirs(os.path.dirname(dest), exist_ok=True)
@@ -176,10 +177,11 @@ class Overlay:
                         f.write(data)
                     os.replace(dest + ".novo", dest)
                     if rel == "tft_overlay.py":
-                        code_changed = True
+                        code_changed = self._code_updated = True
             with open(VERSION_FILE, "w", encoding="utf-8") as f:
                 json.dump(remote, f, ensure_ascii=False, indent=1)
             v = remote.get("nome") or f"1.{remote.get('versao')}"
+            code_changed = code_changed or getattr(self, "_code_updated", False)
             if code_changed:
                 self.update_msg = f"Atualizado pra versão {v}! Feche e abra o overlay de novo."
             else:
@@ -237,30 +239,29 @@ class Overlay:
 
     def icon(self, kind, name, size):
         """Ícone pequeno do campeão/item (pasta icones/). None se não existir."""
-        sub = {("campeoes", 28): "c28", ("campeoes", 20): "c20", ("campeoes_r", 44): "c44r", ("itens", 20): "i20", ("aprim", 20): "a20",
-               ("sinergia", 16): "t16", ("sinergia_k", 16): "t16k"}[(kind, size)]
+        sub = {("campeoes", 28): "c28", ("campeoes", 20): "c20", ("campeoes_r", 44): "c44r", ("itens", 20): "i20",
+               ("aprim", 20): "a20", ("sinergia", 16): "t16", ("sinergia_k", 16): "t16k"}[(kind, size)]
         if kind == "aprim":
-            f = self.data.get("aprimoramentos", {}).get("icones", {}).get(name)
-        elif kind in ("sinergia", "sinergia_k"):
-            f = self.data.get("sinergias", {}).get("icones", {}).get(name)
-        elif kind == "campeoes_r":
-            cmap = self.data.get("icones", {}).get("campeoes", {})
-            f = cmap.get(name) or cmap.get(clean(name))
+            names = self.data.get("aprimoramentos", {}).get("icones", {})
+        elif kind.startswith("sinergia"):
+            names = self.data.get("sinergias", {}).get("icones", {})
         else:
-            kmap = self.data.get("icones", {}).get(kind, {})
-            f = kmap.get(name) or kmap.get(clean(name))
-        if not f:
-            return None
-        key = (sub, f)
-        if key not in self._img:
+            names = self.data.get("icones", {}).get("campeoes" if kind == "campeoes_r" else kind, {})
+        f = names.get(name) or names.get(clean(name))
+        return self._photo(sub, f) if f else None
+
+    def _photo(self, group, key):
+        """Carrega uma imagem do icones.json (uma vez só) e guarda em cache."""
+        k = (group, key)
+        if k not in self._img:
             try:
                 if self._icon_pack is None:
                     with open(os.path.join(BASE, "icones.json"), encoding="utf-8") as fh:
                         self._icon_pack = json.load(fh)
-                self._img[key] = tk.PhotoImage(data=self._icon_pack[sub][f])
+                self._img[k] = tk.PhotoImage(data=self._icon_pack[group][key])
             except Exception:
-                self._img[key] = None
-        return self._img[key]
+                self._img[k] = None
+        return self._img[k]
 
     def chip(self, parent, text, kind, name, size, width_chars, width_px, compound_side="left", **kw):
         img = self.icon(kind, name, size)
@@ -268,174 +269,140 @@ class Overlay:
             return tk.Label(parent, text=text, image=img, compound=compound_side, width=width_px, **kw)
         return tk.Label(parent, text=text, width=width_chars, **kw)
 
-    def item_row(self, items, parent=None, indent=18):
-        """Linha com ícone + nome de cada item."""
-        row = tk.Frame(parent or self.body, bg=BG)
-        row.pack(fill="x", padx=(indent, 0))
-        for it in items:
-            img = self.icon("itens", it, 20)
-            cell = tk.Frame(row, bg=BG)
-            cell.pack(fill="x")
-            if img:
-                tk.Label(cell, image=img, bg=BG).pack(side="left", padx=(0, 4))
-            tk.Label(cell, text=it, bg=BG, fg=SOFT, font=(FONT, 8), anchor="w").pack(side="left")
-        return row
+    # ---------- balões que aparecem com o mouse ----------
+    TIP_BG = "#0f0d16"
 
-    # ---------- balão com a descrição do item ----------
-    def tip(self, widget, item):
-        if not self.data.get("descricoes", {}).get(item):
-            return
-        widget.bind("<Enter>", lambda e: self._tip_schedule(e, item), add="+")
+    def _bind_tip(self, widget, build, delay=250):
+        """Mostra o balão montado por build(inner) quando o mouse para em cima do widget."""
+        widget.bind("<Enter>", lambda e: self._tip_later(e, build, delay), add="+")
         widget.bind("<Leave>", lambda e: self._tip_hide(), add="+")
 
-    def _tip_schedule(self, e, item):
+    def _tip_later(self, e, build, delay=250):
         self._tip_hide()
-        self._tip_job = self.root.after(250, lambda: self._tip_show(e.x_root, e.y_root, item))
+        self._tip_job = self.root.after(delay, lambda: self._tip_open(e.x_root, e.y_root, build))
+
+    def _tip_open(self, x, y, build):
+        win = tk.Toplevel(self.root)
+        win.overrideredirect(True)
+        win.attributes("-topmost", True)
+        win.configure(bg=GOLD)
+        inner = tk.Frame(win, bg=self.TIP_BG, padx=8, pady=6)
+        inner.pack(padx=1, pady=1)
+        build(inner)
+        win.update_idletasks()
+        w, h = win.winfo_reqwidth(), win.winfo_reqheight()
+        sw, sh = self.root.winfo_screenwidth(), self.root.winfo_screenheight()
+        px = x + 14 if x + 14 + w < sw else x - w - 10
+        py = y + 12 if y + 12 + h < sh else max(0, y - h - 10)
+        win.geometry(f"+{px}+{py}")
+        self._tip_win = win
+
+    def _tip_head(self, inner, title, img=None, canvas_icon=None):
+        head = tk.Frame(inner, bg=self.TIP_BG)
+        head.pack(fill="x")
+        if canvas_icon:
+            canvas_icon(head)
+        elif img:
+            tk.Label(head, image=img, bg=self.TIP_BG).pack(side="left", padx=(0, 5))
+        tk.Label(head, text=title, bg=self.TIP_BG, fg=GOLD, font=(FONT, 9, "bold")).pack(side="left")
+        return head
+
+    def _tip_line(self, inner, text, fg=FG, size=8, bold=False, pady=(4, 0), wrap=260):
+        tk.Label(inner, text=text, bg=self.TIP_BG, fg=fg, font=(FONT, size, "bold" if bold else "normal"),
+                 justify="left", anchor="w", wraplength=wrap).pack(fill="x", pady=pady)
+
+    def _tip_items(self, inner, title, items, color):
+        self._tip_line(inner, title, fg=color, bold=True, pady=(6, 1))
+        for it in items:
+            row = tk.Frame(inner, bg=self.TIP_BG)
+            row.pack(fill="x")
+            im = self.icon("itens", it, 20)
+            if im:
+                tk.Label(row, image=im, bg=self.TIP_BG).pack(side="left", padx=(0, 4))
+            tk.Label(row, text=it, bg=self.TIP_BG, fg=FG, font=(FONT, 8), anchor="w").pack(side="left")
+
+    # item: atributos, efeito e receita
+    def tip(self, widget, item):
+        if self.data.get("descricoes", {}).get(item):
+            self._bind_tip(widget, lambda inner: self._build_item_tip(inner, item))
 
     def _tip_show(self, x, y, item):
+        self._tip_open(x, y, lambda inner: self._build_item_tip(inner, item))
+
+    def _build_item_tip(self, inner, item):
         info = self.data.get("descricoes", {}).get(item, {})
-        win = tk.Toplevel(self.root)
-        win.overrideredirect(True)
-        win.attributes("-topmost", True)
-        win.configure(bg=GOLD)
-        inner = tk.Frame(win, bg="#0f0d16", padx=8, pady=6)
-        inner.pack(padx=1, pady=1)
-        head = tk.Frame(inner, bg="#0f0d16")
-        head.pack(fill="x")
-        img = self.icon("itens", item, 20)
-        if img:
-            tk.Label(head, image=img, bg="#0f0d16").pack(side="left", padx=(0, 5))
-        tk.Label(head, text=item, bg="#0f0d16", fg=GOLD, font=(FONT, 9, "bold")).pack(side="left")
+        self._tip_head(inner, item, self.icon("itens", item, 20))
         if info.get("atributos"):
-            tk.Label(inner, text=info["atributos"], bg="#0f0d16", fg=ACC, font=(FONT, 8),
-                     justify="left", anchor="w", wraplength=260).pack(fill="x", pady=(4, 0))
+            self._tip_line(inner, info["atributos"], fg=ACC)
         if info.get("efeito"):
-            tk.Label(inner, text=info["efeito"], bg="#0f0d16", fg=FG, font=(FONT, 8),
-                     justify="left", anchor="w", wraplength=260).pack(fill="x", pady=(4, 0))
+            self._tip_line(inner, info["efeito"])
         recipe = self.recipe_of(item)
-        rec = tk.Frame(inner, bg="#0f0d16")
+        rec = tk.Frame(inner, bg=self.TIP_BG)
         rec.pack(fill="x", pady=(6, 0))
         if recipe:
-            tk.Label(rec, text="Receita:", bg="#0f0d16", fg=DIM, font=(FONT, 8, "bold")).pack(side="left", padx=(0, 4))
+            tk.Label(rec, text="Receita:", bg=self.TIP_BG, fg=DIM, font=(FONT, 8, "bold")).pack(side="left", padx=(0, 4))
             for i, comp in enumerate(recipe):
                 if i:
-                    tk.Label(rec, text="+", bg="#0f0d16", fg=DIM, font=(FONT, 8)).pack(side="left", padx=3)
+                    tk.Label(rec, text="+", bg=self.TIP_BG, fg=DIM, font=(FONT, 8)).pack(side="left", padx=3)
                 im = self.icon("itens", comp, 20)
                 if im:
-                    tk.Label(rec, image=im, bg="#0f0d16").pack(side="left", padx=(0, 2))
-                tk.Label(rec, text=comp, bg="#0f0d16", fg=SOFT, font=(FONT, 8)).pack(side="left")
+                    tk.Label(rec, image=im, bg=self.TIP_BG).pack(side="left", padx=(0, 2))
+                tk.Label(rec, text=comp, bg=self.TIP_BG, fg=SOFT, font=(FONT, 8)).pack(side="left")
         elif item in self.data.get("componentes", []):
             tk.Label(rec, text="Componente básico (vem de rodadas, baús e carrossel).",
-                     bg="#0f0d16", fg=DIM, font=(FONT, 7)).pack(side="left")
-        win.update_idletasks()
-        sw = self.root.winfo_screenwidth()
-        px = x + 14 if x + 14 + win.winfo_reqwidth() < sw else x - win.winfo_reqwidth() - 10
-        win.geometry(f"+{px}+{y + 12}")
-        self._tip_win = win
+                     bg=self.TIP_BG, fg=DIM, font=(FONT, 7)).pack(side="left")
 
+    # texto livre (aprimoramentos e sinergias)
     def tip_text(self, widget, title, text, kind=None, color=None):
-        if not text:
-            return
-        widget.bind("<Enter>", lambda e: self._tip_text_schedule(e, title, text, kind, color), add="+")
-        widget.bind("<Leave>", lambda e: self._tip_hide(), add="+")
-
-    def _tip_text_schedule(self, e, title, text, kind, color=None):
-        self._tip_hide()
-        self._tip_job = self.root.after(250, lambda: self._tip_text_show(e.x_root, e.y_root, title, text, kind, color))
+        if text:
+            self._bind_tip(widget, lambda inner: self._build_text_tip(inner, title, text, kind, color))
 
     def _tip_text_show(self, x, y, title, text, kind, color=None):
-        win = tk.Toplevel(self.root)
-        win.overrideredirect(True)
-        win.attributes("-topmost", True)
-        win.configure(bg=GOLD)
-        inner = tk.Frame(win, bg="#0f0d16", padx=8, pady=6)
-        inner.pack(padx=1, pady=1)
-        head = tk.Frame(inner, bg="#0f0d16")
-        head.pack(fill="x")
+        self._tip_open(x, y, lambda inner: self._build_text_tip(inner, title, text, kind, color))
+
+    def _build_text_tip(self, inner, title, text, kind, color):
         if kind == "sinergia":
-            img = self.icon("sinergia_k" if color else "sinergia", title, 16)
-            cv = tk.Canvas(head, width=18, height=18, bg="#0f0d16", highlightthickness=0, bd=0)
-            circ = self.circle_img(color)
-            if circ:
-                cv.create_image(9, 9, image=circ)
-            if img:
-                cv.create_image(9, 9, image=img)
-            cv.pack(side="left", padx=(0, 6))
+            self._tip_head(inner, title, canvas_icon=lambda head: self.trait_badge(head, title, color, self.TIP_BG)
+                           .pack(side="left", padx=(0, 6)))
         else:
-            img = self.icon(kind, title, 20) if kind else None
-            if img:
-                tk.Label(head, image=img, bg="#0f0d16").pack(side="left", padx=(0, 5))
-        tk.Label(head, text=title, bg="#0f0d16", fg=GOLD, font=(FONT, 9, "bold")).pack(side="left")
-        tk.Label(inner, text=text, bg="#0f0d16", fg=FG, font=(FONT, 8),
-                 justify="left", anchor="w", wraplength=260).pack(fill="x", pady=(4, 0))
-        win.update_idletasks()
-        sw = self.root.winfo_screenwidth()
-        px = x + 14 if x + 14 + win.winfo_reqwidth() < sw else x - win.winfo_reqwidth() - 10
-        win.geometry(f"+{px}+{y + 12}")
-        self._tip_win = win
+            self._tip_head(inner, title, self.icon(kind, title, 20) if kind else None)
+        self._tip_line(inner, text)
 
-    def _tip_champ_schedule(self, e, name):
-        self._tip_hide()
-        self._tip_job = self.root.after(200, lambda: self._tip_champ_show(e.x_root, e.y_root, name))
-
+    # campeão: itens recomendados e missão de desbloqueio
     def _tip_champ_show(self, x, y, name):
+        self._tip_open(x, y, lambda inner: self._build_champ_tip(inner, name))
+
+    def _build_champ_tip(self, inner, name):
         c = self.comp() or {}
         info = self.data.get("campeoes_info", {}).get(name, {})
         cost = self.data.get("custos", {}).get(name)
-        traits = self.data.get("tracos", {}).get(name, [])
-        comp_items = next((ch.get("itens", []) for ch in c.get("campeoes", [])
-                           if ch.get("nome") == name and ch.get("itens")), [])
-        is_carry = any(ch.get("nome") == name and ch.get("carry") for ch in c.get("campeoes", []))
-        bg = "#0f0d16"
-        win = tk.Toplevel(self.root)
-        win.overrideredirect(True)
-        win.attributes("-topmost", True)
-        win.configure(bg=GOLD)
-        inner = tk.Frame(win, bg=bg, padx=8, pady=6)
-        inner.pack(padx=1, pady=1)
-        head = tk.Frame(inner, bg=bg)
+        traits = self.traits_of(name)
+        mine = [ch for ch in c.get("campeoes", []) if ch.get("nome") == name]
+        comp_items = next((ch["itens"] for ch in mine if ch.get("itens")), [])
+        is_carry = any(ch.get("carry") for ch in mine)
+        head = tk.Frame(inner, bg=self.TIP_BG)
         head.pack(fill="x")
         img = self.icon("campeoes_r", name, 44)
         if img:
-            tk.Label(head, image=img, bg=bg).pack(side="left", padx=(0, 6))
-        tx = tk.Frame(head, bg=bg)
+            tk.Label(head, image=img, bg=self.TIP_BG).pack(side="left", padx=(0, 6))
+        tx = tk.Frame(head, bg=self.TIP_BG)
         tx.pack(side="left", fill="x")
-        tk.Label(tx, text=self.pt(name) + ("  ★ carry" if is_carry else ""), bg=bg, fg=GOLD,
+        tk.Label(tx, text=self.pt(name) + ("  ★ carry" if is_carry else ""), bg=self.TIP_BG, fg=GOLD,
                  font=(FONT, 9, "bold"), anchor="w").pack(fill="x")
         st = (c.get("estrelas") or {}).get(name)
         sub = (f"Custo {cost}" if cost else "") + ("  ·  " + ", ".join(traits) if traits else "")
         if st:
             sub += f"\nMeta no time final: {'★' * st} ({st} estrela{'s' if st > 1 else ''})"
         if sub:
-            tk.Label(tx, text=sub, bg=bg, fg=DIM, font=(FONT, 7), anchor="w", justify="left").pack(fill="x")
-
-        def item_rows(title, items, color):
-            tk.Label(inner, text=title, bg=bg, fg=color, font=(FONT, 8, "bold"), anchor="w").pack(fill="x", pady=(6, 1))
-            for it in items:
-                row = tk.Frame(inner, bg=bg)
-                row.pack(fill="x")
-                im = self.icon("itens", it, 20)
-                if im:
-                    tk.Label(row, image=im, bg=bg).pack(side="left", padx=(0, 4))
-                tk.Label(row, text=it, bg=bg, fg=FG, font=(FONT, 8), anchor="w").pack(side="left")
-
+            tk.Label(tx, text=sub, bg=self.TIP_BG, fg=DIM, font=(FONT, 7), anchor="w", justify="left").pack(fill="x")
         if comp_items:
-            item_rows("Itens nessa comp:", comp_items, GREEN)
-        gen = [i for i in info.get("itens", []) if i not in comp_items]
-        if info.get("itens") and (not comp_items or gen):
-            item_rows("Mais usados no patch:" if comp_items else "Itens recomendados:",
-                      info["itens"] if not comp_items else gen, ACC)
+            self._tip_items(inner, "Itens nessa comp:", comp_items, GREEN)
+        rest = [i for i in info.get("itens", []) if i not in comp_items]
+        if rest:
+            self._tip_items(inner, "Mais usados no patch:" if comp_items else "Itens recomendados:", rest, ACC)
         if info.get("desbloqueio"):
-            tk.Label(inner, text="🔒 Precisa desbloquear:", bg=bg, fg="#ff9f43", font=(FONT, 8, "bold"),
-                     anchor="w").pack(fill="x", pady=(6, 1))
-            tk.Label(inner, text=info["desbloqueio"], bg=bg, fg=FG, font=(FONT, 8), justify="left",
-                     anchor="w", wraplength=240).pack(fill="x")
-        win.update_idletasks()
-        sw, sh = self.root.winfo_screenwidth(), self.root.winfo_screenheight()
-        px = x + 14 if x + 14 + win.winfo_reqwidth() < sw else x - win.winfo_reqwidth() - 10
-        py = y + 12 if y + 12 + win.winfo_reqheight() < sh else max(0, y - win.winfo_reqheight() - 10)
-        win.geometry(f"+{px}+{py}")
-        self._tip_win = win
+            self._tip_line(inner, "🔒 Precisa desbloquear:", fg="#ff9f43", bold=True, pady=(6, 1))
+            self._tip_line(inner, info["desbloqueio"], pady=0, wrap=240)
 
     def _tip_hide(self):
         if getattr(self, "_tip_job", None):
@@ -491,7 +458,8 @@ class Overlay:
                 k += 1
                 t.tag_add(tag, f"1.0+{i}c", f"1.0+{j}c")
                 t.tag_configure(tag, foreground=GOLD, underline=True)
-                t.tag_bind(tag, "<Enter>", lambda e, it=real: self._tip_schedule(e, it))
+                t.tag_bind(tag, "<Enter>", lambda e, it=real: self._tip_later(
+                    e, lambda inner: self._build_item_tip(inner, it)))
                 t.tag_bind(tag, "<Leave>", lambda e: self._tip_hide())
         t.configure(state="disabled")
         # altura calculada medindo as palavras (não depende da janela já estar desenhada)
@@ -580,6 +548,21 @@ class Overlay:
         l.pack(fill="x", pady=pady)
         return l
 
+    def accordion(self, text, opened, on_click, bg="#2f3d5c", fg=FG, pady=(3, 0), parent=None, ipady=3):
+        """Cabeçalho que abre/fecha uma seção (▶ fechado, ▼ aberto)."""
+        h = tk.Label(parent or self.body, text=("▼ " if opened else "▶ ") + text, bg=bg, fg=fg,
+                     font=(FONT, 8, "bold"), anchor="w", padx=6, pady=ipady, cursor="hand2")
+        h.pack(fill="x", pady=pady)
+        h.bind("<Button-1>", lambda e: on_click())
+        return h
+
+    SHORT = {"Twisted Fate": "TF", "Renata Glasc": "Renata", "Dr. Mundo": "Mundo", "Baron Nashor": "Barão",
+             "Nunu & Willump": "Nunu", "Miss Fortune": "M.Fortune",
+             "Akali (K/DA)": "Akali KD", "Akali (True Damage)": "Akali TD"}
+
+    def short(self, name, n=8):
+        return self.SHORT.get(name, self.pt(name))[:n]
+
     def section(self, text):
         self.label(text, fg=GOLD, size=8, bold=True, pady=(8, 2))
 
@@ -618,18 +601,16 @@ class Overlay:
             return self.TRAIT_COLORS["prata"]
         return self.TRAIT_COLORS["bronze"]
 
-    def circle_img(self, color):
-        name = next((k for k, v in self.TRAIT_COLORS.items() if v == color), "off")
-        key = ("circ", name)
-        if key not in self._img:
-            try:
-                if self._icon_pack is None:
-                    with open(os.path.join(BASE, "icones.json"), encoding="utf-8") as fh:
-                        self._icon_pack = json.load(fh)
-                self._img[key] = tk.PhotoImage(data=self._icon_pack["circ"][name])
-            except Exception:
-                self._img[key] = None
-        return self._img[key]
+    def trait_badge(self, parent, trait, color, bg=BG):
+        """Ícone redondo da sinergia, pintado com a cor do nível (cinza se inativa)."""
+        cv = tk.Canvas(parent, width=18, height=18, bg=bg, highlightthickness=0, bd=0)
+        circ = self._photo("circ", next((k for k, v in self.TRAIT_COLORS.items() if v == color), "off"))
+        if circ:
+            cv.create_image(9, 9, image=circ)
+        img = self.icon("sinergia_k" if color else "sinergia", trait, 16)
+        if img:
+            cv.create_image(9, 9, image=img)
+        return cv
 
     def render_traits(self, team):
         box = tk.Frame(self.body, bg=BG)
@@ -648,16 +629,8 @@ class Overlay:
             row = tk.Frame(box, bg=BG, cursor="question_arrow")
             row.pack(fill="x", pady=0)
             color = self.trait_color(n, bps) if active else None
-            img = self.icon("sinergia_k" if color else "sinergia", t, 16)
-            ic = tk.Canvas(row, width=18, height=18, bg=BG, highlightthickness=0, bd=0)
-            circ = self.circle_img(color)
-            if circ:
-                ic.create_image(9, 9, image=circ)
-            else:
-                ic.create_oval(1, 1, 17, 17, fill=color or "#2a2838", outline="#0d0b12" if color else "#4a4658")
-            if img:
-                ic.create_image(9, 9, image=img)
-            ic.pack(side="left", padx=(0, 5), pady=0)
+            ic = self.trait_badge(row, t, color)
+            ic.pack(side="left", padx=(0, 5))
             lb = tk.Label(row, text=txt, bg=BG, fg=GOLD if active else DIM, font=(FONT, 8), anchor="w", pady=0, bd=0)
             lb.pack(side="left", fill="x")
             d = descs.get(t, "")
@@ -784,11 +757,8 @@ class Overlay:
         if augs:
             if not hasattr(self, "open_comp_aug"):
                 self.open_comp_aug = False
-            h = tk.Label(self.body, text=("▼ " if self.open_comp_aug else "▶ ") + "APRIMORAMENTOS"
-                         + ("" if self.open_comp_aug else "  (clique pra abrir)"),
-                         bg="#2f3d5c", fg=GOLD, font=(FONT, 8, "bold"), anchor="w", padx=6, pady=3, cursor="hand2")
-            h.pack(fill="x", pady=(8, 2))
-            h.bind("<Button-1>", lambda e: self._toggle_comp_aug())
+            self.accordion("APRIMORAMENTOS" + ("" if self.open_comp_aug else "  (clique pra abrir)"),
+                           self.open_comp_aug, self._toggle_comp_aug, fg=GOLD, pady=(8, 2))
             if self.open_comp_aug:
                 self.render_aug_list(augs.values() if isinstance(augs, dict) else [augs])
         if c.get("dicas"):
@@ -922,9 +892,7 @@ class Overlay:
                                   tags=(tag,) if name else ())
                 if not name:
                     continue
-                short = {"Twisted Fate": "TF", "Renata Glasc": "Renata", "Dr. Mundo": "Mundo",
-                         "Baron Nashor": "Barão", "Nunu & Willump": "Nunu",
-                         "Akali (K/DA)": "Akali", "Akali (True Damage)": "Akali"}.get(name, self.pt(name))[:8]
+                short = self.short(name)
                 img = self.icon("campeoes_r", name, 44) or self.icon("campeoes", name, 28)
                 stars = (c.get("estrelas") or {}).get(name)
                 txtcol = GOLD if is_carry else FG
@@ -933,7 +901,8 @@ class Overlay:
                 else:
                     cv.create_text(cx, cy, text=short, fill=txtcol, font=(FONT, 7, "bold"), tags=(tag,))
                 overlays.append((cx, cy, tag, stars, short if img else None, txtcol, is_carry))
-                cv.tag_bind(tag, "<Enter>", lambda e, n=name: self._tip_champ_schedule(e, n))
+                cv.tag_bind(tag, "<Enter>", lambda e, n=name: self._tip_later(
+                    e, lambda inner: self._build_champ_tip(inner, n), 200))
                 cv.tag_bind(tag, "<Leave>", lambda e: self._tip_hide())
                 cv.tag_bind(tag, "<Motion>", lambda e: None)
         for cx, cy, tag, stars, short, txtcol, is_carry in overlays:
@@ -993,7 +962,6 @@ class Overlay:
             ag.pack(fill="x")
             ag.columnconfigure(0, weight=1, uniform="art")
             ag.columnconfigure(1, weight=1, uniform="art")
-            infos = self.data.get("descricoes", {})
             for i, n in enumerate(arts):
                 cell = tk.Frame(ag, bg=BG2, cursor="question_arrow")
                 cell.grid(row=i // 2, column=i % 2, sticky="nwe", padx=1, pady=1)
@@ -1081,10 +1049,9 @@ class Overlay:
 
     def render_qual(self):
         self.label("Qual comp ir?", fg=ACC, size=11, bold=True)
-        info = tk.Label(self.body, text=("▼ " if self.show_help else "▶ ") + "Quando e como usar esta aba",
-                        bg=BG, fg=GOLD, font=(FONT, 8, "bold"), anchor="w", cursor="hand2")
-        info.pack(fill="x", pady=(2, 0))
-        info.bind("<Button-1>", lambda e: (setattr(self, "show_help", not self.show_help), self.render()))
+        self.accordion("Quando e como usar esta aba", self.show_help,
+                       lambda: (setattr(self, "show_help", not self.show_help), self.render()),
+                       bg=BG, fg=GOLD, pady=(2, 0), ipady=0)
         if self.show_help:
             for t in (
                 "QUANDO: no estágio 3-2 ou 4-1, que é quando se decide a comp. Também vale depois "
@@ -1110,11 +1077,8 @@ class Overlay:
 
         # ---- seus componentes (recolhível) ----
         n_comp = sum(self.have_comps.values())
-        h1 = tk.Label(self.body, text=("▼ " if self.open_mycomps else "▶ ") + "Seus componentes"
-                      + (f"  ({n_comp} marcados)" if n_comp else ""),
-                      bg="#2f3d5c", fg=FG, font=(FONT, 8, "bold"), anchor="w", padx=6, pady=3, cursor="hand2")
-        h1.pack(fill="x", pady=(8, 0))
-        h1.bind("<Button-1>", lambda e: self._toggle_pick("comps"))
+        self.accordion("Seus componentes" + (f"  ({n_comp} marcados)" if n_comp else ""),
+                       self.open_mycomps, lambda: self._toggle_pick("comps"), pady=(8, 0))
         if self.open_mycomps:
             grid = tk.Frame(self.body, bg=BG)
             grid.pack(fill="x", pady=(2, 0))
@@ -1124,17 +1088,14 @@ class Overlay:
                               bg=ACC if qty else BG2, fg=BG if qty else FG, anchor="w",
                               font=(FONT, 7, "bold"), padx=2, pady=1, cursor="hand2")
                 b.grid(row=i // 3, column=i % 3, padx=1, pady=1, sticky="ew")
-                b.bind("<Button-1>", lambda e, c=comp: self._bump(c, 1))
-                b.bind("<Button-3>", lambda e, c=comp: self._bump(c, -1))
+                b.bind("<Button-1>", lambda e, c=comp: self._bump(self.have_comps, c, 1))
+                b.bind("<Button-3>", lambda e, c=comp: self._bump(self.have_comps, c, -1))
                 self.tip(b, comp)
 
         # ---- seus itens prontos (recolhível) ----
         n_it = sum(self.have_items.values())
-        h3 = tk.Label(self.body, text=("▼ " if self.open_myitems else "▶ ") + "Seus itens prontos"
-                      + (f"  ({n_it} marcados)" if n_it else ""),
-                      bg="#2f3d5c", fg=FG, font=(FONT, 8, "bold"), anchor="w", padx=6, pady=3, cursor="hand2")
-        h3.pack(fill="x", pady=(3, 0))
-        h3.bind("<Button-1>", lambda e: self._toggle_pick("items"))
+        self.accordion("Seus itens prontos" + (f"  ({n_it} marcados)" if n_it else ""),
+                       self.open_myitems, lambda: self._toggle_pick("items"))
         if self.open_myitems:
             self.label("Clique no item (de novo soma; botão direito tira). Passe o mouse pra ver o nome.",
                        fg=DIM, size=7)
@@ -1156,19 +1117,16 @@ class Overlay:
                                     width=34, height=24, cursor="hand2") if img else \
                            tk.Label(ig, text=it[:4], bg=GOLD if qty else BG2, fg=FG, width=4, cursor="hand2")
                     cell.grid(row=i // 9, column=i % 9, padx=1, pady=1)
-                    cell.bind("<Button-1>", lambda e, x=it: self._bump_item(x, 1))
-                    cell.bind("<Button-3>", lambda e, x=it: self._bump_item(x, -1))
+                    cell.bind("<Button-1>", lambda e, x=it: self._bump(self.have_items, x, 1))
+                    cell.bind("<Button-3>", lambda e, x=it: self._bump(self.have_items, x, -1))
                     self.tip(cell, it)
         elif self.have_items:
             self.rich("Marcados: " + ", ".join(f"{k}" + (f" ×{v}" if v > 1 else "") for k, v in self.have_items.items()),
                       fg=SOFT, size=7, indent=6)
 
         # ---- suas peças (recolhível) ----
-        h2 = tk.Label(self.body, text=("▼ " if self.open_myunits else "▶ ") + "Suas peças"
-                      + (f"  ({len(self.have_units)} marcadas)" if self.have_units else ""),
-                      bg="#2f3d5c", fg=FG, font=(FONT, 8, "bold"), anchor="w", padx=6, pady=3, cursor="hand2")
-        h2.pack(fill="x", pady=(3, 0))
-        h2.bind("<Button-1>", lambda e: self._toggle_pick("units"))
+        self.accordion("Suas peças" + (f"  ({len(self.have_units)} marcadas)" if self.have_units else ""),
+                       self.open_myunits, lambda: self._toggle_pick("units"))
         if self.open_myunits:
             custos = self.data.get("custos", {})
             units = set(custos)
@@ -1187,11 +1145,7 @@ class Overlay:
                 ug.pack(fill="x")
                 for i, u in enumerate(group):
                     on = u in self.have_units
-                    short = {"Twisted Fate": "TF", "Renata Glasc": "Renata", "Akali (K/DA)": "Akali KD",
-                             "Akali (True Damage)": "Akali TD", "Nunu & Willump": "Nunu",
-                             "Baron Nashor": "Barão", "Miss Fortune": "M.Fortune",
-                             "Dr. Mundo": "Mundo"}.get(u, self.pt(u))
-                    b = self.chip(ug, short[:8], "campeoes", u, 20, 8, 60, anchor="w",
+                    b = self.chip(ug, self.short(u), "campeoes", u, 20, 8, 60, anchor="w",
                                   bg=GOLD if on else BG2, fg=BG if on else SOFT,
                                   font=(FONT, 7, "bold" if on else "normal"), pady=0, cursor="hand2")
                     b.grid(row=i // 5, column=i % 5, padx=1, pady=1, sticky="ew")
@@ -1237,11 +1191,8 @@ class Overlay:
         boards = self.data.get("times_early", [])
         if not boards:
             return
-        head = tk.Label(self.body, text=("▼ " if self.open_boards else "▶ ") + "Times mais fortes no early",
-                        bg="#3a2f5c", fg=FG, font=(FONT, 8, "bold"), anchor="w", padx=6, pady=3,
-                        cursor="hand2")
-        head.pack(fill="x", pady=(8, 0))
-        head.bind("<Button-1>", lambda e: self._toggle_boards())
+        self.accordion("Times mais fortes no early", self.open_boards, self._toggle_boards,
+                       bg="#3a2f5c", pady=(8, 0))
         if not self.open_boards:
             return
         for b in boards:
@@ -1263,8 +1214,7 @@ class Overlay:
                 img = self.icon("campeoes", u, 28)
                 if img:
                     tk.Label(cell, image=img, bg=BG).pack()
-                short = {"Renata Glasc": "Renata"}.get(u, self.pt(u))
-                tk.Label(cell, text=short, bg=BG, fg=SOFT, font=(FONT, 7)).pack()
+                tk.Label(cell, text=self.short(u, 10), bg=BG, fg=SOFT, font=(FONT, 7)).pack()
         if self.data.get("times_early_info"):
             self.label(self.data["times_early_info"], fg=DIM, size=7, pady=(3, 0))
 
@@ -1314,11 +1264,8 @@ class Overlay:
         early = self.data.get("early_unidades", {})
         if not early:
             return
-        head = tk.Label(self.body, text=("▼ " if self.open_units else "▶ ") + "Melhores peças pro early game",
-                        bg="#3a2f5c", fg=FG, font=(FONT, 8, "bold"), anchor="w", padx=6, pady=3,
-                        cursor="hand2")
-        head.pack(fill="x", pady=(4, 0))
-        head.bind("<Button-1>", lambda e: self._toggle_units())
+        self.accordion("Melhores peças pro early game", self.open_units, self._toggle_units,
+                       bg="#3a2f5c", pady=(4, 0))
         if not self.open_units:
             return
         tier_colors = {"S": "#ff7b7b", "A": "#f2a94c", "B": GOLD, "C": "#9fd3ff", "D": DIM}
@@ -1332,11 +1279,9 @@ class Overlay:
                         comps_of[clean(n)].append(short)
         for cost in sorted(early, key=int):
             opened = cost in self.open_cost
-            head = tk.Label(self.body, text=("▼ " if opened else "▶ ") + f"Custo {cost}  ({len(early[cost])} unidades)",
-                            bg=BG2, fg=FG if opened else SOFT, font=(FONT, 8, "bold"), anchor="w",
-                            padx=6, pady=2, cursor="hand2")
-            head.pack(fill="x", pady=(2, 0))
-            head.bind("<Button-1>", lambda e, c=cost: self._toggle_cost(c))
+            self.accordion(f"Custo {cost}  ({len(early[cost])} unidades)", opened,
+                           lambda c=cost: self._toggle_cost(c), bg=BG2, fg=FG if opened else SOFT,
+                           pady=(2, 0), ipady=2)
             if not opened:
                 continue
             for u in early[cost]:
@@ -1371,22 +1316,14 @@ class Overlay:
             self.open_boards = False
         self.render()
 
-    def _bump(self, comp, d):
+    def _bump(self, store, key, d):
+        """+1/-1 num componente ou item marcado (entre 0 e 9)."""
         self.show_help = False
-        q = max(0, min(9, self.have_comps.get(comp, 0) + d))
+        q = max(0, min(9, store.get(key, 0) + d))
         if q:
-            self.have_comps[comp] = q
+            store[key] = q
         else:
-            self.have_comps.pop(comp, None)
-        self.render()
-
-    def _bump_item(self, it, d):
-        self.show_help = False
-        q = max(0, min(9, self.have_items.get(it, 0) + d))
-        if q:
-            self.have_items[it] = q
-        else:
-            self.have_items.pop(it, None)
+            store.pop(key, None)
         self.render()
 
     def _toggle_unit(self, u):
@@ -1394,7 +1331,6 @@ class Overlay:
         self.have_units.symmetric_difference_update({u})
         self.render()
 
-    # ---- aba Economia ----
     # ---- aba Aprimoramentos ----
     def render_aprim(self):
         ap = self.data.get("aprimoramentos", {})
@@ -1407,7 +1343,7 @@ class Overlay:
             self.aug_open = {"S"}
         self.label("Aprimoramentos: do melhor pro pior", fg=ACC, size=11, bold=True)
         self.label("Escolha a raridade. Passe o mouse no aprimoramento pra ver o que ele faz.", fg=DIM, size=7)
-        rcol = {"Prata": "#c9d1e0", "Ouro": GOLD, "Prismático": "#e08cff"}
+        rcol = self.AUG_RCOL
         bar = tk.Frame(self.body, bg=BG)
         bar.pack(fill="x", pady=(4, 4))
         for r in ("Prata", "Ouro", "Prismático"):
@@ -1424,10 +1360,9 @@ class Overlay:
         if rec:
             short = c.get("curto") or c.get("nome", "").split(" ")[0]
             self.label(f"★ = recomendado pra comp {short} (troque a comp na aba Comp)", fg=GREEN, size=7)
-        tcol = {"S": "#ff6b6b", "A": "#ffa94d", "B": "#ffd43b", "C": "#8ce99a", "D": "#868e96", "?": "#5c6370"}
+        tcol = self.AUG_TCOL
         tdesc = {"S": "pegue quase sempre", "A": "muito bom", "B": "ok / situacional",
                  "C": "fraco, só se encaixar", "D": "evite", "?": "sem nota nos sites ainda"}
-        desc = ap.get("desc", {})
         for t in ("S", "A", "B", "C", "D", "?"):
             lst = tiers.get(self.aug_rar, {}).get(t, [])
             if not lst:
