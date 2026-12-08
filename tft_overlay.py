@@ -63,7 +63,8 @@ if IS_WIN:
 
 
 def clean(name):
-    return re.sub(r"\s*\(.*\)", "", name).strip()
+    # tira anotações como "(opcional)", mas mantém as duas Akalis diferentes
+    return re.sub(r"\s*\((?!K/DA\)|True Damage\)).*\)", "", name).strip()
 
 
 class Overlay:
@@ -243,9 +244,11 @@ class Overlay:
         elif kind in ("sinergia", "sinergia_k"):
             f = self.data.get("sinergias", {}).get("icones", {}).get(name)
         elif kind == "campeoes_r":
-            f = self.data.get("icones", {}).get("campeoes", {}).get(clean(name))
+            cmap = self.data.get("icones", {}).get("campeoes", {})
+            f = cmap.get(name) or cmap.get(clean(name))
         else:
-            f = self.data.get("icones", {}).get(kind, {}).get(clean(name))
+            kmap = self.data.get("icones", {}).get(kind, {})
+            f = kmap.get(name) or kmap.get(clean(name))
         if not f:
             return None
         key = (sub, f)
@@ -510,7 +513,8 @@ class Overlay:
         return t
 
     def traits_of(self, name):
-        return self.data.get("tracos", {}).get(clean(name), [])
+        tr = self.data.get("tracos", {})
+        return tr.get(name) or tr.get(clean(name), [])
 
     def active_traits(self, team):
         """Retorna [(traço, qtd, limiares, ativo)] ordenado: ativos primeiro."""
@@ -742,6 +746,9 @@ class Overlay:
             if c.get("ganhar_lobby"):
                 tk.Label(box, text="🏆 " + c["ganhar_lobby"], bg="#2b2140", fg=GOLD, font=(FONT, 7, "bold"),
                          anchor="w", justify="left", wraplength=WIDTH - 40).pack(fill="x", pady=(3, 0))
+        if c.get("fonte"):
+            tk.Label(self.body, text="📊 Tier nos sites: " + c["fonte"], bg=BG, fg=DIM, font=(FONT, 7),
+                     anchor="w", justify="left", wraplength=WIDTH - 30).pack(fill="x", pady=(0, 3))
         if c.get("plano"):
             self.label(c["plano"], fg=DIM, size=8)
         niveis = c.get("niveis", {})

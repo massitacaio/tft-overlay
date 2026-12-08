@@ -1,384 +1,8 @@
 {
- "atualizado": "Patch 19.1 (Set 19 - Turnê Prismática) - tiers revisados em 7/dez/2026 (SeeMeta, OP.GG, MetaSRC)",
+ "atualizado": "Patch 19.1b - só comps tier S, pela média de SeeMeta, OP.GG, MetaSRC, MetaTFT, TFT Academy e LoLChess (8/dez/2026)",
  "comps": [
   {
-   "nome": "Ziggs (Hyperpop)  [S+ / fácil]",
-   "plano": "Reroll: NÃO compra XP cedo. Nível 5 no 3-2 com 50+ de ouro e rola devagar acima de 50 pra Ziggs, Seraphine e Kobuko 3★. Depois: 6 no 3-7, 7 no 4-5, 8 no 5-2.",
-   "campeoes": [
-    {
-     "nome": "Ziggs",
-     "carry": true,
-     "itens": [
-      "Lâmina da Fúria de Guinsoo",
-      "Manopla Adornada",
-      "Mangual do Guerreiro"
-     ]
-    },
-    {
-     "nome": "Seraphine",
-     "carry": true,
-     "itens": [
-      "Lança de Shojin",
-      "Cajado do Vazio",
-      "Morellonomicon"
-     ]
-    },
-    {
-     "nome": "Kobuko",
-     "carry": true,
-     "itens": [
-      "Placa Gargolítica",
-      "Armadura de Warmog",
-      "Semblante Espiritual"
-     ]
-    },
-    {
-     "nome": "Teemo",
-     "itens": [
-      "Dente de Na'Shor",
-      "Manopla Adornada",
-      "Mangual do Guerreiro"
-     ]
-    },
-    {
-     "nome": "Lulu",
-     "itens": []
-    },
-    {
-     "nome": "Tristana",
-     "itens": []
-    },
-    {
-     "nome": "Garen",
-     "itens": []
-    },
-    {
-     "nome": "Swain",
-     "itens": []
-    }
-   ],
-   "augments": {
-    "Prata": [
-     "Cintos Adicionais",
-     "Conexões Perdidas"
-    ],
-    "Ouro": [
-     "Personalização Exclusiva"
-    ],
-    "Prismático": [
-     "Covil do Barão"
-    ]
-   },
-   "dicas": "Atualize a loja 4 vezes antes do carrossel do estágio 2 pra desbloquear a Seraphine. Kobuko: Ziggs 2★ com 1 item. A Lulu segura os itens do Teemo até ele chegar.",
-   "niveis": {
-    "4": [
-     "Ziggs",
-     "Seraphine",
-     "Kobuko",
-     "Lulu"
-    ],
-    "5": [
-     "Ziggs",
-     "Seraphine",
-     "Kobuko",
-     "Lulu",
-     "Tristana"
-    ],
-    "6": [
-     "Ziggs",
-     "Seraphine",
-     "Kobuko",
-     "Lulu",
-     "Tristana",
-     "Swain"
-    ],
-    "7": [
-     "Ziggs",
-     "Seraphine",
-     "Kobuko",
-     "Lulu",
-     "Tristana",
-     "Swain",
-     "Garen"
-    ],
-    "8": [
-     "Ziggs",
-     "Kobuko",
-     "Seraphine",
-     "Teemo",
-     "Lulu",
-     "Tristana",
-     "Garen",
-     "Swain"
-    ]
-   },
-   "economia": "Reroll. Não compre XP cedo. No nível 5 (3-2), role devagar acima de 50 de ouro pra Kobuko e Ziggs 3★. No 6, role pra Seraphine, Tristana e Lulu. Depois: 7 no 4-5 e 8 no 5-2. Ziggs 2★ cedo é essencial.",
-   "posicao": [
-    [
-     0,
-     2,
-     "Garen"
-    ],
-    [
-     0,
-     3,
-     "Kobuko"
-    ],
-    [
-     0,
-     4,
-     "Swain"
-    ],
-    [
-     3,
-     0,
-     "Teemo"
-    ],
-    [
-     3,
-     1,
-     "Ziggs"
-    ],
-    [
-     3,
-     2,
-     "Seraphine"
-    ],
-    [
-     3,
-     3,
-     "Lulu"
-    ],
-    [
-     3,
-     6,
-     "Tristana"
-    ]
-   ],
-   "codigo": "0240141041642742d431434444000000TFTSet19",
-   "codigos": {
-    "4": {
-     "codigo": "02410416427444000000000000000000TFTSet19",
-     "faltando": []
-    },
-    "5": {
-     "codigo": "02410416427434444000000000000000TFTSet19",
-     "faltando": []
-    },
-    "6": {
-     "codigo": "0241041642742d434444000000000000TFTSet19",
-     "faltando": []
-    },
-    "7": {
-     "codigo": "0240141041642742d434444000000000TFTSet19",
-     "faltando": []
-    },
-    "8": {
-     "codigo": "0240141041642742d431434444000000TFTSet19",
-     "faltando": []
-    }
-   },
-   "itens_plano": {
-    "prioridade": "CARRY (Ziggs) e TANQUE (Kobuko) juntos desde o começo. Comp de reroll: o time do início é o time final, então os itens já vão direto nas unidades certas.",
-    "componentes": [
-     "Cinto",
-     "Luvas",
-     "Arco Recurvo",
-     "Cota de Malha",
-     "Bastão"
-    ],
-    "niveis": {
-     "4": "Ziggs: Lâmina da Fúria de Guinsoo ou Manopla Adornada. Kobuko: Placa Gargolítica ou Armadura de Warmog. O Kobuko só desbloqueia com Ziggs 2★ segurando 1 item, então dê item ao Ziggs cedo.",
-     "5": "Role devagar acima de 50 de ouro. Mangual do Guerreiro completa o Ziggs. Segundo item de tanque no Kobuko.",
-     "6": "Seraphine: Lança de Shojin, Cajado do Vazio, Morellonomicon.",
-     "7": "A Lulu segura os itens do Teemo: Dente de Na'Shor, Manopla Adornada e Mangual do Guerreiro.",
-     "8": "Teemo chegou: venda a Lulu ou passe os itens dela pro Teemo. Garen pode levar o tanque que sobrar."
-    }
-   },
-   "posicoes": {
-    "Padrão": [
-     [
-      0,
-      2,
-      "Garen"
-     ],
-     [
-      0,
-      3,
-      "Kobuko"
-     ],
-     [
-      0,
-      4,
-      "Swain"
-     ],
-     [
-      3,
-      0,
-      "Teemo"
-     ],
-     [
-      3,
-      1,
-      "Ziggs"
-     ],
-     [
-      3,
-      2,
-      "Seraphine"
-     ],
-     [
-      3,
-      3,
-      "Lulu"
-     ],
-     [
-      3,
-      6,
-      "Tristana"
-     ]
-    ],
-    "vs Assassinos": [
-     [
-      0,
-      0,
-      "Kobuko"
-     ],
-     [
-      0,
-      1,
-      "Garen"
-     ],
-     [
-      2,
-      0,
-      "Ziggs"
-     ],
-     [
-      2,
-      1,
-      "Seraphine"
-     ],
-     [
-      3,
-      1,
-      "Teemo"
-     ],
-     [
-      3,
-      2,
-      "Lulu"
-     ],
-     [
-      3,
-      3,
-      "Tristana"
-     ],
-     [
-      3,
-      0,
-      "Swain"
-     ]
-    ],
-    "vs Magos/Área": [
-     [
-      0,
-      0,
-      "Kobuko"
-     ],
-     [
-      0,
-      2,
-      "Garen"
-     ],
-     [
-      0,
-      4,
-      "Swain"
-     ],
-     [
-      3,
-      0,
-      "Ziggs"
-     ],
-     [
-      3,
-      6,
-      "Seraphine"
-     ],
-     [
-      3,
-      3,
-      "Teemo"
-     ],
-     [
-      2,
-      1,
-      "Lulu"
-     ],
-     [
-      2,
-      5,
-      "Tristana"
-     ]
-    ],
-    "Canto": [
-     [
-      3,
-      0,
-      "Ziggs"
-     ],
-     [
-      3,
-      1,
-      "Seraphine"
-     ],
-     [
-      2,
-      0,
-      "Teemo"
-     ],
-     [
-      3,
-      2,
-      "Lulu"
-     ],
-     [
-      2,
-      1,
-      "Tristana"
-     ],
-     [
-      1,
-      0,
-      "Kobuko"
-     ],
-     [
-      1,
-      1,
-      "Garen"
-     ],
-     [
-      1,
-      2,
-      "Swain"
-     ]
-    ]
-   },
-   "dica_posicao": "Ziggs e Seraphine juntos atrás do Kobuko. Teemo no canto oposto ao maior perigo.",
-   "estrelas": {
-    "Ziggs": 3,
-    "Tristana": 2,
-    "Teemo": 1,
-    "Seraphine": 3,
-    "Swain": 2,
-    "Lulu": 2,
-    "Kobuko": 3,
-    "Garen": 2
-   }
-  },
-  {
-   "nome": "Jhin (Música Clássica)  [S]",
+   "nome": "Jhin (Música Clássica)  [S+]",
    "plano": "Fast 8: nível 6 no 3-2, 7 no 4-1, sobe pro 8 no 4-2 e rola pra Jhin e Thresh 2★. Se a vida tiver abaixo de 40, gasta até 10 de ouro pra estabilizar.",
    "campeoes": [
     {
@@ -799,7 +423,8 @@
     "Jhin": 2,
     "Mel": 2,
     "Smeech": 1
-   }
+   },
+   "fonte": "Top em todos: S+ SeeMeta (4,01), S+ MetaSRC (3,72), A OP.GG 19.1b (4,27), A MetaTFT Diamante+ (4,52), S LoLChess."
   },
   {
    "nome": "Ahri (Coreógrafo)  [S]",
@@ -903,7 +528,7 @@
      "Kai'Sa",
      "Gragas",
      "Ekko",
-     "Akali (opcional)"
+     "Ahri"
     ],
     "8": [
      "Ahri",
@@ -989,7 +614,7 @@
      "faltando": []
     },
     "7": {
-     "codigo": "023ec3fc3fe40340a41341c000000000TFTSet19",
+     "codigo": "023e93fc3fe40340a41341c000000000TFTSet19",
      "faltando": []
     },
     "8": {
@@ -1212,7 +837,6 @@
    },
    "dica_posicao": "Coreógrafo: quem começa nas 2 fileiras da frente ganha escudo, o resto ganha dano. Mantenha a Ahri e a Alune sempre nas 2 fileiras de trás.",
    "estrelas": {
-    "Akali (opcional)": 2,
     "Kai'Sa": 2,
     "Ekko": 2,
     "Malzahar": 2,
@@ -1228,1234 +852,11 @@
     "Yone": 2,
     "Garen": 2,
     "Neeko": 2
-   }
+   },
+   "fonte": "S+ SeeMeta (4,03), S+ MetaSRC (3,77), A OP.GG (4,36), A MetaTFT (4,62), S LoLChess. Levou nerf leve no 19.1b."
   },
   {
-   "nome": "Graves/Taliyah (Pop Praiano)  [S]",
-   "curto": "Taliyah",
-   "fonte": "S no SeeMeta (média 4,18), OP no OP.GG (4,00) e S+ no MetaSRC (3,88).",
-   "plano": "Fast 8: comece de Pop Praiano. Nível 6 no 3-2, 7 no 4-1 (Zac desbloqueia), 8 no 4-2 e rola pra Graves e Taliyah. Taliyah: comece um combate com uma peça de cada custo (1 a 5) nas casas de Pop Praiano.",
-   "campeoes": [
-    {
-     "nome": "Taliyah",
-     "carry": true,
-     "itens": [
-      "Lança de Shojin",
-      "Manopla Adornada",
-      "Capuz da Morte de Rabadon"
-     ]
-    },
-    {
-     "nome": "Graves",
-     "carry": true,
-     "itens": [
-      "Mão da Justiça",
-      "Último Sussurro",
-      "Sinal de Sterak"
-     ]
-    },
-    {
-     "nome": "Zac",
-     "carry": true,
-     "itens": [
-      "Placa Gargolítica",
-      "Armadura de Warmog",
-      "Stemmaguarda"
-     ]
-    },
-    {
-     "nome": "Syndra",
-     "itens": []
-    },
-    {
-     "nome": "Renekton",
-     "itens": []
-    },
-    {
-     "nome": "Zoe",
-     "itens": []
-    },
-    {
-     "nome": "Taric",
-     "itens": []
-    },
-    {
-     "nome": "Yuumi",
-     "itens": []
-    },
-    {
-     "nome": "Illaoi",
-     "itens": []
-    }
-   ],
-   "augments": {
-    "Recomendados": [
-     "Covil do Barão",
-     "Mobilidade Crescente",
-     "Entrega de Campeão",
-     "Tesouros Enterrados III"
-    ]
-   },
-   "dicas": "Coloque os instrumentos do Pop Praiano do lado das unidades que mais atacam. A Syndra segura os itens da Taliyah até ela desbloquear. Se outro jogador estiver indo de Pop Praiano, troque de comp.",
-   "niveis": {
-    "4": [
-     "Taric",
-     "Zoe",
-     "Renekton",
-     "Ashe"
-    ],
-    "5": [
-     "Taric",
-     "Zoe",
-     "Renekton",
-     "Ashe",
-     "Syndra"
-    ],
-    "6": [
-     "Taric",
-     "Zoe",
-     "Renekton",
-     "Ashe",
-     "Syndra",
-     "Swain"
-    ],
-    "7": [
-     "Taric",
-     "Zoe",
-     "Renekton",
-     "Ashe",
-     "Syndra",
-     "Swain",
-     "Zac"
-    ],
-    "8": [
-     "Taric",
-     "Zoe",
-     "Renekton",
-     "Syndra",
-     "Graves",
-     "Zac",
-     "Taliyah",
-     "Swain"
-    ],
-    "9": [
-     "Taliyah",
-     "Graves",
-     "Zac",
-     "Yuumi",
-     "Syndra",
-     "Renekton",
-     "Illaoi",
-     "Zoe",
-     "Taric"
-    ]
-   },
-   "economia": "Comp de Fast 8: um aprimoramento de economia ajuda muito. Segure ouro no estágio 3 se o time de Pop Praiano estiver ganhando; suba pro 8 no 4-2 e role pra Graves 2★ e Taliyah.",
-   "itens_plano": {
-    "prioridade": "TANQUE e economia primeiro: o Pop Praiano do começo segura bem. Os itens da Taliyah ficam na Syndra; os do Graves, na Ashe.",
-    "componentes": [
-     "Cinto",
-     "Bastão",
-     "Luvas",
-     "Lágrima",
-     "Espada G.p.C."
-    ],
-    "niveis": {
-     "4": "Item de tanque cedo no Taric ou Renekton (Placa Gargolítica, Armadura de Warmog). Espada + Luvas viram itens do Graves na Ashe.",
-     "5": "Syndra entra e segura os itens da Taliyah: Lança de Shojin ou Manopla Adornada.",
-     "6": "Ideal 3 itens: 1-2 de tanque + 1 da Taliyah na Syndra.",
-     "7": "Zac desbloqueia: passe os itens de tanque pra ele (Placa, Warmog, Stemmaguarda).",
-     "8": "Graves chegou: Mão da Justiça, Último Sussurro, Sinal de Sterak. Taliyah desbloqueada: passe os itens de AP da Syndra pra ela.",
-     "9": "Item extra de AP na Syndra; de tanque no Renekton."
-    }
-   },
-   "dica_posicao": "Graves bate de perto: deixe ele logo atrás dos tanques. Taliyah no canto de trás, com Syndra e Zoe do lado.",
-   "posicao": [
-    [
-     0,
-     2,
-     "Renekton"
-    ],
-    [
-     0,
-     3,
-     "Zac"
-    ],
-    [
-     0,
-     4,
-     "Illaoi"
-    ],
-    [
-     1,
-     3,
-     "Graves"
-    ],
-    [
-     1,
-     1,
-     "Taric"
-    ],
-    [
-     3,
-     0,
-     "Taliyah"
-    ],
-    [
-     3,
-     1,
-     "Syndra"
-    ],
-    [
-     3,
-     2,
-     "Zoe"
-    ],
-    [
-     3,
-     6,
-     "Yuumi"
-    ]
-   ],
-   "posicoes": {
-    "Padrão": [
-     [
-      0,
-      2,
-      "Renekton"
-     ],
-     [
-      0,
-      3,
-      "Zac"
-     ],
-     [
-      0,
-      4,
-      "Illaoi"
-     ],
-     [
-      1,
-      3,
-      "Graves"
-     ],
-     [
-      1,
-      1,
-      "Taric"
-     ],
-     [
-      3,
-      0,
-      "Taliyah"
-     ],
-     [
-      3,
-      1,
-      "Syndra"
-     ],
-     [
-      3,
-      2,
-      "Zoe"
-     ],
-     [
-      3,
-      6,
-      "Yuumi"
-     ]
-    ],
-    "vs Assassinos": [
-     [
-      0,
-      0,
-      "Zac"
-     ],
-     [
-      0,
-      1,
-      "Illaoi"
-     ],
-     [
-      1,
-      0,
-      "Taric"
-     ],
-     [
-      1,
-      1,
-      "Graves"
-     ],
-     [
-      2,
-      0,
-      "Taliyah"
-     ],
-     [
-      3,
-      1,
-      "Syndra"
-     ],
-     [
-      3,
-      2,
-      "Zoe"
-     ],
-     [
-      3,
-      3,
-      "Yuumi"
-     ],
-     [
-      3,
-      0,
-      "Renekton"
-     ]
-    ],
-    "vs Magos/Área": [
-     [
-      0,
-      0,
-      "Zac"
-     ],
-     [
-      0,
-      2,
-      "Renekton"
-     ],
-     [
-      0,
-      4,
-      "Illaoi"
-     ],
-     [
-      1,
-      1,
-      "Taric"
-     ],
-     [
-      1,
-      5,
-      "Graves"
-     ],
-     [
-      3,
-      0,
-      "Taliyah"
-     ],
-     [
-      3,
-      6,
-      "Syndra"
-     ],
-     [
-      3,
-      3,
-      "Zoe"
-     ],
-     [
-      2,
-      1,
-      "Yuumi"
-     ]
-    ],
-    "Canto": [
-     [
-      3,
-      0,
-      "Taliyah"
-     ],
-     [
-      3,
-      1,
-      "Syndra"
-     ],
-     [
-      2,
-      0,
-      "Zoe"
-     ],
-     [
-      3,
-      2,
-      "Yuumi"
-     ],
-     [
-      2,
-      1,
-      "Taric"
-     ],
-     [
-      2,
-      2,
-      "Graves"
-     ],
-     [
-      1,
-      0,
-      "Zac"
-     ],
-     [
-      1,
-      1,
-      "Renekton"
-     ],
-     [
-      1,
-      2,
-      "Illaoi"
-     ]
-    ]
-   },
-   "codigos": {
-    "4": {
-     "codigo": "023f2424430445000000000000000000TFTSet19",
-     "faltando": []
-    },
-    "5": {
-     "codigo": "023f242442e430445000000000000000TFTSet19",
-     "faltando": []
-    },
-    "6": {
-     "codigo": "023f242442d42e430445000000000000TFTSet19",
-     "faltando": []
-    },
-    "7": {
-     "codigo": "023f242442d42e430442445000000000TFTSet19",
-     "faltando": []
-    },
-    "8": {
-     "codigo": "0242442d42e42f430442445449000000TFTSet19",
-     "faltando": []
-    },
-    "9": {
-     "codigo": "0240542442e42f430441442445449000TFTSet19",
-     "faltando": []
-    }
-   },
-   "codigo": "0240542442e42f430441442445449000TFTSet19",
-   "estrelas": {
-    "Taric": 2,
-    "Yuumi": 2,
-    "Syndra": 2,
-    "Renekton": 2,
-    "Swain": 2,
-    "Graves": 2,
-    "Zac": 2,
-    "Illaoi": 2,
-    "Zoe": 2,
-    "Ashe": 2,
-    "Taliyah": 1
-   }
-  },
-  {
-   "nome": "Malzahar (Prodígio)  [S / reroll]",
-   "curto": "Malz",
-   "fonte": "S no OP.GG (média 4,11) e S no MetaSRC (4,04).",
-   "plano": "Reroll de custo 3: comece com Neeko, Lux, Amumu e Malzahar. No nível 7, role devagar (acima de 50 de ouro) pra Malzahar, Amumu e Ekko 3★. No 8, o Barão Na'Shor entra no lugar do Braum.",
-   "campeoes": [
-    {
-     "nome": "Malzahar",
-     "carry": true,
-     "itens": [
-      "Manopla Adornada",
-      "Pistola Laminar Hextec",
-      "Mangual do Guerreiro"
-     ]
-    },
-    {
-     "nome": "Amumu",
-     "carry": true,
-     "itens": [
-      "Placa Gargolítica",
-      "Semblante Espiritual",
-      "Armadura de Warmog"
-     ]
-    },
-    {
-     "nome": "Alune",
-     "itens": [
-      "Morellonomicon",
-      "Manopla Adornada",
-      "Mata-Gigantes"
-     ]
-    },
-    {
-     "nome": "Ekko",
-     "itens": [
-      "Placa Gargolítica",
-      "Semblante Espiritual",
-      "Stemmaguarda"
-     ]
-    },
-    {
-     "nome": "Baron Nashor",
-     "itens": []
-    },
-    {
-     "nome": "Neeko",
-     "itens": []
-    },
-    {
-     "nome": "Lux",
-     "itens": []
-    },
-    {
-     "nome": "Braum",
-     "itens": []
-    }
-   ],
-   "augments": {
-    "Recomendados": [
-     "Itens de Pandora",
-     "Covil do Barão",
-     "Despertar da Alma",
-     "Bilhete Prismático"
-    ]
-   },
-   "dicas": "Vá nessa comp se vier Malzahar e Amumu cedo. O Malzahar já reduz a resistência mágica, então não precisa de item pra isso. O Barão Na'Shor ocupa 2 casas e causa dano físico. Se puder, dê o Emblema de Prodígio pro Amumu.",
-   "niveis": {
-    "4": [
-     "Neeko",
-     "Lux",
-     "Amumu",
-     "Malzahar"
-    ],
-    "5": [
-     "Neeko",
-     "Lux",
-     "Amumu",
-     "Malzahar",
-     "Ekko"
-    ],
-    "6": [
-     "Neeko",
-     "Lux",
-     "Amumu",
-     "Malzahar",
-     "Ekko",
-     "Braum"
-    ],
-    "7": [
-     "Neeko",
-     "Lux",
-     "Amumu",
-     "Malzahar",
-     "Ekko",
-     "Braum",
-     "Alune"
-    ],
-    "8": [
-     "Neeko",
-     "Lux",
-     "Amumu",
-     "Malzahar",
-     "Ekko",
-     "Alune",
-     "Baron Nashor"
-    ],
-    "9": [
-     "Neeko",
-     "Lux",
-     "Amumu",
-     "Malzahar",
-     "Ekko",
-     "Alune",
-     "Baron Nashor",
-     "Dr. Mundo"
-    ]
-   },
-   "economia": "Reroll: nível 5 no 2-5, 6 no 3-2, 7 no 3-5 ou 4-1 e role devagar acima de 50 de ouro até Malzahar e Amumu 3★. Depois suba pro 8 pro Barão.",
-   "itens_plano": {
-    "prioridade": "CARRY e TANQUE juntos: o time do começo já é o time final, então os itens vão direto no Malzahar e no Amumu.",
-    "componentes": [
-     "Bastão",
-     "Luvas",
-     "Cinto",
-     "Lágrima",
-     "Cota de Malha"
-    ],
-    "niveis": {
-     "4": "Malzahar: Manopla Adornada ou Pistola Laminar Hextec. Amumu: Placa Gargolítica ou Armadura de Warmog.",
-     "5": "Segundo item no Malzahar. Ekko entra e pode segurar um item de tanque.",
-     "6": "Ideal 3-4 itens: 2 no Malzahar + 1-2 no Amumu.",
-     "7": "Alune desbloqueia (segure 4 Heartsteel e faça num round de PvE): Morellonomicon e Mata-Gigantes nela.",
-     "8": "Barão Na'Shor entra no lugar do Braum: ele usa itens de dano físico que sobrarem.",
-     "9": "Dr. Mundo entra. O Malzahar vai pra casa especial do tabuleiro."
-    }
-   },
-   "dica_posicao": "Malzahar e Alune no fundo, juntos. Amumu e Ekko na frente segurando o dano. O Barão ocupa 2 casas na frente.",
-   "posicao": [
-    [
-     0,
-     2,
-     "Amumu"
-    ],
-    [
-     0,
-     3,
-     "Ekko"
-    ],
-    [
-     0,
-     4,
-     "Baron Nashor"
-    ],
-    [
-     0,
-     5,
-     "Dr. Mundo"
-    ],
-    [
-     3,
-     0,
-     "Malzahar"
-    ],
-    [
-     3,
-     1,
-     "Alune"
-    ],
-    [
-     3,
-     2,
-     "Lux"
-    ],
-    [
-     3,
-     6,
-     "Neeko"
-    ]
-   ],
-   "posicoes": {
-    "Padrão": [
-     [
-      0,
-      2,
-      "Amumu"
-     ],
-     [
-      0,
-      3,
-      "Ekko"
-     ],
-     [
-      0,
-      4,
-      "Baron Nashor"
-     ],
-     [
-      0,
-      5,
-      "Dr. Mundo"
-     ],
-     [
-      3,
-      0,
-      "Malzahar"
-     ],
-     [
-      3,
-      1,
-      "Alune"
-     ],
-     [
-      3,
-      2,
-      "Lux"
-     ],
-     [
-      3,
-      6,
-      "Neeko"
-     ]
-    ],
-    "vs Assassinos": [
-     [
-      0,
-      0,
-      "Amumu"
-     ],
-     [
-      0,
-      1,
-      "Baron Nashor"
-     ],
-     [
-      0,
-      2,
-      "Dr. Mundo"
-     ],
-     [
-      2,
-      0,
-      "Malzahar"
-     ],
-     [
-      3,
-      1,
-      "Alune"
-     ],
-     [
-      3,
-      2,
-      "Lux"
-     ],
-     [
-      3,
-      3,
-      "Neeko"
-     ],
-     [
-      3,
-      0,
-      "Ekko"
-     ]
-    ],
-    "vs Magos/Área": [
-     [
-      0,
-      0,
-      "Amumu"
-     ],
-     [
-      0,
-      2,
-      "Ekko"
-     ],
-     [
-      0,
-      4,
-      "Baron Nashor"
-     ],
-     [
-      0,
-      6,
-      "Dr. Mundo"
-     ],
-     [
-      3,
-      0,
-      "Malzahar"
-     ],
-     [
-      3,
-      6,
-      "Alune"
-     ],
-     [
-      3,
-      3,
-      "Lux"
-     ],
-     [
-      2,
-      1,
-      "Neeko"
-     ]
-    ],
-    "Canto": [
-     [
-      3,
-      0,
-      "Malzahar"
-     ],
-     [
-      3,
-      1,
-      "Alune"
-     ],
-     [
-      2,
-      0,
-      "Lux"
-     ],
-     [
-      3,
-      2,
-      "Neeko"
-     ],
-     [
-      1,
-      0,
-      "Amumu"
-     ],
-     [
-      1,
-      1,
-      "Ekko"
-     ],
-     [
-      1,
-      2,
-      "Baron Nashor"
-     ],
-     [
-      1,
-      3,
-      "Dr. Mundo"
-     ]
-    ]
-   },
-   "codigos": {
-    "4": {
-     "codigo": "023ef41741841c000000000000000000TFTSet19",
-     "faltando": []
-    },
-    "5": {
-     "codigo": "023ef3fc41741841c000000000000000TFTSet19",
-     "faltando": []
-    },
-    "6": {
-     "codigo": "023ef3f63fc41741841c000000000000TFTSet19",
-     "faltando": []
-    },
-    "7": {
-     "codigo": "023ee3ef3f63fc41741841c000000000TFTSet19",
-     "faltando": []
-    },
-    "8": {
-     "codigo": "023ee3ef3f53fc41741841c000000000TFTSet19",
-     "faltando": []
-    },
-    "9": {
-     "codigo": "023ee3ef3f53fb3fc41741841c000000TFTSet19",
-     "faltando": []
-    }
-   },
-   "codigo": "023ee3ef3f53fb3fc41741841c000000TFTSet19",
-   "estrelas": {
-    "Baron Nashor": 1,
-    "Malzahar": 3,
-    "Alune": 2,
-    "Neeko": 2,
-    "Lux": 2,
-    "Dr. Mundo": 1,
-    "Amumu": 3,
-    "Braum": 2,
-    "Ekko": 3
-   }
-  },
-  {
-   "nome": "Kayle/Mordekaiser (Pentakill)  [S]",
-   "curto": "Penta",
-   "fonte": "S no MetaSRC (média 3,95 a 3,99, com mais de 80 mil partidas). No SeeMeta e no OP.GG aparece como A/B.",
-   "plano": "Comece de Pentakill (Gnar, Olaf, Karthus). Nível 6 no 3-2, 7 no 4-1 (Kayle desbloqueia), 8 no 4-2 e feche o Pentakill 7 com Yorick e Mordekaiser.",
-   "campeoes": [
-    {
-     "nome": "Kayle",
-     "carry": true,
-     "itens": [
-      "Lâmina da Fúria de Guinsoo",
-      "Manopla Adornada",
-      "Mangual do Guerreiro"
-     ]
-    },
-    {
-     "nome": "Mordekaiser",
-     "carry": true,
-     "itens": [
-      "Lâmina da Fúria de Guinsoo",
-      "Sedenta por Sangue",
-      "Limiar da Noite"
-     ]
-    },
-    {
-     "nome": "Yorick",
-     "carry": true,
-     "itens": [
-      "Placa Gargolítica",
-      "Armadura de Warmog",
-      "Semblante Espiritual"
-     ]
-    },
-    {
-     "nome": "Karthus",
-     "itens": []
-    },
-    {
-     "nome": "Viego",
-     "itens": []
-    },
-    {
-     "nome": "Olaf",
-     "itens": []
-    },
-    {
-     "nome": "Gnar",
-     "itens": []
-    },
-    {
-     "nome": "Locke",
-     "itens": []
-    },
-    {
-     "nome": "Swain",
-     "itens": []
-    }
-   ],
-   "augments": {
-    "Recomendados": [
-     "Coroa do Pentakill",
-     "Covil do Barão",
-     "Mobilidade Crescente",
-     "Entrega de Campeão"
-    ]
-   },
-   "dicas": "Mordekaiser desbloqueia com níveis de estrela suficientes de Pentakill. Item que sobrar vai primeiro no Locke. Se aparecer Coroa ou Tiara do Pentakill, pegue.",
-   "niveis": {
-    "4": [
-     "Gnar",
-     "Olaf",
-     "Karthus",
-     "Taric"
-    ],
-    "5": [
-     "Gnar",
-     "Olaf",
-     "Karthus",
-     "Taric",
-     "Viego"
-    ],
-    "6": [
-     "Gnar",
-     "Olaf",
-     "Karthus",
-     "Viego",
-     "Camille",
-     "Swain"
-    ],
-    "7": [
-     "Gnar",
-     "Olaf",
-     "Karthus",
-     "Viego",
-     "Camille",
-     "Swain",
-     "Kayle"
-    ],
-    "8": [
-     "Gnar",
-     "Olaf",
-     "Karthus",
-     "Viego",
-     "Kayle",
-     "Yorick",
-     "Mordekaiser",
-     "Locke"
-    ],
-    "9": [
-     "Gnar",
-     "Olaf",
-     "Karthus",
-     "Viego",
-     "Kayle",
-     "Yorick",
-     "Mordekaiser",
-     "Locke",
-     "Swain"
-    ]
-   },
-   "economia": "Pentakill do começo é forte: ganhe rodadas e segure a sequência. Nível 6 no 3-2, 7 no 4-1, 8 no 4-2 e role por Kayle 2★, Yorick e Mordekaiser.",
-   "itens_plano": {
-    "prioridade": "CARRY primeiro: os itens da Kayle ficam no Gnar até ela chegar no nível 7. 1 item de tanque cedo no Olaf.",
-    "componentes": [
-     "Arco Recurvo",
-     "Bastão",
-     "Luvas",
-     "Cinto",
-     "Espada G.p.C."
-    ],
-    "niveis": {
-     "4": "Gnar segura os itens da Kayle: Lâmina da Fúria de Guinsoo. Olaf: Placa Gargolítica ou Armadura de Warmog.",
-     "5": "Viego entra na frente. Segundo item da Kayle no Gnar (Manopla Adornada).",
-     "6": "Ideal 3 itens: 2 da Kayle no Gnar + 1 de tanque no Olaf.",
-     "7": "Kayle desbloqueia: passe Guinsoo e Manopla do Gnar pra ela (vender o Gnar devolve os itens, mas ele volta depois).",
-     "8": "Yorick fica com os de tanque. Mordekaiser: Guinsoo, Sedenta por Sangue, Limiar da Noite.",
-     "9": "Swain entra. Item extra vai primeiro no Locke."
-    }
-   },
-   "dica_posicao": "Kayle no canto de trás. Yorick e Mordekaiser na frente; Viego na ponta pra pular no fundo inimigo.",
-   "posicao": [
-    [
-     0,
-     2,
-     "Olaf"
-    ],
-    [
-     0,
-     3,
-     "Yorick"
-    ],
-    [
-     0,
-     4,
-     "Mordekaiser"
-    ],
-    [
-     0,
-     5,
-     "Viego"
-    ],
-    [
-     1,
-     3,
-     "Swain"
-    ],
-    [
-     3,
-     0,
-     "Kayle"
-    ],
-    [
-     3,
-     1,
-     "Karthus"
-    ],
-    [
-     3,
-     2,
-     "Locke"
-    ],
-    [
-     3,
-     6,
-     "Gnar"
-    ]
-   ],
-   "posicoes": {
-    "Padrão": [
-     [
-      0,
-      2,
-      "Olaf"
-     ],
-     [
-      0,
-      3,
-      "Yorick"
-     ],
-     [
-      0,
-      4,
-      "Mordekaiser"
-     ],
-     [
-      0,
-      5,
-      "Viego"
-     ],
-     [
-      1,
-      3,
-      "Swain"
-     ],
-     [
-      3,
-      0,
-      "Kayle"
-     ],
-     [
-      3,
-      1,
-      "Karthus"
-     ],
-     [
-      3,
-      2,
-      "Locke"
-     ],
-     [
-      3,
-      6,
-      "Gnar"
-     ]
-    ],
-    "vs Assassinos": [
-     [
-      0,
-      0,
-      "Yorick"
-     ],
-     [
-      0,
-      1,
-      "Mordekaiser"
-     ],
-     [
-      0,
-      2,
-      "Viego"
-     ],
-     [
-      1,
-      0,
-      "Swain"
-     ],
-     [
-      2,
-      0,
-      "Kayle"
-     ],
-     [
-      3,
-      1,
-      "Karthus"
-     ],
-     [
-      3,
-      2,
-      "Locke"
-     ],
-     [
-      3,
-      3,
-      "Gnar"
-     ],
-     [
-      3,
-      0,
-      "Olaf"
-     ]
-    ],
-    "vs Magos/Área": [
-     [
-      0,
-      0,
-      "Yorick"
-     ],
-     [
-      0,
-      2,
-      "Mordekaiser"
-     ],
-     [
-      0,
-      4,
-      "Olaf"
-     ],
-     [
-      0,
-      6,
-      "Viego"
-     ],
-     [
-      1,
-      1,
-      "Swain"
-     ],
-     [
-      3,
-      0,
-      "Kayle"
-     ],
-     [
-      3,
-      6,
-      "Karthus"
-     ],
-     [
-      3,
-      3,
-      "Locke"
-     ],
-     [
-      2,
-      1,
-      "Gnar"
-     ]
-    ],
-    "Canto": [
-     [
-      3,
-      0,
-      "Kayle"
-     ],
-     [
-      3,
-      1,
-      "Karthus"
-     ],
-     [
-      2,
-      0,
-      "Locke"
-     ],
-     [
-      3,
-      2,
-      "Gnar"
-     ],
-     [
-      2,
-      1,
-      "Swain"
-     ],
-     [
-      1,
-      0,
-      "Yorick"
-     ],
-     [
-      1,
-      1,
-      "Mordekaiser"
-     ],
-     [
-      1,
-      2,
-      "Olaf"
-     ],
-     [
-      1,
-      3,
-      "Viego"
-     ]
-    ]
-   },
-   "codigos": {
-    "4": {
-     "codigo": "0240240b430447000000000000000000TFTSet19",
-     "faltando": []
-    },
-    "5": {
-     "codigo": "0240240b430439447000000000000000TFTSet19",
-     "faltando": []
-    },
-    "6": {
-     "codigo": "023f840240b42d439447000000000000TFTSet19",
-     "faltando": []
-    },
-    "7": {
-     "codigo": "023f840240b40d42d439447000000000TFTSet19",
-     "faltando": []
-    },
-    "8": {
-     "codigo": "0240240b40d41443943f44744b000000TFTSet19",
-     "faltando": []
-    },
-    "9": {
-     "codigo": "0240240b40d41442d43943f44744b000TFTSet19",
-     "faltando": []
-    }
-   },
-   "codigo": "0240240b40d41442d43943f44744b000TFTSet19",
-   "estrelas": {
-    "Taric": 2,
-    "Karthus": 2,
-    "Yorick": 2,
-    "Olaf": 2,
-    "Swain": 2,
-    "Kayle": 2,
-    "Camille": 2,
-    "Viego": 2,
-    "Locke": 2,
-    "Mordekaiser": 1,
-    "Gnar": 2
-   }
-  },
-  {
-   "nome": "Vayne (Trickshot)  [A]",
+   "nome": "Vayne (Trickshot)  [S]",
    "plano": "Fast 8: guarda ouro, sobe pro 8 no 4-2 (ou 4-5 com 30 de ouro) e rola pra Vayne, Zac e Yorick. Vayne e Zac desbloqueiam no nível 7.",
    "campeoes": [
     {
@@ -2882,23 +1283,35 @@
     "Braum": 2,
     "Gnar": 2,
     "Vayne": 2
-   }
+   },
+   "fonte": "S SeeMeta (4,21), S MetaTFT Diamante+ (4,37), A OP.GG (4,37)."
   },
   {
-   "nome": "Kayle (Jazz)  [A]",
-   "plano": "Nível 6 no 3-2, 7 no 4-1, 8 no 4-2, 9 no 5-5 e rola pelos carries.",
+   "nome": "Zeri (Gótica/Acelerado)  [S / difícil]",
+   "curto": "Zeri",
+   "fonte": "S no MetaTFT Diamante+ 19.1b (4,14, a mais jogada: 8,8%). A na TFT Academy e LoLChess. Mas C no OP.GG (4,80) e B no SeeMeta: comp de elo alto.",
+   "plano": "Fast 9: segure vida e ouro com Jazz + Heartsteel (Lucian, Galio, Sett, Ezreal). Nível 8 no 4-2, nível 9 no 5-1 e role pra Zeri, Vi, Dr. Mundo e Nunu. Só vá nela com aprimoramento de economia ou começo forte.",
    "campeoes": [
     {
-     "nome": "Kayle",
+     "nome": "Zeri",
      "carry": true,
      "itens": [
-      "Lâmina da Fúria de Guinsoo",
-      "Manopla Adornada",
-      "Mangual do Guerreiro"
+      "Lança de Shojin",
+      "Gume do Infinito",
+      "Último Sussurro"
      ]
     },
     {
-     "nome": "Yorick",
+     "nome": "Vi",
+     "carry": true,
+     "itens": [
+      "Sedenta por Sangue",
+      "Determinação Titânica",
+      "Sinal de Sterak"
+     ]
+    },
+    {
+     "nome": "Dr. Mundo",
      "carry": true,
      "itens": [
       "Placa Gargolítica",
@@ -2907,24 +1320,19 @@
      ]
     },
     {
-     "nome": "Mel",
-     "carry": true,
-     "itens": [
-      "Cajado do Vazio",
-      "Lança de Shojin",
-      "Morellonomicon"
-     ]
-    },
-    {
-     "nome": "Smeech",
-     "itens": [
-      "Sedenta por Sangue",
-      "Sinal de Sterak",
-      "Determinação Titânica"
-     ]
+     "nome": "Nunu & Willump",
+     "itens": []
     },
     {
      "nome": "Galio",
+     "itens": []
+    },
+    {
+     "nome": "K'Sante",
+     "itens": []
+    },
+    {
+     "nome": "Sett",
      "itens": []
     },
     {
@@ -2932,514 +1340,92 @@
      "itens": []
     },
     {
-     "nome": "Swain",
-     "itens": []
-    },
-    {
-     "nome": "Camille",
-     "itens": []
-    },
-    {
-     "nome": "Olaf",
+     "nome": "Lucian",
      "itens": []
     }
    ],
    "augments": {
-    "Prata": [
-     "Quebrando Galhos",
-     "Um, Dois, Cinco!",
-     "Vida Cotidiana"
-    ],
-    "Ouro": [
-     "Raízes Alastradas",
-     "Sede de Riqueza"
-    ],
-    "Prismático": [
-     "Árvore de Características",
-     "Mobilidade Crescente"
+    "Recomendados": [
+     "Novo Nível!",
+     "Mobilidade Crescente",
+     "Covil do Barão",
+     "Especialista em Fim de Jogo"
     ]
    },
-   "dicas": "Se aparecer Coroa de Jazz ou Coroa do Pentakill, pega. Item de AP que sobrar vai na Mel.",
+   "dicas": "Coloque a Zeri na casa de Holofote do Empresário (Dr. Mundo) e dê o Contrato de Gravação do Mundo pra ela. Itens que sobrarem de AP vão no Nunu. Se outro jogador estiver indo de Zeri, troque.",
    "niveis": {
     "4": [
-     "Gnar",
-     "Olaf",
-     "Karthus",
-     "Annie"
-    ],
-    "5": [
-     "Gnar",
-     "Olaf",
-     "Karthus",
-     "Annie",
-     "Swain"
-    ],
-    "6": [
-     "Swain",
-     "Annie",
-     "Olaf",
-     "Galio",
-     "Camille",
-     "Bard"
-    ],
-    "7": [
-     "Swain",
-     "Annie",
-     "Olaf",
-     "Galio",
-     "Camille",
-     "Bard",
-     "Kayle"
-    ],
-    "8": [
-     "Kayle",
-     "Mel",
-     "Yorick",
-     "Galio",
-     "Bard",
-     "Swain",
-     "Camille",
-     "Olaf"
-    ],
-    "9": [
-     "Kayle",
-     "Yorick",
-     "Mel",
-     "Smeech",
-     "Galio",
-     "Bard",
-     "Swain",
-     "Camille",
-     "Olaf"
-    ]
-   },
-   "economia": "Nível 6 no 3-2, 7 no 4-1 (a Kayle desbloqueia no 7), 8 no 4-2, 9 no 5-5 pra desbloquear o Smeech. Comp de fim de jogo: cuide da economia.",
-   "posicao": [
-    [
-     0,
-     1,
-     "Smeech"
-    ],
-    [
-     0,
-     2,
+     "Sett",
+     "Lucian",
+     "Ezreal",
      "Galio"
     ],
-    [
-     0,
-     3,
-     "Yorick"
+    "5": [
+     "Sett",
+     "Lucian",
+     "Ezreal",
+     "Galio",
+     "K'Sante"
     ],
-    [
-     0,
-     4,
-     "Olaf"
+    "6": [
+     "Sett",
+     "Lucian",
+     "Ezreal",
+     "Galio",
+     "K'Sante",
+     "Senna"
     ],
-    [
-     0,
-     5,
-     "Camille"
-    ],
-    [
-     1,
-     3,
-     "Swain"
-    ],
-    [
-     3,
-     0,
-     "Kayle"
-    ],
-    [
-     3,
-     1,
-     "Mel"
-    ],
-    [
-     3,
-     2,
+    "7": [
+     "Sett",
+     "Lucian",
+     "Ezreal",
+     "Galio",
+     "K'Sante",
+     "Senna",
      "Bard"
+    ],
+    "8": [
+     "Sett",
+     "Lucian",
+     "Ezreal",
+     "Galio",
+     "K'Sante",
+     "Bard",
+     "Senna",
+     "Zeri"
+    ],
+    "9": [
+     "Zeri",
+     "Vi",
+     "Dr. Mundo",
+     "Nunu & Willump",
+     "Galio",
+     "K'Sante",
+     "Sett",
+     "Bard",
+     "Lucian"
     ]
-   ],
-   "codigo": "023f43f840040d41942a42d43f447000TFTSet19",
-   "codigos": {
-    "4": {
-     "codigo": "023f040240b447000000000000000000TFTSet19",
-     "faltando": []
-    },
-    "5": {
-     "codigo": "023f040240b42d447000000000000000TFTSet19",
-     "faltando": []
-    },
-    "6": {
-     "codigo": "023f03f43f840042d447000000000000TFTSet19",
-     "faltando": []
-    },
-    "7": {
-     "codigo": "023f03f43f840040d42d447000000000TFTSet19",
-     "faltando": []
-    },
-    "8": {
-     "codigo": "023f43f840040d41942d43f447000000TFTSet19",
-     "faltando": []
-    },
-    "9": {
-     "codigo": "023f43f840040d41942a42d43f447000TFTSet19",
-     "faltando": []
-    }
    },
+   "economia": "Comp de nível 9: segure 50 de ouro desde o estágio 3 e só gaste o que passar disso. Nível 8 no 4-2, nível 9 no 5-1 e aí role tudo pra Zeri, Vi, Mundo e Nunu.",
    "itens_plano": {
-    "prioridade": "TANQUE e economia primeiro. É comp de fim de jogo (Kayle só no nível 7, Smeech no 9): perder pouca vida no começo é o mais importante.",
+    "prioridade": "CARRY (Zeri) primeiro, guardados no Lucian. Tanque no Galio até a Vi e o Mundo chegarem.",
     "componentes": [
-     "Cinto",
      "Espada G.p.C.",
-     "Capa Negatron",
+     "Lágrima",
+     "Cinto",
      "Cota de Malha",
      "Luvas"
     ],
     "niveis": {
-     "4": "Monte 1 item de tanque cedo (Placa Gargolítica ou Armadura de Warmog) no Olaf. Item de AP (Cajado do Vazio, Lança) no Karthus.",
-     "5": "Swain entra e pode segurar o tanque. Itens de dano de ataque (Sedenta por Sangue, Sinal de Sterak) ficam guardados no Gnar pro Smeech.",
-     "6": "Ideal 3 itens: 2 de tanque (Galio/Swain) + 1 que vá pra Kayle (Lâmina da Fúria de Guinsoo).",
-     "7": "Kayle desbloqueia: dê a ela Guinsoo, Manopla Adornada e Mangual do Guerreiro.",
-     "8": "Yorick fica com os de tanque (Placa, Warmog, Semblante). AP que sobrar vai na Mel.",
-     "9": "Smeech desbloqueia: Sedenta por Sangue, Sinal de Sterak e Determinação Titânica."
+     "4": "Lucian segura os itens da Zeri: Lança de Shojin e Gume do Infinito. Galio: Placa Gargolítica.",
+     "5": "K'Sante entra e pega item de tanque (Armadura de Warmog).",
+     "6": "Ideal 3 itens: 2 da Zeri no Lucian + 1 de tanque.",
+     "7": "Bard entra: Jazz 3 ativo. Siga guardando ouro.",
+     "8": "Se a Zeri aparecer, passe os itens do Lucian pra ela. Último Sussurro como 3º item.",
+     "9": "Vi: Sedenta por Sangue, Determinação Titânica, Sinal de Sterak. Mundo fica com os de tanque. Sobra de AP vai no Nunu."
     }
    },
-   "posicoes": {
-    "Padrão": [
-     [
-      0,
-      1,
-      "Smeech"
-     ],
-     [
-      0,
-      2,
-      "Galio"
-     ],
-     [
-      0,
-      3,
-      "Yorick"
-     ],
-     [
-      0,
-      4,
-      "Olaf"
-     ],
-     [
-      0,
-      5,
-      "Camille"
-     ],
-     [
-      1,
-      3,
-      "Swain"
-     ],
-     [
-      3,
-      0,
-      "Kayle"
-     ],
-     [
-      3,
-      1,
-      "Mel"
-     ],
-     [
-      3,
-      2,
-      "Bard"
-     ]
-    ],
-    "vs Assassinos": [
-     [
-      0,
-      0,
-      "Yorick"
-     ],
-     [
-      0,
-      1,
-      "Smeech"
-     ],
-     [
-      0,
-      2,
-      "Galio"
-     ],
-     [
-      0,
-      3,
-      "Camille"
-     ],
-     [
-      1,
-      0,
-      "Swain"
-     ],
-     [
-      2,
-      0,
-      "Kayle"
-     ],
-     [
-      2,
-      1,
-      "Mel"
-     ],
-     [
-      3,
-      1,
-      "Bard"
-     ],
-     [
-      3,
-      0,
-      "Olaf"
-     ]
-    ],
-    "vs Magos/Área": [
-     [
-      0,
-      0,
-      "Yorick"
-     ],
-     [
-      0,
-      2,
-      "Smeech"
-     ],
-     [
-      0,
-      4,
-      "Galio"
-     ],
-     [
-      0,
-      6,
-      "Olaf"
-     ],
-     [
-      0,
-      1,
-      "Camille"
-     ],
-     [
-      1,
-      1,
-      "Swain"
-     ],
-     [
-      3,
-      0,
-      "Kayle"
-     ],
-     [
-      3,
-      6,
-      "Mel"
-     ],
-     [
-      3,
-      3,
-      "Bard"
-     ]
-    ],
-    "Canto": [
-     [
-      3,
-      0,
-      "Kayle"
-     ],
-     [
-      3,
-      1,
-      "Mel"
-     ],
-     [
-      2,
-      0,
-      "Bard"
-     ],
-     [
-      3,
-      2,
-      "Swain"
-     ],
-     [
-      1,
-      0,
-      "Yorick"
-     ],
-     [
-      1,
-      1,
-      "Smeech"
-     ],
-     [
-      1,
-      2,
-      "Galio"
-     ],
-     [
-      1,
-      3,
-      "Olaf"
-     ],
-     [
-      2,
-      3,
-      "Camille"
-     ]
-    ]
-   },
-   "dica_posicao": "Kayle no canto de trás. Yorick na frente dela pra segurar quem vier.",
-   "estrelas": {
-    "Karthus": 2,
-    "Yorick": 2,
-    "Bard": 2,
-    "Swain": 2,
-    "Olaf": 2,
-    "Galio": 2,
-    "Annie": 2,
-    "Kayle": 2,
-    "Camille": 2,
-    "Mel": 2,
-    "Smeech": 1,
-    "Gnar": 2
-   }
-  },
-  {
-   "nome": "Jinx (Jazz)  [A]",
-   "plano": "Fast 8/9: nível 6 no 3-2, 7 no 4-1, 8 no 4-2 pra estabilizar, 9 no 5-2 pra rolar pelos 5 custos. Comp de late game, então cuide da economia.",
-   "campeoes": [
-    {
-     "nome": "Jinx",
-     "carry": true,
-     "itens": [
-      "Lâmina da Fúria de Guinsoo",
-      "Gume do Infinito",
-      "Último Sussurro"
-     ]
-    },
-    {
-     "nome": "Shyvana",
-     "carry": true,
-     "itens": [
-      "Placa Gargolítica",
-      "Semblante Espiritual",
-      "Armadura de Warmog"
-     ]
-    },
-    {
-     "nome": "Mel",
-     "itens": [
-      "Cajado do Vazio",
-      "Morellonomicon",
-      "Efeito Azul"
-     ]
-    },
-    {
-     "nome": "Smeech",
-     "itens": [
-      "Sinal de Sterak",
-      "Sedenta por Sangue",
-      "Determinação Titânica"
-     ]
-    },
-    {
-     "nome": "Yuumi",
-     "itens": []
-    },
-    {
-     "nome": "Galio",
-     "itens": []
-    },
-    {
-     "nome": "Braum",
-     "itens": []
-    },
-    {
-     "nome": "Lucian",
-     "itens": []
-    },
-    {
-     "nome": "Annie",
-     "itens": []
-    }
-   ],
-   "augments": {
-    "Prata": [
-     "Especialista em Fim de Jogo",
-     "Entrega de Campeão",
-     "Um, Dois, Cinco!"
-    ],
-    "Ouro": [
-     "Personalização Exclusiva",
-     "Bronze é Vida II"
-    ],
-    "Prismático": [
-     "Mobilidade Crescente"
-    ]
-   },
-   "dicas": "Não coloque emblema na Jinx, ela precisa dos 3 itens de dano. Chegando no nível 10, coloque Rell ou Yone.",
-   "niveis": {
-    "4": [
-     "Elise",
-     "Yunara",
-     "Annie",
-     "Sett"
-    ],
-    "5": [
-     "Elise",
-     "Yunara",
-     "Annie",
-     "Sett",
-     "Galio"
-    ],
-    "6": [
-     "Elise",
-     "Yunara",
-     "Annie",
-     "Sett",
-     "Galio",
-     "Briar"
-    ],
-    "7": [
-     "Annie",
-     "Sett",
-     "Galio",
-     "Briar",
-     "Elise",
-     "Yunara",
-     "Jinx"
-    ],
-    "8": [
-     "Jinx",
-     "Mel",
-     "Yuumi",
-     "Shyvana",
-     "Galio",
-     "Annie",
-     "Braum",
-     "Lucian"
-    ],
-    "9": [
-     "Jinx",
-     "Shyvana",
-     "Mel",
-     "Yuumi",
-     "Smeech",
-     "Galio",
-     "Braum",
-     "Lucian",
-     "Annie"
-    ]
-   },
-   "economia": "Fast 8/9. Nível 6 no 3-2, 7 no 4-1, 8 no 4-2 pra estabilizar, 9 no 5-2 pra rolar pelos 5 custos. Comp de fim de jogo: economia é o mais importante.",
+   "dica_posicao": "Zeri no canto de trás. Vi e Mundo na frente; Nunu logo atrás deles pra pular no meio do time inimigo.",
    "posicao": [
     [
      0,
@@ -3449,37 +1435,37 @@
     [
      0,
      3,
-     "Shyvana"
+     "Vi"
     ],
     [
      0,
      4,
-     "Braum"
+     "Dr. Mundo"
     ],
     [
      0,
      5,
-     "Smeech"
+     "K'Sante"
     ],
     [
      1,
      3,
-     "Annie"
+     "Sett"
+    ],
+    [
+     1,
+     4,
+     "Nunu & Willump"
     ],
     [
      3,
      0,
-     "Jinx"
+     "Zeri"
     ],
     [
      3,
      1,
-     "Mel"
-    ],
-    [
-     3,
-     2,
-     "Yuumi"
+     "Bard"
     ],
     [
      3,
@@ -3487,51 +1473,6 @@
      "Lucian"
     ]
    ],
-   "codigo": "023f03f640040941541942942a441000TFTSet19",
-   "codigos": {
-    "4": {
-     "codigo": "023f03fd428440000000000000000000TFTSet19",
-     "faltando": []
-    },
-    "5": {
-     "codigo": "023f03fd400428440000000000000000TFTSet19",
-     "faltando": []
-    },
-    "6": {
-     "codigo": "023f03f73fd400428440000000000000TFTSet19",
-     "faltando": []
-    },
-    "7": {
-     "codigo": "023f03f73fd400409428440000000000TFTSet19",
-     "faltando": []
-    },
-    "8": {
-     "codigo": "023f03f6400409415419429441000000TFTSet19",
-     "faltando": []
-    },
-    "9": {
-     "codigo": "023f03f640040941541942942a441000TFTSet19",
-     "faltando": []
-    }
-   },
-   "itens_plano": {
-    "prioridade": "TANQUE e economia primeiro. É comp de fim de jogo: os itens da Jinx ficam guardados na Yunara.",
-    "componentes": [
-     "Cinto",
-     "Lágrima",
-     "Arco Recurvo",
-     "Espada G.p.C.",
-     "Luvas"
-    ],
-    "niveis": {
-     "4": "Item de tanque no Sett ou na Elise (Placa Gargolítica, Semblante Espiritual). Se tiver Arco + Bastão, Lâmina da Fúria de Guinsoo na Yunara.",
-     "5": "Itens de AP (Cajado do Vazio, Efeito Azul) na Annie. Galio pode segurar tanque.",
-     "6": "Ideal 3 itens: 1-2 de tanque + Guinsoo na Yunara. A Briar entra e ajuda na linha de frente.",
-     "7": "Jinx entrou: passe Guinsoo, Gume do Infinito e Último Sussurro da Yunara pra ela.",
-     "8": "Shyvana fica com os de tanque (Placa, Semblante, Warmog). Itens de AP vão pra Mel.",
-     "9": "Smeech: Sinal de Sterak, Sedenta por Sangue, Determinação Titânica."
-    }
-   },
    "posicoes": {
     "Padrão": [
      [
@@ -3542,37 +1483,37 @@
      [
       0,
       3,
-      "Shyvana"
+      "Vi"
      ],
      [
       0,
       4,
-      "Braum"
+      "Dr. Mundo"
      ],
      [
       0,
       5,
-      "Smeech"
+      "K'Sante"
      ],
      [
       1,
       3,
-      "Annie"
+      "Sett"
+     ],
+     [
+      1,
+      4,
+      "Nunu & Willump"
      ],
      [
       3,
       0,
-      "Jinx"
+      "Zeri"
      ],
      [
       3,
       1,
-      "Mel"
-     ],
-     [
-      3,
-      2,
-      "Yuumi"
+      "Bard"
      ],
      [
       3,
@@ -3584,41 +1525,41 @@
      [
       0,
       0,
-      "Shyvana"
+      "Vi"
      ],
      [
       0,
       1,
-      "Braum"
+      "Dr. Mundo"
      ],
      [
       0,
       2,
-      "Smeech"
+      "K'Sante"
      ],
      [
       1,
       0,
-      "Annie"
+      "Sett"
+     ],
+     [
+      1,
+      1,
+      "Nunu & Willump"
      ],
      [
       2,
       0,
-      "Jinx"
+      "Zeri"
      ],
      [
       3,
       1,
-      "Mel"
+      "Bard"
      ],
      [
       3,
       2,
-      "Yuumi"
-     ],
-     [
-      3,
-      3,
       "Lucian"
      ],
      [
@@ -3631,46 +1572,46 @@
      [
       0,
       0,
-      "Shyvana"
+      "Vi"
      ],
      [
       0,
       2,
-      "Galio"
+      "Dr. Mundo"
      ],
      [
       0,
       4,
-      "Braum"
+      "Galio"
      ],
      [
       0,
       6,
-      "Smeech"
+      "K'Sante"
      ],
      [
       1,
       1,
-      "Annie"
+      "Sett"
+     ],
+     [
+      1,
+      5,
+      "Nunu & Willump"
      ],
      [
       3,
       0,
-      "Jinx"
+      "Zeri"
      ],
      [
       3,
       6,
-      "Mel"
+      "Bard"
      ],
      [
       3,
       3,
-      "Yuumi"
-     ],
-     [
-      2,
-      1,
       "Lucian"
      ]
     ],
@@ -3678,118 +1619,142 @@
      [
       3,
       0,
-      "Jinx"
+      "Zeri"
      ],
      [
       3,
       1,
-      "Mel"
+      "Bard"
      ],
      [
       2,
       0,
-      "Yuumi"
-     ],
-     [
-      3,
-      2,
       "Lucian"
      ],
      [
+      3,
+      2,
+      "Sett"
+     ],
+     [
       2,
       1,
-      "Annie"
+      "Nunu & Willump"
      ],
      [
       1,
       0,
-      "Shyvana"
+      "Vi"
      ],
      [
       1,
       1,
+      "Dr. Mundo"
+     ],
+     [
+      1,
+      2,
       "Galio"
      ],
      [
       1,
-      2,
-      "Braum"
-     ],
-     [
-      1,
       3,
-      "Smeech"
+      "K'Sante"
      ]
     ]
    },
-   "dica_posicao": "Jinx no canto de trás com Shyvana na frente dela. A Mel fica perto pra ajudar no dano.",
+   "codigos": {
+    "4": {
+     "codigo": "023ff400415428000000000000000000TFTSet19",
+     "faltando": []
+    },
+    "5": {
+     "codigo": "023ff400411415428000000000000000TFTSet19",
+     "faltando": []
+    },
+    "6": {
+     "codigo": "023ff400411415426428000000000000TFTSet19",
+     "faltando": []
+    },
+    "7": {
+     "codigo": "023f43ff400411415426428000000000TFTSet19",
+     "faltando": []
+    },
+    "8": {
+     "codigo": "023f43ff400411415426428443000000TFTSet19",
+     "faltando": []
+    },
+    "9": {
+     "codigo": "023f43fb40041141541e428438443000TFTSet19",
+     "faltando": []
+    }
+   },
+   "codigo": "023f43fb40041141541e428438443000TFTSet19",
    "estrelas": {
-    "Lucian": 2,
-    "Elise": 2,
-    "Yuumi": 2,
-    "Yunara": 2,
+    "Senna": 2,
+    "K'Sante": 2,
+    "Vi": 1,
+    "Nunu & Willump": 1,
     "Galio": 2,
-    "Annie": 2,
-    "Briar": 2,
-    "Shyvana": 2,
+    "Bard": 2,
+    "Lucian": 2,
+    "Ezreal": 2,
     "Sett": 2,
-    "Jinx": 2,
-    "Mel": 2,
-    "Smeech": 1,
-    "Braum": 2
+    "Zeri": 2,
+    "Dr. Mundo": 1
    }
   },
   {
-   "nome": "Coreógrafo 5 (IA)  [experimental]",
-   "experimental": true,
-   "analise": "Comp do Claude, feita com os dados do patch 19.1; não está nos sites e ainda não foi testada. Garen é o custo 4 mais forte e o Coreógrafo chega a 5.",
-   "ganhar_lobby": "Ahri e Garen 2★ com os itens certos, Nidalee no 8 e Leona no 9. Teto: Ahri 3★.",
-   "plano": "Começa de Hyperpop (o time mais forte do early) e vira Coreógrafo. Nível 6 no 3-2, 7 no 4-1 (Coreógrafo 5 já ativa), 8 no 4-2 e rola pra Ahri e Garen 2★.",
+   "nome": "Neeko (K/DA reroll)  [S / reroll]",
+   "curto": "Neeko",
+   "fonte": "S no MetaTFT Diamante+ 19.1b (4,26) e S+ no MetaSRC (Hyper Roll). A na TFT Academy e LoLChess. C no SeeMeta (4,62).",
+   "plano": "Reroll de custo 1: comece com Lillia, Neeko, Gragas e Evelynn (K/DA). Nível 5 no 2-5 e role devagar acima de 50 de ouro até Neeko, Lillia e Gragas 3★. Depois suba e complete o K/DA com Ahri e Leona.",
    "campeoes": [
     {
-     "nome": "Ahri",
+     "nome": "Neeko",
      "carry": true,
      "itens": [
-      "Lança de Shojin",
       "Manopla Adornada",
-      "Capuz da Morte de Rabadon"
+      "Efeito Azul",
+      "Mangual do Guerreiro"
      ]
     },
     {
-     "nome": "Garen",
+     "nome": "Akali (K/DA)",
+     "carry": true,
+     "itens": [
+      "Limiar da Noite",
+      "Mão da Justiça",
+      "Efeito Vermelho"
+     ]
+    },
+    {
+     "nome": "Gragas",
      "carry": true,
      "itens": [
       "Placa Gargolítica",
-      "Sinal de Sterak",
-      "Armadura de Warmog"
+      "Armadura de Warmog",
+      "Juramento do Protetor"
      ]
     },
     {
-     "nome": "Nidalee",
-     "carry": true,
+     "nome": "Lillia",
      "itens": []
     },
     {
-     "nome": "Mel",
-     "itens": [
-      "Cajado do Vazio",
-      "Morellonomicon"
-     ]
-    },
-    {
-     "nome": "Viego",
+     "nome": "Evelynn",
      "itens": []
     },
     {
-     "nome": "Yone",
+     "nome": "Kai'Sa",
      "itens": []
     },
     {
-     "nome": "Lulu",
+     "nome": "Seraphine",
      "itens": []
     },
     {
-     "nome": "Ziggs",
+     "nome": "Ahri",
      "itens": []
     },
     {
@@ -3798,123 +1763,118 @@
     }
    ],
    "augments": {
-    "Prata": [
-     "Vida Cotidiana",
+    "Recomendados": [
+     "Coroa do K/DA",
+     "Tiara do K/DA",
      "Itens de Pandora",
-     "Lágrimas Abundantes"
-    ],
-    "Ouro": [
-     "Pacote de Reforço++",
-     "Fabricante de Bastões II"
-    ],
-    "Prismático": [
-     "Capuzes Mais Mortais",
-     "Mobilidade Crescente"
+     "Bilhete Prismático",
+     "Covil do Barão"
     ]
    },
-   "dicas": "Sem Nidalee no 8, use a Renata: o Coreógrafo segue em 5. Sobra de AP na Mel; de tanque no Viego.",
+   "dicas": "O objetivo é somar o máximo de estrelas de K/DA (15 níveis de estrela). Seraphine é desbloqueada atualizando a loja 4 vezes antes do carrossel do Estágio 2. Akali K/DA libera com 12 níveis de estrela de K/DA. Fica bem mais forte com Emblema de K/DA.",
    "niveis": {
     "4": [
-     "Ziggs",
-     "Kobuko",
-     "Lulu",
-     "Tristana"
+     "Lillia",
+     "Neeko",
+     "Gragas",
+     "Evelynn"
     ],
     "5": [
-     "Ziggs",
-     "Kobuko",
-     "Lulu",
-     "Tristana",
-     "Renata Glasc"
+     "Lillia",
+     "Neeko",
+     "Gragas",
+     "Evelynn",
+     "Kai'Sa"
     ],
     "6": [
-     "Ziggs",
-     "Kobuko",
-     "Lulu",
-     "Tristana",
-     "Renata Glasc",
-     "Viego"
+     "Lillia",
+     "Neeko",
+     "Gragas",
+     "Evelynn",
+     "Kai'Sa",
+     "Seraphine"
     ],
     "7": [
-     "Ziggs",
-     "Kobuko",
-     "Lulu",
-     "Renata Glasc",
-     "Viego",
-     "Garen",
-     "Ahri"
+     "Lillia",
+     "Neeko",
+     "Gragas",
+     "Evelynn",
+     "Kai'Sa",
+     "Seraphine",
+     "Ekko"
     ],
     "8": [
+     "Lillia",
+     "Neeko",
+     "Gragas",
+     "Evelynn",
+     "Kai'Sa",
+     "Seraphine",
      "Ahri",
-     "Garen",
-     "Lulu",
-     "Mel",
-     "Nidalee",
-     "Viego",
-     "Yone",
-     "Ziggs"
+     "Leona"
     ],
     "9": [
+     "Lillia",
+     "Neeko",
+     "Gragas",
+     "Evelynn",
+     "Kai'Sa",
+     "Seraphine",
      "Ahri",
-     "Garen",
-     "Lulu",
-     "Mel",
-     "Nidalee",
-     "Viego",
-     "Yone",
-     "Ziggs",
-     "Leona"
+     "Leona",
+     "Akali (K/DA)"
     ]
    },
-   "economia": "Começo de Hyperpop forte: ganhe rodadas e segure a sequência. Nível 6 no 3-2, 7 no 4-1 e rola até Coreógrafo 5 com Garen. 8 no 4-2 pra Ahri/Garen 2★ e Nidalee. 9 quando tiver 50+ de ouro e vida boa.",
+   "economia": "Reroll: NÃO compra XP cedo. Nível 5 no 2-5 e role devagar acima de 50 de ouro (3-1 em diante) até Neeko, Lillia e Gragas 3★. Depois: 6 no 4-1, 7 no 4-2, 8 no 5-1.",
    "itens_plano": {
-    "prioridade": "CARRY e TANQUE juntos: itens da Ahri começam no Ziggs, e item de tanque no Kobuko até o Garen chegar.",
+    "prioridade": "CARRY e TANQUE juntos: o time do começo já é o time final. Neeko pega AP, Gragas pega tanque.",
     "componentes": [
+     "Lágrima",
      "Bastão",
      "Cinto",
      "Luvas",
-     "Lágrima",
      "Cota de Malha"
     ],
     "niveis": {
-     "4": "Ziggs segura os itens da Ahri: Lança de Shojin ou Manopla Adornada. Kobuko: Placa Gargolítica ou Armadura de Warmog.",
-     "5": "Continue montando: 1 item de AP no Ziggs e 1 de tanque no Kobuko. Não guarde componente no banco.",
-     "6": "Viego entra na frente. Ideal ter 3 itens: 2 da Ahri + 1 de tanque.",
-     "7": "Garen e Ahri chegaram: passe os itens de AP do Ziggs pra Ahri (vender o Ziggs devolve os itens) e o tanque do Kobuko pro Garen.",
-     "8": "Itens finais: Ahri (Lança de Shojin, Manopla Adornada, Capuz da Morte de Rabadon) e Garen (Placa Gargolítica, Sinal de Sterak, Armadura de Warmog). AP que sobrar na Mel.",
-     "9": "Leona entra como segundo tanque. Itens extras de tanque vão nela ou no Viego."
+     "4": "Neeko: Manopla Adornada ou Efeito Azul. Gragas: Placa Gargolítica.",
+     "5": "Segundo item na Neeko. Kai'Sa entra.",
+     "6": "Ideal 3-4 itens: 2 na Neeko + 1-2 no Gragas.",
+     "7": "Ekko entra no lugar que sobrar. Siga rolando até os 3★.",
+     "8": "Ahri e Leona completam K/DA 7. Itens de AP que sobrarem vão na Ahri.",
+     "9": "Akali K/DA liberada: Limiar da Noite, Mão da Justiça, Efeito Vermelho."
     }
    },
+   "dica_posicao": "Neeko no canto de trás com Ahri do lado. Gragas, Leona e Lillia na frente. Akali na lateral pra pular no fundo.",
    "posicao": [
     [
      0,
      2,
+     "Gragas"
+    ],
+    [
+     0,
+     3,
      "Leona"
     ],
     [
      0,
-     3,
-     "Garen"
+     4,
+     "Lillia"
     ],
     [
-     0,
-     4,
-     "Viego"
+     1,
+     3,
+     "Evelynn"
     ],
     [
      1,
      5,
-     "Yone"
-    ],
-    [
-     2,
-     2,
-     "Lulu"
+     "Akali (K/DA)"
     ],
     [
      3,
      0,
-     "Mel"
+     "Neeko"
     ],
     [
      3,
@@ -3923,8 +1883,428 @@
     ],
     [
      3,
+     2,
+     "Kai'Sa"
+    ],
+    [
+     3,
+     6,
+     "Seraphine"
+    ]
+   ],
+   "posicoes": {
+    "Padrão": [
+     [
+      0,
+      2,
+      "Gragas"
+     ],
+     [
+      0,
+      3,
+      "Leona"
+     ],
+     [
+      0,
+      4,
+      "Lillia"
+     ],
+     [
+      1,
+      3,
+      "Evelynn"
+     ],
+     [
+      1,
+      5,
+      "Akali (K/DA)"
+     ],
+     [
+      3,
+      0,
+      "Neeko"
+     ],
+     [
+      3,
+      1,
+      "Ahri"
+     ],
+     [
+      3,
+      2,
+      "Kai'Sa"
+     ],
+     [
+      3,
+      6,
+      "Seraphine"
+     ]
+    ],
+    "vs Assassinos": [
+     [
+      0,
+      0,
+      "Gragas"
+     ],
+     [
+      0,
+      1,
+      "Leona"
+     ],
+     [
+      1,
+      0,
+      "Evelynn"
+     ],
+     [
+      1,
+      1,
+      "Akali (K/DA)"
+     ],
+     [
+      2,
+      0,
+      "Neeko"
+     ],
+     [
+      3,
+      1,
+      "Ahri"
+     ],
+     [
+      3,
+      2,
+      "Kai'Sa"
+     ],
+     [
+      3,
+      3,
+      "Seraphine"
+     ],
+     [
+      3,
+      0,
+      "Lillia"
+     ]
+    ],
+    "vs Magos/Área": [
+     [
+      0,
+      0,
+      "Gragas"
+     ],
+     [
+      0,
+      2,
+      "Leona"
+     ],
+     [
+      0,
+      4,
+      "Lillia"
+     ],
+     [
+      1,
+      1,
+      "Evelynn"
+     ],
+     [
+      1,
+      5,
+      "Akali (K/DA)"
+     ],
+     [
+      3,
+      0,
+      "Neeko"
+     ],
+     [
+      3,
+      6,
+      "Ahri"
+     ],
+     [
+      3,
+      3,
+      "Kai'Sa"
+     ],
+     [
+      2,
+      1,
+      "Seraphine"
+     ]
+    ],
+    "Canto": [
+     [
+      3,
+      0,
+      "Neeko"
+     ],
+     [
+      3,
+      1,
+      "Ahri"
+     ],
+     [
+      2,
+      0,
+      "Kai'Sa"
+     ],
+     [
+      3,
+      2,
+      "Seraphine"
+     ],
+     [
+      2,
+      1,
+      "Evelynn"
+     ],
+     [
+      2,
+      2,
+      "Akali (K/DA)"
+     ],
+     [
+      1,
+      0,
+      "Gragas"
+     ],
+     [
+      1,
+      1,
+      "Leona"
+     ],
+     [
+      1,
+      2,
+      "Lillia"
+     ]
+    ]
+   },
+   "codigos": {
+    "4": {
+     "codigo": "023fe40341341c000000000000000000TFTSet19",
+     "faltando": []
+    },
+    "5": {
+     "codigo": "023fe40340a41341c000000000000000TFTSet19",
+     "faltando": []
+    },
+    "6": {
+     "codigo": "023fe40340a41341c427000000000000TFTSet19",
+     "faltando": []
+    },
+    "7": {
+     "codigo": "023fc3fe40340a41341c427000000000TFTSet19",
+     "faltando": []
+    },
+    "8": {
+     "codigo": "023e93fe40340a41241341c427000000TFTSet19",
+     "faltando": []
+    },
+    "9": {
+     "codigo": "023e93fe40340a41241341c427000000TFTSet19",
+     "faltando": [
+      "Akali (K/DA)"
+     ]
+    }
+   },
+   "codigo": "023e93fe40340a41241341c427000000TFTSet19",
+   "estrelas": {
+    "Kai'Sa": 2,
+    "Ekko": 2,
+    "Neeko": 3,
+    "Ahri": 2,
+    "Leona": 2,
+    "Gragas": 3,
+    "Evelynn": 2,
+    "Lillia": 3,
+    "Akali (K/DA)": 1,
+    "Seraphine": 2
+   }
+  },
+  {
+   "nome": "Ashe (Colosso reroll)  [S / reroll]",
+   "curto": "Ashe",
+   "fonte": "A no OP.GG 19.1b (4,24), S no TFT Analytics (4,26, top 4 em 56%), A no SeeMeta (Pop Praiano Ashe, 4,24).",
+   "plano": "Reroll de custo 2: comece com Ziggs, Annie, Ashe e Lulu. Nível 6 no 3-2 e role devagar acima de 50 de ouro até Ashe, Lulu e Annie 3★ (Ziggs 3★ se der). Depois suba e coloque Zac e Yorick.",
+   "campeoes": [
+    {
+     "nome": "Ashe",
+     "carry": true,
+     "itens": [
+      "Lâmina Mortal",
+      "Gume do Infinito",
+      "Último Sussurro"
+     ]
+    },
+    {
+     "nome": "Lulu",
+     "carry": true,
+     "itens": [
+      "Cajado do Arcanjo",
+      "Efeito Azul",
+      "Lança de Shojin"
+     ]
+    },
+    {
+     "nome": "Annie",
+     "carry": true,
+     "itens": [
+      "Placa Gargolítica",
+      "Stemmaguarda",
+      "Armadura de Warmog"
+     ]
+    },
+    {
+     "nome": "Ziggs",
+     "itens": []
+    },
+    {
+     "nome": "Taric",
+     "itens": []
+    },
+    {
+     "nome": "Syndra",
+     "itens": []
+    },
+    {
+     "nome": "Zac",
+     "itens": []
+    },
+    {
+     "nome": "Yorick",
+     "itens": []
+    },
+    {
+     "nome": "Taliyah",
+     "itens": []
+    }
+   ],
+   "augments": {
+    "Recomendados": [
+     "Setor de Troca",
+     "Covil do Barão",
+     "Itens de Pandora",
+     "Bilhete Prismático",
+     "Coroa de Pop Praiano"
+    ]
+   },
+   "dicas": "Vá nessa comp se vierem Ashe e Annie cedo. Ashe é desbloqueada com um campeão de Pop Praiano usando 2 itens. Taric também pode ir pra 3★ se sobrar ouro e banco. Item extra vai no Zac (tanque) ou no Ziggs (AP).",
+   "niveis": {
+    "4": [
+     "Ziggs",
+     "Annie",
+     "Ashe",
+     "Lulu"
+    ],
+    "5": [
+     "Ziggs",
+     "Annie",
+     "Ashe",
+     "Lulu",
+     "Taric"
+    ],
+    "6": [
+     "Ziggs",
+     "Annie",
+     "Ashe",
+     "Lulu",
+     "Taric",
+     "Syndra"
+    ],
+    "7": [
+     "Ziggs",
+     "Annie",
+     "Ashe",
+     "Lulu",
+     "Taric",
+     "Syndra",
+     "Zac"
+    ],
+    "8": [
+     "Ziggs",
+     "Annie",
+     "Ashe",
+     "Lulu",
+     "Taric",
+     "Syndra",
+     "Zac",
+     "Yorick"
+    ],
+    "9": [
+     "Ziggs",
+     "Annie",
+     "Ashe",
+     "Lulu",
+     "Taric",
+     "Syndra",
+     "Zac",
+     "Yorick",
+     "Taliyah"
+    ]
+   },
+   "economia": "Reroll: nível 5 no 2-5, nível 6 no 3-2 com uns 30 de ouro, e role só o que passar de 50 até Ashe, Lulu e Annie 3★. Depois 7 no 4-2 e 8 no 5-1.",
+   "itens_plano": {
+    "prioridade": "CARRY e TANQUE juntos: Ashe pega dano físico, Lulu pega Mana/AP, Annie pega tanque.",
+    "componentes": [
+     "Espada G.p.C.",
+     "Arco Recurvo",
+     "Lágrima",
+     "Cinto",
+     "Cota de Malha"
+    ],
+    "niveis": {
+     "4": "Ashe: Lâmina Mortal ou Gume do Infinito. Annie: Placa Gargolítica.",
+     "5": "Lulu: Efeito Azul ou Cajado do Arcanjo. Taric entra na frente.",
+     "6": "Ideal 3-4 itens: 2 na Ashe + 1 na Annie. Role pelos 3★.",
+     "7": "Zac entra na frente: Pop Praiano 3 ativo.",
+     "8": "Yorick fecha o Colosso. Itens extras de tanque vão no Zac.",
+     "9": "Taliyah entra se liberar (um campeão de cada custo nas casas de Pop Praiano)."
+    }
+   },
+   "dica_posicao": "Ashe no canto de trás com Lulu do lado (Lulu protege a Ashe). Annie, Zac, Yorick e Taric na frente segurando.",
+   "posicao": [
+    [
+     0,
+     2,
+     "Annie"
+    ],
+    [
+     0,
+     3,
+     "Zac"
+    ],
+    [
+     0,
+     4,
+     "Yorick"
+    ],
+    [
+     0,
      5,
-     "Nidalee"
+     "Taric"
+    ],
+    [
+     3,
+     0,
+     "Ashe"
+    ],
+    [
+     3,
+     1,
+     "Lulu"
+    ],
+    [
+     3,
+     2,
+     "Syndra"
+    ],
+    [
+     3,
+     5,
+     "Taliyah"
     ],
     [
      3,
@@ -3937,42 +2317,42 @@
      [
       0,
       2,
-      "Leona"
+      "Annie"
      ],
      [
       0,
       3,
-      "Garen"
+      "Zac"
      ],
      [
       0,
       4,
-      "Viego"
+      "Yorick"
      ],
      [
-      1,
+      0,
       5,
-      "Yone"
-     ],
-     [
-      2,
-      2,
-      "Lulu"
+      "Taric"
      ],
      [
       3,
       0,
-      "Mel"
+      "Ashe"
      ],
      [
       3,
       1,
-      "Ahri"
+      "Lulu"
+     ],
+     [
+      3,
+      2,
+      "Syndra"
      ],
      [
       3,
       5,
-      "Nidalee"
+      "Taliyah"
      ],
      [
       3,
@@ -3984,37 +2364,37 @@
      [
       0,
       0,
-      "Garen"
+      "Annie"
      ],
      [
       0,
       1,
-      "Leona"
+      "Zac"
      ],
      [
-      1,
       0,
-      "Yone"
+      2,
+      "Yorick"
      ],
      [
       2,
       0,
-      "Ahri"
+      "Ashe"
      ],
      [
       2,
       1,
-      "Nidalee"
-     ],
-     [
-      3,
-      1,
-      "Mel"
-     ],
-     [
-      3,
-      2,
       "Lulu"
+     ],
+     [
+      3,
+      1,
+      "Syndra"
+     ],
+     [
+      3,
+      2,
+      "Taliyah"
      ],
      [
       3,
@@ -4024,49 +2404,49 @@
      [
       3,
       0,
-      "Viego"
+      "Taric"
      ]
     ],
     "vs Magos/Área": [
      [
       0,
       0,
-      "Garen"
+      "Annie"
      ],
      [
       0,
       2,
-      "Leona"
+      "Zac"
      ],
      [
       0,
       4,
-      "Viego"
+      "Yorick"
      ],
      [
-      1,
-      1,
-      "Yone"
+      0,
+      6,
+      "Taric"
      ],
      [
       3,
       0,
-      "Ahri"
+      "Ashe"
      ],
      [
       3,
       6,
-      "Nidalee"
+      "Lulu"
      ],
      [
       3,
       3,
-      "Mel"
+      "Syndra"
      ],
      [
       2,
       1,
-      "Lulu"
+      "Taliyah"
      ],
      [
       2,
@@ -4078,22 +2458,22 @@
      [
       3,
       0,
-      "Ahri"
+      "Ashe"
      ],
      [
       3,
       1,
-      "Nidalee"
+      "Lulu"
      ],
      [
       2,
       0,
-      "Mel"
+      "Syndra"
      ],
      [
       3,
       2,
-      "Lulu"
+      "Taliyah"
      ],
      [
       2,
@@ -4101,69 +2481,64 @@
       "Ziggs"
      ],
      [
-      2,
-      2,
-      "Yone"
-     ],
-     [
       1,
       0,
-      "Garen"
+      "Annie"
      ],
      [
       1,
       1,
-      "Leona"
+      "Zac"
      ],
      [
       1,
       2,
-      "Viego"
+      "Yorick"
+     ],
+     [
+      1,
+      3,
+      "Taric"
      ]
     ]
    },
-   "dica_posicao": "Coreógrafo: quem começa nas 2 fileiras da frente ganha escudo, o resto ganha dano. Garen, Viego e Leona na frente; Ahri, Mel e Nidalee atrás.",
    "codigos": {
     "4": {
-     "codigo": "02410416434444000000000000000000TFTSet19",
+     "codigo": "023f03f2416444000000000000000000TFTSet19",
      "faltando": []
     },
     "5": {
-     "codigo": "02410416423434444000000000000000TFTSet19",
+     "codigo": "023f03f2416430444000000000000000TFTSet19",
      "faltando": []
     },
     "6": {
-     "codigo": "02410416423434439444000000000000TFTSet19",
+     "codigo": "023f03f241642e430444000000000000TFTSet19",
      "faltando": []
     },
     "7": {
-     "codigo": "023e9401410416423439444000000000TFTSet19",
+     "codigo": "023f03f241642e430442444000000000TFTSet19",
      "faltando": []
     },
     "8": {
-     "codigo": "023e940141641941d43943e444000000TFTSet19",
+     "codigo": "023f03f241642e43043f442444000000TFTSet19",
      "faltando": []
     },
     "9": {
-     "codigo": "023e940141241641941d43943e444000TFTSet19",
+     "codigo": "023f03f241642e42f43043f442444000TFTSet19",
      "faltando": []
     }
    },
-   "codigo": "023e940141241641941d43943e444000TFTSet19",
-   "curto": "IA",
+   "codigo": "023f03f241642e42f43043f442444000TFTSet19",
    "estrelas": {
-    "Ziggs": 2,
-    "Tristana": 2,
-    "Nidalee": 1,
-    "Leona": 2,
-    "Renata Glasc": 2,
-    "Lulu": 2,
-    "Viego": 2,
-    "Ahri": 2,
-    "Mel": 2,
-    "Yone": 2,
-    "Kobuko": 2,
-    "Garen": 2
+    "Yorick": 2,
+    "Taliyah": 1,
+    "Taric": 2,
+    "Ziggs": 3,
+    "Zac": 2,
+    "Annie": 3,
+    "Ashe": 3,
+    "Lulu": 3,
+    "Syndra": 2
    }
   }
  ],
@@ -4843,6 +3218,9 @@
   "Yasuo": [
    "True Damage",
    "Dizimador"
+  ],
+  "Akali (K/DA)": [
+   "K/DA"
   ]
  },
  "limiares": {
@@ -5079,7 +3457,7 @@
    ]
   },
   "vs Magos/Área": {
-   "contra": "Ziggs/Seraphine (Hyperpop), Ahri/Alune (Coreógrafo), Taliyah (Pop Praiano), Jinx com foguetes.",
+   "contra": "Ziggs/Seraphine (Hyperpop), Ahri/Alune (Coreógrafo), Taliyah (Pop Praiano), Jinx com foguetes, Neeko (K/DA).",
    "dicas": [
     "Espalhe o time: deixe uma casa vazia entre as unidades pro dano em área pegar menos gente.",
     "Carries em cantos opostos: a magia não pega os dois.",
@@ -5287,7 +3665,10 @@
    "Wukong": "DA_Wukong19.png",
    "Xayah": "DA_Xayah19.png",
    "Yasuo": "DA_Yasuo19.png",
-   "Zeri": "DA_Zeri19.png"
+   "Zeri": "DA_Zeri19.png",
+   "Akali (K/DA)": "DA_AkaliKDA19.png",
+   "Akali (True Damage)": "DA_Akali_TrueDamage19.png",
+   "Akali (opcional)": "DA_AkaliKDA19.png"
   }
  },
  "artefatos": [
@@ -5832,7 +4213,7 @@
     "Seraphine"
    ],
    "sinergias": "Hyperpop 4",
-   "leva_pra": "Ziggs"
+   "leva_pra": "Ashe (Colosso)"
   },
   {
    "nome": "Pentakill + Rock",
@@ -5844,7 +4225,7 @@
     "Camille"
    ],
    "sinergias": "Pentakill 3 · Rock 3",
-   "leva_pra": "Vayne ou Kayle"
+   "leva_pra": "Vayne"
   },
   {
    "nome": "Colosso",
@@ -5856,7 +4237,7 @@
     "Zoe"
    ],
    "sinergias": "Colosso 4",
-   "leva_pra": "Vayne ou Jinx"
+   "leva_pra": "Ashe ou Vayne"
   },
   {
    "nome": "Guarda-costas",
@@ -5880,7 +4261,7 @@
     "Kai'Sa"
    ],
    "sinergias": "K/DA 5",
-   "leva_pra": "Ahri"
+   "leva_pra": "Neeko (K/DA)"
   }
  ],
  "times_early_info": "Montados com as unidades de custo 1 a 3 mais fortes do patch que ativam sinergia juntas. Ordem: média das unidades (SeeMeta). Use no estágio 2 e transicione pra comp indicada.",
