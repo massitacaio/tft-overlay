@@ -63,7 +63,7 @@
      "Conexões Perdidas"
     ],
     "Ouro": [
-     "Personalização Exclusiva II"
+     "Personalização Exclusiva"
     ],
     "Prismático": [
      "Covil do Barão"
@@ -365,7 +365,17 @@
      ]
     ]
    },
-   "dica_posicao": "Ziggs e Seraphine juntos atrás do Kobuko. Teemo no canto oposto ao maior perigo."
+   "dica_posicao": "Ziggs e Seraphine juntos atrás do Kobuko. Teemo no canto oposto ao maior perigo.",
+   "estrelas": {
+    "Ziggs": 3,
+    "Tristana": 2,
+    "Teemo": 1,
+    "Seraphine": 3,
+    "Swain": 2,
+    "Lulu": 2,
+    "Kobuko": 3,
+    "Garen": 2
+   }
   },
   {
    "nome": "Jhin (Música Clássica)  [S]",
@@ -429,8 +439,8 @@
      "Bando de Ladrões"
     ],
     "Ouro": [
-     "Personalização Exclusiva II",
-     "Fabricante de Espadas"
+     "Personalização Exclusiva",
+     "Fabricante de Espadas II"
     ],
     "Prismático": [
      "Covil do Barão",
@@ -775,7 +785,21 @@
      ]
     ]
    },
-   "dica_posicao": "Jhin no canto de trás: ele precisa de alcance pra acertar o tiro que atravessa. Thresh na frente, do lado do Jhin."
+   "dica_posicao": "Jhin no canto de trás: ele precisa de alcance pra acertar o tiro que atravessa. Thresh na frente, do lado do Jhin.",
+   "estrelas": {
+    "Lucian": 2,
+    "Thresh": 2,
+    "Samira": 2,
+    "Nasus": 2,
+    "Galio": 2,
+    "Vladimir": 1,
+    "K'Sante": 2,
+    "Katarina": 2,
+    "Renata Glasc": 2,
+    "Jhin": 2,
+    "Mel": 2,
+    "Smeech": 1
+   }
   },
   {
    "nome": "Ahri (Coreógrafo)  [S]",
@@ -841,7 +865,7 @@
     ],
     "Ouro": [
      "Pacote de Reforço++",
-     "Fabricante de Bastões"
+     "Fabricante de Bastões II"
     ],
     "Prismático": [
      "Capuzes Mais Mortais",
@@ -1186,7 +1210,25 @@
      ]
     ]
    },
-   "dica_posicao": "Coreógrafo: quem começa nas 2 fileiras da frente ganha escudo, o resto ganha dano. Mantenha a Ahri e a Alune sempre nas 2 fileiras de trás."
+   "dica_posicao": "Coreógrafo: quem começa nas 2 fileiras da frente ganha escudo, o resto ganha dano. Mantenha a Ahri e a Alune sempre nas 2 fileiras de trás.",
+   "estrelas": {
+    "Akali (opcional)": 2,
+    "Kai'Sa": 2,
+    "Ekko": 2,
+    "Malzahar": 2,
+    "Alune": 2,
+    "Gragas": 2,
+    "Leona": 2,
+    "Dr. Mundo": 1,
+    "Lillia": 2,
+    "Viego": 2,
+    "K'Sante": 2,
+    "Evelynn": 2,
+    "Ahri": 2,
+    "Yone": 2,
+    "Garen": 2,
+    "Neeko": 2
+   }
   },
   {
    "nome": "Graves/Taliyah (Pop Praiano)  [S]",
@@ -1251,7 +1293,7 @@
      "Covil do Barão",
      "Mobilidade Crescente",
      "Entrega de Campeão",
-     "Tesouros Enterrados"
+     "Tesouros Enterrados III"
     ]
    },
    "dicas": "Coloque os instrumentos do Pop Praiano do lado das unidades que mais atacam. A Syndra segura os itens da Taliyah até ela desbloquear. Se outro jogador estiver indo de Pop Praiano, troque de comp.",
@@ -1591,7 +1633,20 @@
      "faltando": []
     }
    },
-   "codigo": "0240542442e42f430441442445449000TFTSet19"
+   "codigo": "0240542442e42f430441442445449000TFTSet19",
+   "estrelas": {
+    "Taric": 2,
+    "Yuumi": 2,
+    "Syndra": 2,
+    "Renekton": 2,
+    "Swain": 2,
+    "Graves": 2,
+    "Zac": 2,
+    "Illaoi": 2,
+    "Zoe": 2,
+    "Ashe": 2,
+    "Taliyah": 1
+   }
   },
   {
    "nome": "Malzahar (Prodígio)  [S / reroll]",
@@ -1968,7 +2023,18 @@
      "faltando": []
     }
    },
-   "codigo": "023ee3ef3f53fb3fc41741841c000000TFTSet19"
+   "codigo": "023ee3ef3f53fb3fc41741841c000000TFTSet19",
+   "estrelas": {
+    "Baron Nashor": 1,
+    "Malzahar": 3,
+    "Alune": 2,
+    "Neeko": 2,
+    "Lux": 2,
+    "Dr. Mundo": 1,
+    "Amumu": 3,
+    "Braum": 2,
+    "Ekko": 3
+   }
   },
   {
    "nome": "Kayle/Mordekaiser (Pentakill)  [S]",
@@ -2373,7 +2439,20 @@
      "faltando": []
     }
    },
-   "codigo": "0240240b40d41442d43943f44744b000TFTSet19"
+   "codigo": "0240240b40d41442d43943f44744b000TFTSet19",
+   "estrelas": {
+    "Taric": 2,
+    "Karthus": 2,
+    "Yorick": 2,
+    "Olaf": 2,
+    "Swain": 2,
+    "Kayle": 2,
+    "Camille": 2,
+    "Viego": 2,
+    "Locke": 2,
+    "Mordekaiser": 1,
+    "Gnar": 2
+   }
   },
   {
    "nome": "Vayne (Trickshot)  [A]",
@@ -2437,7 +2516,7 @@
      "Fogo Concentrado"
     ],
     "Ouro": [
-     "Personalização Exclusiva II"
+     "Personalização Exclusiva"
     ],
     "Prismático": [
      "Despertar da Alma",
@@ -2787,7 +2866,23 @@
      ]
     ]
    },
-   "dica_posicao": "Vayne e Twisted Fate do mesmo lado, com o Zac na frente deles. Pyke na ponta da frente pra pular no fundo inimigo."
+   "dica_posicao": "Vayne e Twisted Fate do mesmo lado, com o Zac na frente deles. Pyke na ponta da frente pra pular no fundo inimigo.",
+   "estrelas": {
+    "Taric": 2,
+    "Twisted Fate": 1,
+    "Yorick": 2,
+    "Varus": 2,
+    "Olaf": 2,
+    "Pyke": 1,
+    "Annie": 2,
+    "Graves": 2,
+    "Draven": 2,
+    "Camille": 2,
+    "Zac": 2,
+    "Braum": 2,
+    "Gnar": 2,
+    "Vayne": 2
+   }
   },
   {
    "nome": "Kayle (Jazz)  [A]",
@@ -3201,7 +3296,21 @@
      ]
     ]
    },
-   "dica_posicao": "Kayle no canto de trás. Yorick na frente dela pra segurar quem vier."
+   "dica_posicao": "Kayle no canto de trás. Yorick na frente dela pra segurar quem vier.",
+   "estrelas": {
+    "Karthus": 2,
+    "Yorick": 2,
+    "Bard": 2,
+    "Swain": 2,
+    "Olaf": 2,
+    "Galio": 2,
+    "Annie": 2,
+    "Kayle": 2,
+    "Camille": 2,
+    "Mel": 2,
+    "Smeech": 1,
+    "Gnar": 2
+   }
   },
   {
    "nome": "Jinx (Jazz)  [A]",
@@ -3269,7 +3378,7 @@
      "Um, Dois, Cinco!"
     ],
     "Ouro": [
-     "Personalização Exclusiva II",
+     "Personalização Exclusiva",
      "Bronze é Vida II"
     ],
     "Prismático": [
@@ -3613,13 +3722,28 @@
      ]
     ]
    },
-   "dica_posicao": "Jinx no canto de trás com Shyvana na frente dela. A Mel fica perto pra ajudar no dano."
+   "dica_posicao": "Jinx no canto de trás com Shyvana na frente dela. A Mel fica perto pra ajudar no dano.",
+   "estrelas": {
+    "Lucian": 2,
+    "Elise": 2,
+    "Yuumi": 2,
+    "Yunara": 2,
+    "Galio": 2,
+    "Annie": 2,
+    "Briar": 2,
+    "Shyvana": 2,
+    "Sett": 2,
+    "Jinx": 2,
+    "Mel": 2,
+    "Smeech": 1,
+    "Braum": 2
+   }
   },
   {
    "nome": "Coreógrafo 5 (IA)  [experimental]",
    "experimental": true,
-   "analise": "Comp montada pelo Claude com os dados do patch 19.1 (força das unidades + sinergias). Não está nos sites. Garen é o custo 4 mais forte do patch e aqui o Coreógrafo chega a 5. Ainda não testada em partidas: é uma aposta.",
-   "ganhar_lobby": "Pra ganhar o lobby: Ahri e Garen 2★ com os 3 itens certos, Nidalee no nível 8 e Leona no 9. Ahri 3★ é o teto da comp.",
+   "analise": "Comp do Claude, feita com os dados do patch 19.1; não está nos sites e ainda não foi testada. Garen é o custo 4 mais forte e o Coreógrafo chega a 5.",
+   "ganhar_lobby": "Ahri e Garen 2★ com os itens certos, Nidalee no 8 e Leona no 9. Teto: Ahri 3★.",
    "plano": "Começa de Hyperpop (o time mais forte do early) e vira Coreógrafo. Nível 6 no 3-2, 7 no 4-1 (Coreógrafo 5 já ativa), 8 no 4-2 e rola pra Ahri e Garen 2★.",
    "campeoes": [
     {
@@ -3681,14 +3805,14 @@
     ],
     "Ouro": [
      "Pacote de Reforço++",
-     "Fabricante de Bastões"
+     "Fabricante de Bastões II"
     ],
     "Prismático": [
      "Capuzes Mais Mortais",
      "Mobilidade Crescente"
     ]
    },
-   "dicas": "Se não achar a Nidalee no nível 8, deixe a Renata no lugar dela: o Coreógrafo continua em 5. Item que sobrar de AP vai na Mel; de tanque, no Viego.",
+   "dicas": "Sem Nidalee no 8, use a Renata: o Coreógrafo segue em 5. Sobra de AP na Mel; de tanque no Viego.",
    "niveis": {
     "4": [
      "Ziggs",
@@ -4026,7 +4150,21 @@
     }
    },
    "codigo": "023e940141241641941d43943e444000TFTSet19",
-   "curto": "IA"
+   "curto": "IA",
+   "estrelas": {
+    "Ziggs": 2,
+    "Tristana": 2,
+    "Nidalee": 1,
+    "Leona": 2,
+    "Renata Glasc": 2,
+    "Lulu": 2,
+    "Viego": 2,
+    "Ahri": 2,
+    "Mel": 2,
+    "Yone": 2,
+    "Kobuko": 2,
+    "Garen": 2
+   }
   }
  ],
  "componentes": [
@@ -5841,5 +5979,1917 @@
   "Zeri": 5,
   "Ziggs": 1,
   "Zoe": 1
- }
+ },
+ "aprimoramentos": {
+  "fonte": "Ranking: SeeMeta (patch 19.1). Nomes, descrições e ícones: dados oficiais da Riot.",
+  "tiers": {
+   "Prata": {
+    "S": [
+     "Guardiões Gêmeos",
+     "Mudança nos Graves",
+     "Quebrando Galhos",
+     "Troca Sem Fim"
+    ],
+    "A": [
+     "Abra o Caminho",
+     "Aliado do Protetor",
+     "Aprendiz de Conjurador",
+     "Aprendiz de Tanque",
+     "Aulas de Boxe",
+     "Canhão de Vidro",
+     "Compasso 3/4",
+     "Conexões Perdidas",
+     "Código de Trapaça",
+     "Deleite de Componentes",
+     "Destino Prateado+",
+     "Destino Prateado++",
+     "Download de Conhecimento",
+     "Entrega de Campeão+",
+     "Entrega de Campeão++",
+     "Expedição",
+     "Fabricante de Bastões",
+     "Fabricante de Cintos",
+     "Fabricante de Espadas",
+     "Fogo Concentrado",
+     "Início Rápido",
+     "Itens de Pandora",
+     "Jogada Levemente Mágica",
+     "Lágrimas Abundantes",
+     "Manter a União",
+     "Quebrando Galhos+",
+     "Quem Espera Sempre Alcança",
+     "Recursos de Ferro",
+     "Runa de Crítico",
+     "Runa de Crítico+",
+     "Saco de Brindes",
+     "Saco de Brindes Pequeno",
+     "Sorte em Alta",
+     "Turnê Mundial",
+     "Vida Cotidiana"
+    ],
+    "B": [
+     "A Torre",
+     "Abraço em Grupo",
+     "Aprendiz de Atirador",
+     "Aprendiz de Lutador",
+     "Arcos Reserva",
+     "Armadura Improvisada",
+     "Ascensão Parcial",
+     "Atributos em Dose Dupla",
+     "Bando de Ladrões",
+     "Bênção Celestial",
+     "Caixa Misteriosa",
+     "Carga Elétrica",
+     "Cintos Adicionais",
+     "Colher de Prata",
+     "Compasso 4/4",
+     "Criação Engenhosa",
+     "Dados Viciados",
+     "Destino Prateado",
+     "Dueto Estranho",
+     "Ele é Elétrico",
+     "Em Busca do Centro",
+     "Entrega de Campeão",
+     "Especialista em Fim de Jogo",
+     "Foco no Futuro",
+     "Forja Latente",
+     "Ganhos de Capital",
+     "Jovens, Selvagens e Livres",
+     "Mantendo o Andamento",
+     "Orbes Curativos",
+     "Pacote de Cogumelos",
+     "Pacote de Cogumelos II",
+     "Poder Aprimorado",
+     "Porradão 2000",
+     "Recombobulador",
+     "Regicida",
+     "Sequência de Machadão",
+     "Sequências Velozes",
+     "Serve para Algo",
+     "Show de Reencontro",
+     "Taxa Cognitiva",
+     "Taxa Cognitiva+",
+     "Trabalho em Equipe",
+     "Transformação em Boneco",
+     "Um, Dois, Cinco!",
+     "Verticalidade",
+     "Voo de Lutador"
+    ],
+    "C": [
+     "Caixa Misteriosa+",
+     "Caixa Misteriosa++",
+     "Corrosão",
+     "Dançando e Saltitando",
+     "Jogada Anunciada",
+     "Marcas de Picada",
+     "Um, Um, Dois, Dois, Três"
+    ],
+    "?": [
+     "Sorte em Alta+"
+    ]
+   },
+   "Ouro": {
+    "S": [
+     "Atualização Épica",
+     "Derrota Planejada",
+     "Jogada Mágica",
+     "Mudança nos Graves II",
+     "Proteção Prometida",
+     "Rainha dos Falsetes",
+     "Tudo que Brilha"
+    ],
+    "A": [
+     "Aprendizados Iniciais",
+     "Arauto de Zeke",
+     "atualização.exe",
+     "Atualizações Sortudas",
+     "Caixa Misteriosa II",
+     "Caixa Misteriosa II+",
+     "Canhão de Vidro II",
+     "Coleção Rara",
+     "Confusão Mental",
+     "Crescimento Explosivo",
+     "Crescimento Explosivo+",
+     "Cálice do Poder",
+     "Código de Trapaça II",
+     "Desmanche",
+     "Desmanche+",
+     "Empurrão+",
+     "Entra no Mosh",
+     "Espírito de Redenção",
+     "Estudo Paciente",
+     "Fabricante de Bastões II",
+     "Fabricante de Espadas II",
+     "Fila em Dupla",
+     "Forja Portátil",
+     "Fundação da Linha de Frente",
+     "Gerenciamento de Investidores",
+     "Gerenciamento de Investidores+",
+     "Legião de Três",
+     "Milhares de Cortes",
+     "Pacote de Reforço",
+     "Pacote de Reforço+",
+     "Pacote de Reforço++",
+     "Personalização Exclusiva",
+     "Placa Solo",
+     "Presentes Adicionais",
+     "Projeto da Retaguarda",
+     "Raízes Alastradas",
+     "Raízes Alastradas+",
+     "Replicação",
+     "Reserva de Pandora",
+     "Saco de Brindes Heroico",
+     "Saco de Brindes Heroico+",
+     "Saco de Brindes Heroico++",
+     "Saco de Brindes Recheado",
+     "Salto Temporal",
+     "Salva-vidas a Serviço",
+     "Setor de Troca",
+     "Tecendo Magia",
+     "Toneladas de Atributos! II",
+     "Treinamento de Guarda-costas",
+     "Tudo que Brilha+",
+     "Upando Solo"
+    ],
+    "B": [
+     "Abraço Coletivo II",
+     "Armado e Generoso",
+     "Armadura Improvisada II",
+     "Ascensão",
+     "Aço Áureo",
+     "Barganha Acirrada",
+     "Batalha das Bandas",
+     "Bronze é Vida I",
+     "Bronze é Vida II",
+     "Bênção Celestial II",
+     "Cajado de Serafim",
+     "Caminho da Guerra",
+     "Carga Elétrica II",
+     "Castigo",
+     "Chora, me Liga",
+     "Composição Máxima",
+     "Conexão Cibernética",
+     "Conheça o Inimigo",
+     "Coração de Aço",
+     "Destino Dourado+",
+     "Dose Quádrupla",
+     "Double Kill Veloz",
+     "Dragão Dourado",
+     "Dueto Estranho II",
+     "Empréstimo Avançado",
+     "Empréstimo Avançado+",
+     "Empurrão",
+     "Encrenca em Dobro",
+     "Entrega Aérea de Campeão",
+     "Escalamento de Fim de Jogo",
+     "Espera Recompensada",
+     "Espresso",
+     "Esquema de Pirâmide",
+     "Fabricante de Cintos II",
+     "Festa de Aniversário",
+     "Forje uma Amizade",
+     "Fortuna em Dose Quádrupla",
+     "Ganhos de Capital II",
+     "Grande Solo",
+     "Graça de Desafiante",
+     "Ilumine o Céu",
+     "Imortalizados no Teatro",
+     "Implantes Cibernéticos",
+     "Itens de Pandora II",
+     "Itens de Pandora II+",
+     "Itens de Pandora II++",
+     "Lótus Adornada",
+     "Lótus Adornada II",
+     "Monetização Maliciosa",
+     "Mostruário de Armadura",
+     "Nossos Corações se Alinharam",
+     "NÃO PIVOTO",
+     "O Caos em Minhas Veias",
+     "Orbes Curativos II",
+     "Panelinha",
+     "Pense Grande",
+     "Pequeno Esquadrão",
+     "Plot Armor",
+     "Portal de Zz'rot",
+     "Presentes Adicionais+",
+     "Presságio de Randuin",
+     "Proteção do Infinito",
+     "Sede de Riqueza",
+     "Sede de Riqueza+",
+     "Sempre Brilhando Intensamente",
+     "Setor de Troca+",
+     "Show de Reencontro II",
+     "Sobrecarga Cognitiva",
+     "Sorte do Protetor",
+     "Sou Eu, Meu Bem!",
+     "Tesouro Desenterrado",
+     "Tibbers! Não Dá pra Ver o Palco",
+     "URF",
+     "Vale a Espera",
+     "Verticalidade II",
+     "Viktória Arcana",
+     "Voo de Lutador II",
+     "Época",
+     "Época+"
+    ],
+    "C": [
+     "Acelerador Mecanizado",
+     "Atributos em Dose Dupla II",
+     "Boneco Sacrificial",
+     "Destino Dourado",
+     "Emissário da Morte",
+     "Estratégia de Investimento",
+     "Furto",
+     "Jornada Empresarial+",
+     "Longo Prazo",
+     "Mente Vazia",
+     "Pinhata",
+     "Pista de Dança",
+     "Rock Sem Parar",
+     "Se Liga",
+     "Tempestade Crescente",
+     "Turnê Prismática do K/DA",
+     "Turnê Prismática do True Damage",
+     "Turnê Prismática+ do K/DA",
+     "Vigarista"
+    ],
+    "D": [
+     "Turnê Prismática do Heartsteel",
+     "Turnê Prismática do Ionic Spark",
+     "Turnê Prismática do Pentakill",
+     "Turnê Prismática+ do Heartsteel",
+     "Turnê Prismática+ do Ionic Spark",
+     "Turnê Prismática+ do Pentakill"
+    ],
+    "?": [
+     "Download de Conhecimento II",
+     "O Peso em Valor"
+    ]
+   },
+   "Prismático": {
+    "S": [
+     "Bilhete Prismático",
+     "Ciência Louca",
+     "Covil do Barão",
+     "Dor em Paixão",
+     "Posição Mantida",
+     "Árvore de Características",
+     "Árvore de Características+"
+    ],
+    "A": [
+     "Aposta em Ouro",
+     "Aposta em Ouro+",
+     "Aposta em Ouro++",
+     "Bigornas Agrupadas",
+     "Bigornas Agrupadas+",
+     "Chamado ao Caos",
+     "Coroa de Pop Praiano",
+     "Cozinha do Estrategista",
+     "Destino Prismático+",
+     "Distribuição de Efeitos",
+     "Esperando o Inesperado",
+     "Estrela do Show",
+     "Investimento++",
+     "Núcleo de Negócios",
+     "Oferta de Duplicador",
+     "Promoção de Cintos",
+     "Promoção de Espadas",
+     "Promoção de Varinhas",
+     "Tesouros Enterrados III",
+     "Três Passos à Frente",
+     "Vale a Espera II"
+    ],
+    "B": [
+     "A União Faz a Força",
+     "Bando de Ladrões II+",
+     "Bando de Ladrões II++",
+     "Bênção Celestial III",
+     "Caixa de Impulso",
+     "Caixa de Pandora",
+     "Capuzes Mais Mortais",
+     "Construção de Companheiro",
+     "Coroa de Acelerado",
+     "Coroa de Arcanista",
+     "Coroa de Dizimador",
+     "Coroa de Hitmaker",
+     "Coroa de Illbeats",
+     "Coroa de Jazz",
+     "Coroa de Música Clássica",
+     "Coroa de Rock",
+     "Coroa do Amaldiçoado",
+     "Coroa do Renegado",
+     "Coroa do True Damage",
+     "Código de Trapaça III",
+     "Despertar da Alma",
+     "Destino Prismático",
+     "Doces Deleites",
+     "Dueto Estranho III",
+     "Escada de Características",
+     "Essência de Escamaluz",
+     "Flexível",
+     "Forja na Força",
+     "Forja Viva",
+     "Fundo de Garantia",
+     "Gigante e Poderoso",
+     "Investimento+",
+     "Itens de Pandora III",
+     "Luvas da Sorte",
+     "Luvas da Sorte+",
+     "Lâminas Mais Mortais",
+     "Maratona de Compras",
+     "Missão de Componente",
+     "Mobilidade Crescente",
+     "Monção Monetária",
+     "Novo Nível!",
+     "Otimização",
+     "Presente de Aniversário",
+     "Relíquias Radiantes",
+     "Reviravolta",
+     "Royalties",
+     "Saco de Brindes do Urf",
+     "Tiara de Pop Praiano",
+     "Tiara de Renegado",
+     "Toneladas de Atributos!",
+     "Verticalidade III"
+    ],
+    "C": [
+     "Assinatura de Luxo",
+     "Bando de Ladrões II",
+     "Clonagem",
+     "Coroa de Coreógrafo",
+     "Coroa do Heartsteel",
+     "Coroa do Ionic Spark",
+     "Coroa do K/DA",
+     "Coroa do Pentakill",
+     "Estratégia de Investimento II",
+     "Jornada Empresarial",
+     "Malandro Radiante",
+     "Monte um Amigo",
+     "O Ovo Dourado",
+     "Tiara de Acelerado",
+     "Tiara de Arcanista",
+     "Tiara de Coreógrafo",
+     "Tiara de Dizimador",
+     "Tiara de Hitmaker",
+     "Tiara de Illbeats",
+     "Tiara de Jazz",
+     "Tiara de Música Clássica",
+     "Tiara de Rock",
+     "Tiara do Heartsteel",
+     "Tiara do Ionic Spark",
+     "Tiara do K/DA",
+     "Tiara do Pentakill",
+     "Tiara do True Damage"
+    ],
+    "D": [
+     "A Jornada Imortal"
+    ]
+   }
+  },
+  "desc": {
+   "Árvore de Características": "Recebe 3 Emblemas aleatórios e 2 de ouro.",
+   "Árvore de Características+": "Recebe 3 Emblemas aleatórios, um Reforjador e 4 de ouro.",
+   "Atualização Épica": "Ao alcançar o nível 8, recebe 20 atualizações da Loja.",
+   "Bilhete Prismático": "Sempre que sua Loja for atualizada, você terá 45% de chance de receber uma atualização grátis.",
+   "Ciência Louca": "Cada aliado fica enorme ou minúsculo aleatoriamente.\nUnidades enormes recebem 12% de Vida máxima e 20% de Dano de Ataque e Poder de Habilidade. Unidades minúsculas recebem 11% de Durabilidade e 20% de Velocidade de Ataque.",
+   "Covil do Barão": "Recebe um item de Tanque aleatório. Depois de 8s de combate, sua equipe recebe 4% de Dano de Ataque e Poder de Habilidade adicionais por segundo pelo resto do combate.",
+   "Derrota Planejada": "Após perder um combate, recebe 2 de ouro e uma atualização gratuita da Loja.",
+   "Dor em Paixão": "No Lado A, Campeões True Damage recebem 1% de Velocidade de Ataque e 10 de Vida a cada 30 de Ostentação obtida. No Lado B, recebe 3 de ouro após perder um combate.\nRecebe um Kennen, uma Qiyana e uma Senna.",
+   "Jogada Mágica": "Joga 3 dados. Recebe recompensas com base no total rolado.",
+   "Mudança nos Graves II": "Após 12s de combate, sua equipe se cura em 16% da Vida máxima, e os inimigos sofrem 12% da Vida máxima como Dano Verdadeiro.",
+   "Posição Mantida": "Aliados nas suas 2 fileiras de trás recebem 11% de Poder de Habilidade e 11% de Dano de Ataque para cada aliado que começar o combate na primeira fileira.",
+   "Proteção Prometida": "Recebe um Juramento do Protetor. O Juramento do Protetor concede ao usuário 20% de Mana adicional de todas as origens e 175 de Vida máxima.",
+   "Rainha dos Falsetes": "Ao aprimorar um Campeão K/DA para 2 Estrelas, recebe um Campeão K/DA gratuito. Recebe uma Lillia e uma Neeko.",
+   "Tudo que Brilha": "Escolhe um Artefato que gera ouro. Recebe um Removedor Magnético.",
+   "Guardiões Gêmeos": "Se você tiver exatamente 2 aliados na primeira fileira, concede 100 de Vida, 35 de Armadura e 35 de Resistência Mágica a eles.",
+   "Mudança nos Graves": "Após 12s de combate, sua equipe se cura em 12% da Vida máxima, e os inimigos sofrem 8% da Vida máxima como Dano Verdadeiro.",
+   "Quebrando Galhos": "Recebe um Emblema aleatório.",
+   "Troca Sem Fim": "Recebe 10 atualizações gratuitas da Loja.",
+   "Aposta em Ouro": "Recebe 2 de ouro e joga uma moeda. Se der cara, ganha um Baú de Item da Sorte Radiante. Se der coroa, ganha 2 Bigornas de Item Completo.",
+   "Aposta em Ouro+": "Recebe 3 de ouro e joga uma moeda. Se der cara, ganha um Baú de Item da Sorte Radiante. Se der coroa, ganha 2 Bigornas de Item Completo.",
+   "Aposta em Ouro++": "Recebe 6 de ouro e joga uma moeda. Se der cara, ganha um Baú de Item da Sorte Radiante. Se der coroa, ganha 2 Bigornas de Item Completo.",
+   "Aprendizados Iniciais": "Sua equipe recebe 3% de Dano de Ataque e Poder de Habilidade. Aumenta em 1% após cada combate entre jogadores. Campeões de custo 1 recebem o dobro.",
+   "Arauto de Zeke": "Recebe um Arauto de Zeke, um item que concede 33% de Velocidade de Ataque ao usuário e aos aliados em até 2 casas na mesma fileira.",
+   "atualização.exe": "No início de cada Estágio, incluindo este, recebe 2 atualizações gratuitas + 1 para cada 250 de Hype do Hyperpop que você tiver. Recebe um Ziggs 2 Estrelas.",
+   "Atualizações Sortudas": "Abates realizados por Renegados têm chance de conceder espólio. A chance escala com a Chance de Acerto Crítico. O valor do espólio concedido também tem Chance de Acerto Crítico, resultando em ainda mais espólios. Recebe uma Qiyana.",
+   "Bigornas Agrupadas": "Recebe uma Bigorna de Artefato. Ao abri-la, recebe uma Bigorna de Componente. Ao abrir essa, recebe 6 de ouro.",
+   "Bigornas Agrupadas+": "Recebe uma Bigorna de Artefato. Ao abri-la, recebe uma Bigorna de Componente. Ao abrir essa, recebe 8 de ouro.",
+   "Caixa Misteriosa II": "Recebe um Aprimoramento Prismático aleatório, mas perde 8 de ouro.",
+   "Cálice do Poder": "Recebe um Cálice do Poder, um item que concede 25% de Poder de Habilidade e 1 de Regeneração de Mana para o usuário e para aliados em até 2 casas na mesma fileira.",
+   "Canhão de Vidro II": "Aliados que começam o combate na fileira de trás começam com 80% de Vida, mas recebem 25% de Amplificação de Dano.",
+   "Chamado ao Caos": "Recebe uma recompensa poderosa e aleatória.",
+   "Código de Trapaça II": "Agora e no início de cada estágio, recebe um novo código de trapaça. Você receberá uma recompensa na primeira vez que executar a sequência exata de ações do código.",
+   "Coleção Rara": "Sua equipe recebe 40 de Vida e 3% de Velocidade de Ataque por Campeão habilitável único em campo.",
+   "Confusão Mental": "Recebe 4 Campeões de custo 1 imediatamente. Se sua reserva estiver cheia ao fim de um combate entre jogadores, você receberá 3 de EXP.",
+   "Coroa de Pop Praiano": "Recebe um Emblema de Pop Praiano, um Efeito Azul e uma Syndra.",
+   "Cozinha do Estrategista": "Recebe um Emblema aleatório. Após 3 rodadas, recebe uma Capa de Estrategista.",
+   "Desmanche": "Recebe 1 item completo aleatório agora e 1 componente depois de 8 combates entre jogadores. Vender Campeões separa itens completos em componentes (exceto itens de Estrategista e Emblemas).",
+   "Desmanche+": "Recebe 1 item completo aleatório agora e 1 componente depois de 4 combates entre jogadores. Vender Campeões separa itens completos em componentes (exceto itens de Estrategista e Emblemas).",
+   "Destino Prismático+": "Recebe um Aprimoramento Prismático aleatório e 7 de ouro.",
+   "Distribuição de Efeitos": "Recebe um Efeito Vermelho, um Efeito Azul e um Duplicador de Campeão.",
+   "Empurrão+": "Recebe 4 de ouro e 10 de EXP agora. Após cada combate entre jogadores, caso não existam itens na sua reserva (fora os consumíveis), recebe 2 de EXP.",
+   "Entra no Mosh": "As 2 fileiras da frente, tanto as suas quanto as do oponente, são o Mosh. Aliados recebem 3% de Dano de Ataque e Poder de Habilidade a cada segundo que permanecem no Mosh.",
+   "Esperando o Inesperado": "Joga 3 dados agora e no início dos próximos 2 Estágios. Recebe recompensas variadas com base no total.",
+   "Espírito de Redenção": "Recebe um Semblante Espiritual. A cada 5s, o Semblante Espiritual cura os aliados em um raio de 1 casa(s) em 8% da Vida perdida deles.",
+   "Estrela do Show": "Recebe um Campeão não Tanque de custo 1 e 2 Estrela(s) e um Emblema de uma das características dele. No Estágio 3-1, recebe 6 cópias adicionais desse Campeão.",
+   "Estudo Paciente": "Depois do combate entre jogadores, recebe 2 de EXP se vencer ou 3 de EXP se perder.",
+   "Fila em Dupla": "Recebe 2 Campeões de custo 5 aleatórios e 2 cópias de um componente aleatório.",
+   "Forja Portátil": "Escolha 1 de 4 Artefatos. Artefatos são itens mais poderosos com um efeito único.",
+   "Fundação da Linha de Frente": "Recebe um Campeão Tanque de custo 1 e 2 Estrelas e um Emblema correspondente à classe dele.",
+   "Gerenciamento de Investidores": "Recebe 2 casas de Empresário adicionais. Empresários posicionados em casas de Empresário recebem 10% de Vida máxima e 50% a mais de bônus de casas. Em 4 rodadas, recebe uma Leona e 2 Campeões Prodígio.",
+   "Gerenciamento de Investidores+": "Recebe 2 casas de Empresário adicionais. Empresários posicionados em casas de Empresário recebem 10% de Vida máxima e 50% a mais de bônus de casas. Recebe uma Leona e 2 Campeões Prodígio.",
+   "Investimento++": "Recebe 45 de ouro. No início de cada rodada, recebe 1 atualização da Loja para cada 10 de ouro acima de 50 (máx.: 80 de ouro).",
+   "Legião de Três": "Recebe um Emblema aleatório. Seus Campeões de custo 3 e todos os aliados equipados com um Emblema recebem 150 de Vida e 12% de Velocidade de Ataque.",
+   "Milhares de Cortes": "Após 250 e 1000 ataques de unidades Aceleradas, recebe uma Bigorna de Item Completo e 12 de ouro. Recebe um Ziggs e uma Yunara.",
+   "Núcleo de Negócios": "Recebe 16 atualizações gratuitas da Loja imediatamente e 3 a cada rodada pelo resto da partida.",
+   "Oferta de Duplicador": "Recebe 3 Duplicadores de Campeão. Não é mais possível aprimorar Campeões para 3 Estrelas.",
+   "Pacote de Reforço": "Recebe o equivalente a 12 de ouro em Campeões aleatórios. (Pelo menos um de custo 3 garantido!)",
+   "Pacote de Reforço+": "Recebe o equivalente a 18 de ouro em Campeões aleatórios. (Pelo menos um de custo 4 garantido!)",
+   "Pacote de Reforço++": "Recebe o equivalente a 26 de ouro em Campeões aleatórios. (Pelo menos um de custo 5 garantido!)",
+   "Personalização Exclusiva": "Recebe um Baú de Item da Sorte, um Removedor Magnético e 7 de ouro.",
+   "Placa Solo": "Recebe uma Placa Gargolítica. Aliados com uma Placa Gargolítica receberão 17% de Vida máxima se estiverem sozinhos na fileira no começo do combate.",
+   "Presentes Adicionais": "Sempre que você abre um orbe de espólios, tem 35% de chance de receber um orbe de espólio cinza. Recebe 1 orbes de espólio cinza.",
+   "Projeto da Retaguarda": "Recebe um Campeão de custo 3 (exceto Tanques) e um Emblema que corresponda à classe dele.",
+   "Promoção de Cintos": "Recebe 4 Cintos do Gigante. Seus Cintos do Gigante concedem +85 de Vida adicional.",
+   "Promoção de Espadas": "Recebe 4 Espadas G.p.C. Suas Espadas G.p.C. concedem +4% de Velocidade de Ataque.",
+   "Promoção de Varinhas": "Recebe 4 Bastões Desnecessariamente Grandes. Seus Bastões Desnecessariamente Grandes concedem +5% de Velocidade de Ataque.",
+   "Raízes Alastradas": "Recebe um Emblema aleatório. Após 3 combates, recebe outro.",
+   "Raízes Alastradas+": "Recebe 2 Emblemas aleatórios e 2 de ouro.",
+   "Replicação": "Escolhe 1 entre 3 componentes. Pelas próximas 2 rodadas, recebe outra cópia do componente escolhido.",
+   "Reserva de Pandora": "No início de cada rodada, Campeões nos seus 3 espaços da reserva mais à direita se transformam em Campeões aleatórios com o mesmo custo. Recebe 1 de ouro.",
+   "Saco de Brindes Heroico": "Recebe 2 Duplicadores de Campeão Inferiores. Recebe 6 de ouro.",
+   "Saco de Brindes Heroico+": "Recebe 2 Duplicadores de Campeão Inferiores. Recebe 8 de ouro.",
+   "Saco de Brindes Heroico++": "Recebe 2 Duplicadores de Campeão Inferiores. Recebe 14 de ouro.",
+   "Saco de Brindes Recheado": "Recebe 3 componentes aleatórios, 2 de ouro e 1 Reforjador.",
+   "Salto Temporal": "Desabilita sua Loja pelas próximas 3 rodadas. Depois, recebe 32 de EXP.",
+   "Salva-vidas a Serviço": "Recebe um Renekton. O seu Renekton mais forte se torna um Lutador de Ataque que começa o combate pegando um solzinho, mas entra em ação quando um aliado estiver em perigo.",
+   "Setor de Troca": "Recebe uma atualização da Loja a cada rodada. Recebe 2 de ouro.",
+   "Tecendo Magia": "Recebe um componente aleatório de item. A cada 2200 de Mana que seus Campeões gastarem, concederá um componente adicional (máximo: 0/3).",
+   "Tesouros Enterrados III": "Agora e no início das próximas 6 rodadas, recebe um componente aleatório de item.",
+   "Treinamento de Guarda-costas": "Aliados recebem 15 de Armadura e Resistência Mágica, valor que aumenta em 2 por nível de jogador.",
+   "Três Passos à Frente": "Nas próximas 3x que você perder um combate entre jogadores, receberá um Campeão de custo 5 e 2 componentes.",
+   "Tudo que Brilha+": "Escolhe um Artefato que gera ouro. Recebe um Removedor Magnético e 4 de ouro.",
+   "Upando Solo": "Pelos próximos 5 combates, o tamanho da sua equipe será 1, mas o Campeão que você colocar em campo receberá um aumento gigantesco nos atributos. Recebe 1 de EXP a cada abate dele. Depois, recebe 2 componentes de item.",
+   "Vale a Espera II": "Recebe 2 cópias de um Campeão de custo 2 aleatório. Recebe outra cópia dele no início de cada rodada pelo resto da partida.",
+   "Abra o Caminho": "Recebe uma Espada G.p.C. Depois que seus Campeões causarem 65000 de Dano Físico, receberá mais 2.",
+   "Aliado do Protetor": "Recebe um Campeão aleatório de custo 2 imediatamente. Recebe o mesmo Campeão novamente sempre que sobe de nível.",
+   "Aprendiz de Conjurador": "Recebe uma Lágrima da Deusa. Após 3 combates entre jogadores, recebe um Bastão Desnecessariamente Grande.",
+   "Aprendiz de Tanque": "Recebe um Cinto do Gigante. Após 3 combates entre jogadores, recebe uma Capa Negatron.",
+   "Aulas de Boxe": "Sua equipe recebe 30 de Vida para cada aliado que começar o combate na fileira da frente.",
+   "Código de Trapaça": "Agora e no início de cada estágio, recebe um novo código de trapaça. Você receberá uma recompensa na primeira vez que executar a sequência exata de ações do código.",
+   "Compasso 3/4": "Recebe 3 de ouro, 3 de Vida de jogador e 3 atualizações imediatamente e um Campeão de custo 3 aleatório daqui a 4 rodadas.",
+   "Conexões Perdidas": "Recebe uma cópia de cada Campeão de custo 1.",
+   "Destino Prateado+": "Recebe um Aprimoramento Prata aleatório e 4 de ouro.",
+   "Destino Prateado++": "Recebe um Aprimoramento Prata aleatório e 7 de ouro.",
+   "Download de Conhecimento": "Recebe 20 de EXP.",
+   "Entrega de Campeão+": "Recebe 3 Campeões de custo 3. Após 6 rodadas, recebe mais 3.",
+   "Entrega de Campeão++": "Recebe 3 Campeões de custo 4. Após 6 rodadas, recebe mais 3.",
+   "Expedição": "No início de cada rodada, perde o Campeão no espaço mais à direita da sua reserva. Depois de perder o equivalente a 33 de ouro em Campeões dessa forma, recebe uma recompensa poderosa. Recebe um Campeão de custo 3 imediatamente.",
+   "Fabricante de Cintos": "Recebe 1 item completo aleatório criado a partir do Cinto do Gigante.",
+   "Fogo Concentrado": "Sua equipe recebe 10% de Dano de Ataque. A cada 5s, recebe mais 4%.",
+   "Início Rápido": "Recebe um Campeão aleatório de custo 2 e 2 Estrela(s) e 1 de ouro.",
+   "Jogada Levemente Mágica": "Joga um dado. Recebe recompensas com base no número obtido.",
+   "Lágrimas Abundantes": "Recebe uma Lágrima da Deusa. Depois que seus Campeões gastarem 7000 de Mana, receberá mais 2.",
+   "Quebrando Galhos+": "Recebe um Emblema aleatório e um Reforjador.",
+   "Quem Espera Sempre Alcança": "Recebe 5 atualizações imediatamente. A cada rodada, se você não tiver comprado nenhum Campeão na rodada passada, receberá 1 atualização gratuita.",
+   "Recursos de Ferro": "Recebe uma Bigorna de Componentes e 3 de ouro.",
+   "Runa de Crítico+": "Recebe 14 de ouro. Sua equipe recebe 1% de Chance de Acerto Crítico.",
+   "Saco de Brindes Pequeno": "Recebe 2 componente(s) de item aleatório(s).",
+   "Turnê Mundial": "A cada 7 combates entre jogadores, recebe uma Bigorna de Item Completo.",
+   "Vida Cotidiana": "Duas vezes por Estágio, recebe um Campeão aleatório. O custo dele aumenta a cada Estágio. Esse efeito termina após receber 1 Campeão de custo 5.",
+   "A União Faz a Força": "Recebe um Emblema de uma característica aleatória e uma Bigorna de Item Completo. Aliados com essa característica recebem 25% de Velocidade de Ataque.",
+   "Abraço Coletivo II": "Início do combate: aliados concedem 10 de Armadura e Resistência Mágica a outros aliados adjacentes. Esse efeito acumula.",
+   "Aço Áureo": "Recebe 2 Campeões de custo 5. Se você colocar pelo menos um Campeão de custo 5 em campo, seus Campeões de custo 1 a 4 receberão 8% de Durabilidade.",
+   "Armado e Generoso": "Recebe uma Pistola Laminar Hextec. A cura a aliados de suas Pistolas Laminares agora é concedida a um segundo alvo com 75% da eficácia.",
+   "Armadura Improvisada II": "Campeões sem itens equipados recebem 50 de Armadura e Resistência Mágica.",
+   "Ascensão": "Depois de 12s de combate, suas unidades recebem 35% de Amplificação de Dano.",
+   "Bando de Ladrões II+": "Recebe 2 unidade(s) de Luvas do Ladrão. Depois de 5 combates entre jogadores, recebe mais uma.",
+   "Bando de Ladrões II++": "Recebe 2 unidade(s) de Luvas do Ladrão. Depois de 3 combates entre jogadores, recebe mais uma.",
+   "Barganha Acirrada": "Não é possível escolher suas recompensas de carrossel. Recebe 6 de Vida de jogador adicional e 8 de ouro a cada rodada de carrossel.\nAo não escolher uma Recompensa de Carrossel, você recebe um Campeão não escolhido e o item que ele porta.",
+   "Batalha das Bandas": "Se você tiver 2 ou mais Bandas ativas, sua equipe receberá 18% de Dano de Ataque e de Poder de Habilidade.",
+   "Bênção Celestial II": "Sua equipe recebe 18% de Vampirismo Universal. A cura excedente é convertida em um Escudo (máximo de 400 de Vida).",
+   "Bênção Celestial III": "Sua equipe recebe 25% de Vampirismo Universal. A cura excedente é convertida em um Escudo (máximo de 1000 de Vida).",
+   "Caixa de Impulso": "Agora e no início dos próximos 2 Estágios, recebe um pacote de Campeões (pelo menos um holográfico garantido!).",
+   "Caixa de Pandora": "Campeões no seu tabuleiro se transformam permanentemente em Campeões aleatórios 1 tier mais alto (máx.: 5). Em seguida, reforja todos os seus itens, recebe um Aprimoramento Ouro aleatório e um item completo aleatório.",
+   "Cajado de Serafim": "Recebe um Cajado do Arcanjo. O Cajado do Arcanjo concede 2 de Regeneração de Mana adicional quando o usuário tem 110% ou mais de Poder de Habilidade.",
+   "Caminho da Guerra": "Recebe um Campeão de custo 2 e 2 Estrelas. Depois de causar 80 de dano a jogadores, recebe um baú de itens e Campeões de custo alto.",
+   "Capuzes Mais Mortais": "Recebe um Capuz da Morte de Rabadon. Capuzes da Morte de Rabadon concedem 1 de Regeneração de Mana e recebem permanentemente 1% de Poder de Habilidade sempre que o usuário consegue uma eliminação.",
+   "Carga Elétrica II": "A cada 4 ataques sofridos por um aliado, ele causa 55 - 110 de Dano Mágico (com base no Estágio atual) aos inimigos próximos (1s de Tempo de Recarga).",
+   "Código de Trapaça III": "Agora e no início de cada estágio, recebe um novo código de trapaça. Você receberá uma recompensa na primeira vez em que executar a sequência exata de ações do código.",
+   "Composição Máxima": "Recebe 10 atualizações gratuitas da Loja. Ao alcançar o nível 9, recebe 3 atualizações gratuitas da Loja e um Duplicador de Campeão.",
+   "Conexão Cibernética": "Seus Campeões com um item equipado recebem 100 de Vida e 2 de Regeneração de Mana. Recebe uma Lágrima da Deusa.",
+   "Construção de Companheiro": "O próximo Campeão de custo 1 que você comprar terá 3 Estrela(s). Recebe 2 de ouro.",
+   "Coração de Aço": "Recebe um Coração Inabalável. A cada 10s de combate a que o usuário sobrevive, Coração Inabalável recebe mais 18 de Vida máxima permanente.",
+   "Coroa de Acelerado": "Recebe um Emblema de Acelerado, um Capuz da Morte de Rabadon e um Bardo.",
+   "Coroa de Arcanista": "Recebe um Emblema de Arcanista, uma Manopla Adornada e um Swain.",
+   "Coroa de Dizimador": "Recebe um Emblema de Dizimador, uma Determinação Titânica e uma Camille.",
+   "Coroa de Hitmaker": "Recebe um Emblema de Hitmaker, um Gume do Infinito e uma Senna.",
+   "Coroa de Illbeats": "Recebe um Emblema de Illbeats, uma Lança de Shojin e um Draven.",
+   "Coroa de Jazz": "Recebe um Emblema de Jazz, um Semblante Espiritual e um Galio.",
+   "Coroa de Música Clássica": "Recebe um Emblema de Música Clássica, uma Placa Gargolítica e um Nasus.",
+   "Coroa de Rock": "Recebe um Emblema de Rock, uma Mão da Justiça e uma Camille.",
+   "Coroa do Amaldiçoado": "Recebe +2 de tamanho máximo da equipe, mas você sofre o dobro de dano de jogador ao perder um combate entre jogadores.",
+   "Coroa do Renegado": "Recebe um Emblema de Renegado, uma Mão da Justiça e uma Qiyana.",
+   "Coroa do True Damage": "Recebe um Emblema do True Damage, um Gume do Infinito e uma Senna.",
+   "Despertar da Alma": "Início do combate: sua equipe recebe 1,5% de Dano de Ataque e Poder de Habilidade por segundo por 10s. Com o máximo de acúmulos, causa 10% de Dano Verdadeiro adicional.",
+   "Destino Dourado+": "Recebe um Aprimoramento Ouro aleatório e 5 de ouro.",
+   "Destino Prismático": "Recebe um Aprimoramento Prismático aleatório e 2 de ouro.",
+   "Doces Deleites": "Recebe uma Bigorna de Artefato. Sua equipe recebe 16 de Vida por item equipado nos Campeões.",
+   "Dose Quádrupla": "Recebe um Campeão aleatório de custo 4. Para cada item equipado nesse Campeão, sua equipe recebe 100 de Vida.",
+   "Double Kill Veloz": "Recebe uma Lâmina da Fúria de Guinsoo. Quando 2 jogadores são eliminados, recebe 40 de ouro.",
+   "Dragão Dourado": "Recebe uma Carapaça do Manda-Chuva. Campeões com a Carapaça do Manda-Chuva ocupam +1 espaço na equipe, mas recebem 600 de Vida e 15% de Durabilidade.\nA Carapaça do Manda-Chuva concede ouro, além de poder de combate.",
+   "Dueto Estranho II": "Aliados que começam o combate isolados em duplas recebem 5% de Durabilidade e 8% de Amplificação de Dano.",
+   "Dueto Estranho III": "Aliados que começam o combate isolados em duplas recebem 8% de Durabilidade e 14% de Amplificação de Dano.",
+   "Empréstimo Avançado": "Recebe 24 de ouro. Seu próximo Aprimoramento é um tier menor.",
+   "Empréstimo Avançado+": "Recebe 33 de ouro. Seu próximo Aprimoramento será um tier menor.",
+   "Empurrão": "Recebe 3 de ouro. Após cada combate entre jogadores, caso não existam itens na sua reserva (fora os consumíveis), você recebe 2 de EXP.",
+   "Encrenca em Dobro": "Quando você colocar em campo exatamente 2 cópias de um Campeão, ambas ganharão 30% de Dano de Ataque e Poder de Habilidade, além de 30 de Armadura e Resistência Mágica. Ao aprimorar para 3 Estrelas, recebe uma cópia de 2 Estrelas.",
+   "Entrega Aérea de Campeão": "Recebe 3 Campeões de custo 2 agora e mais 3 depois de 5 rodadas. A cada entrega aérea, aumenta o intervalo entre rodadas e o número de Campeões em 1.",
+   "Época": "Agora e no início de todo Estágio, recebe 4 de EXP e 2 atualizações gratuitas.",
+   "Época+": "Agora e no início de todo Estágio, recebe 8 de EXP e 2 atualizações gratuitas.",
+   "Escada de Características": "Recebe um Emblema aleatório. Depois de colocar em campo 2 características não únicas em um combate entre jogadores, recebe uma recompensa. Em seguida, aumenta a quantidade de características necessárias e o tamanho da recompensa.",
+   "Escalamento de Fim de Jogo": "Recebe 2 de EXP no início de cada rodada de combate entre jogadores. Seus Campeões de custo 5 recebem 12% de Vida e 12% de Velocidade de Ataque.",
+   "Espresso": "Recebe um Arco Recurvo. Sua equipe recebe 10% de Velocidade de Ataque. Após 12s de combate, aumenta esse valor para 30%.",
+   "Esquema de Pirâmide": "Após lutar contra um jogador que não está no Esquema de Pirâmide, rouba 3 de ouro dele e concede uma cópia mais fraca deste Aprimoramento a ele.\nInício da rodada: recebe 1 de ouro para cada jogador no Esquema ou 10 de ouro se todos os jogadores estiverem no Esquema.",
+   "Essência de Escamaluz": "Recebe uma Lâmina do Apostador. Após 6 combates entre jogadores, recebe uma Carapaça do Manda-Chuva.",
+   "Festa de Aniversário": "Recebe um Campeão aleatório de custo 2 e 2 Estrela(s). No nível 6, recebe um componente de item aleatório. No nível 9, recebe um Campeão aleatório de custo 5 e 2 Estrela(s).",
+   "Flexível": "Recebe 1 Emblema aleatório. No início de todo Estágio, recebe um Emblema aleatório. Sua equipe recebe 18 de Vida para cada Emblema equipado.",
+   "Forja na Força": "Recebe 1 Artefato aleatório. Ao ficar com menos de 35 de Vida, recebe mais 1 Artefato(s) aleatório(s), 1 item(ns) completo(s) aleatório(s) e 3 componente(s) aleatório(s).",
+   "Forja Viva": "Recebe uma Bigorna de Artefato imediatamente e a cada 10 combates entre jogadores.",
+   "Forje uma Amizade": "O próximo Campeão de custo 1 que você comprar terá 3 Estrela(s). Recebe 5 de ouro.",
+   "Fortuna em Dose Quádrupla": "Abre uma Loja de Campeões de custo 4 e 2 Estrelas. Você só pode comprar 1. Recebe 16 de ouro.",
+   "Fundo de Garantia": "Recebe 22 de ouro. Seu valor de juros máximo aumenta para 10.",
+   "Ganhos de Capital II": "Armazena ouro equivalente aos juros recebidos. Em 3-3, recebe ouro equivalente a 125% do ouro armazenado. Recebe 3 de ouro imediatamente.",
+   "Gigante e Poderoso": "Sua equipe fica grande, recebendo 225 de Vida e 10% de Vida máxima.",
+   "Grande Solo": "Seus Biases do Heartsteel recebem 150% a mais de todos os efeitos do Heartsteel ativos. Recebe um Sett, um Kayn e um Ezreal.",
+   "Ilumine o Céu": "A cada 3s, os 3 inimigos com a Vida mais alta sofrem 5% da Vida máxima como Dano Mágico + 1% para cada Campeão Ionic Spark que você tiver em campo. Recebe 3 Campeões Ionic Spark.",
+   "Imortalizados no Teatro": "Os primeiros 3 aliados a morrer em cada combate viram estátuas. Quando as estátuas morrem, elas Cativam inimigos adjacentes por 4s. Recebe uma Katarina e uma Renata Glasc.",
+   "Implantes Cibernéticos": "Seus Campeões com um item equipado recebem 100 de Vida e 15% de Dano de Ataque. Recebe uma Espada G.p.C.",
+   "Investimento+": "Recebe 26 de ouro. No início de cada rodada, recebe 1 atualização da Loja para cada 10 de ouro acima de 50 (máx.: 80 de ouro).",
+   "Itens de Pandora II": "Início da rodada: os itens na sua reserva são trocados aleatoriamente por outros.\nRecebe 2 componentes aleatórios e 1 de ouro.",
+   "Itens de Pandora II+": "Início da rodada: os itens na sua reserva são trocados aleatoriamente por outros.\nRecebe 2 componentes aleatórios e 4 de ouro.",
+   "Itens de Pandora II++": "Início da rodada: os itens na sua reserva são trocados aleatoriamente por outros.\nRecebe 2 componentes aleatórios e 7 de ouro.",
+   "Itens de Pandora III": "Início da rodada: os itens na sua reserva são trocados aleatoriamente por outros.\nRecebe 1 item Radiante.",
+   "Lótus Adornada II": "Sua equipe recebe 25% de Chance de Acerto Crítico, 10% de Dano de Acerto Crítico e Precisão.\nPrecisão: o dano de habilidades pode causar Acerto Crítico. Precisão adicional concede 10% de Dano de Acerto Crítico.",
+   "Luvas da Sorte": "As Luvas do Ladrão sempre darão itens ideais aos seus Campeões. Recebe 2 Luvas do Pugilista e 4 de ouro.",
+   "Luvas da Sorte+": "As Luvas do Ladrão sempre darão itens ideais aos seus Campeões. Recebe 2 unidade(s) de Luvas do Pugilista agora e mais uma depois de 4 combates entre jogadores.",
+   "Maratona de Compras": "Ao subir de nível, recebe uma quantidade de atualizações da Loja equivalente ao seu nível +1. Recebe 7 de ouro.",
+   "Missão de Componente": "Recebe um componente aleatório e 1 de ouro. Nas próximas 7x que você vencer um combate entre jogadores, receberá um componente aleatório diferente. Depois disso, receberá 1 de ouro.",
+   "Mobilidade Crescente": "Comprar EXP custa 1 a menos. Recebe 2 de Vida e 2 atualizações da Loja sempre que sobe de nível.",
+   "Monção Monetária": "Recebe 7 de ouro imediatamente e a cada rodada pelo resto da partida.",
+   "Mostruário de Armadura": "Recebe um Boneco de Treinamento com Luvas do Ladrão que sempre concedem itens de Tanque.",
+   "NÃO PIVOTO": "Campeões que entram em combate contra jogadores não podem ir para a reserva nem ser vendidos. Seus Campeões recebem 1% de Vida e 1% de Dano de Ataque e Poder de Habilidade após o combate entre jogadores.",
+   "Nossos Corações se Alinharam": "Toda vez que Campeões Ionic Spark gastam coletivamente 650 de Mana, todos eles recebem um Escudo de 10% da Vida máxima por 6s. Recebe uma Elise, uma Yunara e uma Annie.",
+   "Novo Nível!": "Ao comprar pontos de EXP, você recebe mais 2. Recebe 10 imediatamente.",
+   "O Caos em Minhas Veias": "No início do combate, seus 2 Campeões K/DA mais fortes que não tenham 3 itens recebem um item recomendado temporário e 30 de Vida. Recebe uma Neeko e uma Lillia.",
+   "Orbes Curativos II": "Quando um inimigo morre, um aliado próximo se cura em 575 de Vida.",
+   "Otimização": "Recebe um Removedor de Item Dourado, 4 componentes aleatórios e 4 de ouro.",
+   "Panelinha": "No início de cada rodada, todos os aliados equipados com um item de Frigideira ou Espátula concedem 70 de Vida permanente ao Campeão mais próximo. Recebe uma Frigideira.",
+   "Pense Grande": "Nas primeiras 2x que você comprar um Campeão de custo 5 habilitável único, receberá um item recomendado para ele.",
+   "Pequeno Esquadrão": "Quando você colocar em campo 3 ou menos Campeões Heartsteel, os efeitos deles aumentarão em 125%. Recebe um Sett e um Ezreal.",
+   "Plot Armor": "Sua equipe recebe 10 de Armadura e Resistência Mágica. Quando a Vida fica abaixo de 50%, esse valor aumenta para 40 pelo resto do combate.",
+   "Portal de Zz'rot": "Recebe um Portal de Zz'Rot, um item que invoca uma grande Criatura do Vazio.",
+   "Presente de Aniversário": "Recebe um Campeão de 2 Estrelas e 1 de ouro sempre que sobe de nível. O custo do Campeão é seu nível menos 4 (máximo: custo 5).",
+   "Presentes Adicionais+": "Sempre que você abre um orbe de espólios, tem 35% de chance de receber um orbe de espólio cinza. Recebe 2 orbes de espólio cinza.",
+   "Presságio de Randuin": "Recebe um Presságio de Randuin, um item que concede 33 de Armadura e Resistência Mágica ao usuário e a aliados em um raio de 1 casa(s).",
+   "Proteção do Infinito": "Recebe 5 de ouro imediatamente. No Estágio 3-7, recebe uma Força do Infinito. Força do Infinito concede a aliados na mesma fileira um Escudo de 15% da Vida.",
+   "Relíquias Radiantes": "Escolha 1 entre 5 itens Radiantes. Recebe um Removedor Magnético.",
+   "Reviravolta": "Sua equipe recebe 4 de Vida e 0,4% de Velocidade de Ataque por ponto de Vida de jogador perdido.",
+   "Royalties": "Recebe uma Coroa de Estrategista e 2 de ouro. Recebe 2 de ouro a cada rodada pelo resto da partida.",
+   "Saco de Brindes do Urf": "Recebe 1 Espátula, 3 componentes aleatórios e 5 de ouro.",
+   "Sede de Riqueza": "Recebe 7 de ouro agora e, depois, 7 de ouro no início de cada Estágio. Coletar ouro aumenta o tamanho do seu Estrategista.",
+   "Sede de Riqueza+": "Recebe 13 de ouro agora e, depois, 7 de ouro no início de cada Estágio. Coletar ouro aumenta o tamanho do seu Estrategista.",
+   "Sempre Brilhando Intensamente": "Seus Campeões Ionic Spark recebem 5% de Dano de Ataque e Poder de Habilidade, valor que aumenta permanentemente em 1% a cada 50 presentes recebidos de fãs. Recebe uma Elise, uma Yunara e uma Annie.",
+   "Setor de Troca+": "Recebe uma atualização da Loja a cada rodada. Recebe 8 de ouro.",
+   "Show de Reencontro II": "Recebe o equivalente a 16 de ouro em Campeões que compartilham uma característica.",
+   "Sobrecarga Cognitiva": "Recebe 7 de ouro, 1 Campeão de custo 1 e 2 Estrela(s), 1 Campeão de custo 2, 2 Campeões de custo 3, 1 de EXP e 1 atualização(ões) da Loja.",
+   "Sorte do Protetor": "Recebe uma Bigorna de Componente ao alcançar os níveis 5, 6, 7 e 8.\nBigornas de Componente oferecem 4 escolhas.",
+   "Tesouro Desenterrado": "Após o combate entre jogadores, cada Campeão Pop Praiano único fortalecido por um instrumento Pop Praiano tem chance de encontrar espólios! Recebe um Taric, uma Zoe e um Renekton.",
+   "Tiara de Pop Praiano": "Recebe um Emblema de Pop Praiano, Luvas do Pugilista e uma Syndra.",
+   "Tiara de Renegado": "Receba um Emblema de Renegado, Luvas do Pugilista e uma Qiyana de 2 estrelas.",
+   "Tibbers! Não Dá pra Ver o Palco": "Recebe uma Annie e habilita o Tibbers. Sua Annie mais forte se torna uma Conjuradora Mágica que salta sobre o seu Tibbers mais forte no início do combate.",
+   "Toneladas de Atributos!": "Sua equipe recebe 44 de Vida, 4% de Dano de Ataque, 4% de Poder de Habilidade, 4 de Armadura, 4 de Resistência Mágica, 4% de Velocidade de Ataque e 4 de Mana.",
+   "URF": "Recebe uma Espátula. Os itens Espátula e Frigideira concedem 20% de Velocidade de Ataque e 3 de Regeneração de Mana.",
+   "Vale a Espera": "Recebe um Campeão aleatório de custo 1. Recebe outra cópia dele no início de cada rodada pelo resto da partida.",
+   "Verticalidade II": "Campeões recebem 2% de Dano de Ataque, 2% de Poder de Habilidade, 2 de Armadura e 2 de Resistência Mágica para cada aliado com quem compartilhem uma característica.",
+   "Verticalidade III": "Campeões recebem 3,5% de Dano de Ataque, 3,5% de Poder de Habilidade, 3 de Armadura e 3 de Resistência Mágica para cada aliado com quem compartilhem uma característica.",
+   "Viktória Arcana": "Após 8s de combate, atordoa a equipe inimiga por 1,5s. Isso se repete após 18s de combate.",
+   "Voo de Lutador II": "Seus Lutadores e Assassinos se movem mais rápido e recebem 18% de Velocidade de Ataque. Com menos de 50% de Vida, esses efeitos são dobrados.",
+   "A Torre": "Recebe um Boneco de Treinamento gigante. A cada 4s, ele eletrocuta os 3 inimigos mais próximos, causando 5% da Vida máxima como Dano Verdadeiro.",
+   "Aprendiz de Atirador": "Recebe um Arco Recurvo. Após 3 combates entre jogadores, recebe uma Espada G.p.C.",
+   "Aprendiz de Lutador": "Recebe Luvas do Pugilista. Após 3 combates entre jogadores, recebe uma Cota de Malha.",
+   "Arcos Reserva": "Recebe um Arco Recurvo. Depois que seus Campeões atacarem 1000x, receberá mais 2.",
+   "Ascensão Parcial": "Depois de 12s de combate, suas unidades recebem 20% de Amplificação de Dano.",
+   "Atributos em Dose Dupla": "Agora e a cada 5 rodadas, recebe 2 consumíveis que fortalecem atributos.",
+   "Bando de Ladrões": "Recebe 1 Luvas do Ladrão.",
+   "Caixa Misteriosa": "Recebe um Aprimoramento Ouro aleatório, mas perde 5 de ouro.",
+   "Cintos Adicionais": "Recebe um Cinto do Gigante. Depois que seus Campeões sofrerem 75000 de dano, receberá mais 2.",
+   "Colher de Prata": "Recebe 10 de EXP.",
+   "Compasso 4/4": "Recebe 4 de ouro, 4 de Vida de jogador e 4 atualizações imediatamente e um Campeão de custo 4 aleatório daqui a 4 rodadas.",
+   "Criação Engenhosa": "Sempre que constrói um item completo, recebe 2 atualizações.",
+   "Destino Prateado": "Recebe um Aprimoramento Prata aleatório e 2 de ouro.",
+   "Dueto Estranho": "Aliados que começam o combate isolados em duplas recebem 3% de Durabilidade e 5% de Amplificação de Dano.",
+   "Ele é Elétrico": "Recebe um Kennen. O seu Kennen mais forte se torna um Assassino Mágico que adiciona Dano Verdadeiro permanente à própria habilidade a cada abate.",
+   "Em Busca do Centro": "Seu Campeão que começar o combate no centro da fileira da frente receberá 15% de Amplificação de Dano e 25% de Vida máxima.",
+   "Entrega de Campeão": "Recebe 3 Campeões de custo 2. Após 6 rodadas, recebe mais 3.",
+   "Especialista em Fim de Jogo": "Ao alcançar o nível 9, recebe 27 de ouro.",
+   "Foco no Futuro": "Seu Estrategista perde 20 de Vida, mas, depois de 5 combates entre jogadores, recebe 3 Campeões de custo 4 e 5 de ouro.",
+   "Forja Latente": "Recebe uma Bigorna de Artefato depois de 8 combates entre jogadores.",
+   "Jovens, Selvagens e Livres": "Você sempre pode se mover livremente durante carrosséis. Recebe 5 de ouro.",
+   "Mantendo o Andamento": "Após vencer um combate entre jogadores, recebe uma atualização da Loja grátis.",
+   "Pacote de Cogumelos II": "Recebe 11 cogumelos que concedem 1 atualização, 2 de EXP ou 3 de Vida de Estrategista.\nCogumelos têm uma pequena chance de serem GIGANTES e concederem o dobro de espólios.",
+   "Poder Aprimorado": "Seu próximo Aprimoramento será um tier maior.",
+   "Porradão 2000": "Recebe um Sett. O seu Sett mais forte se torna um Lutador de Ataque, com um soco capaz de executar inimigos mandando-os pelos ares.",
+   "Recombobulador": "Campeões no seu tabuleiro se transformam permanentemente em Campeões aleatórios 1 tier mais alto (máx.: 5). Recebe 2 Removedores Magnéticos e 3 atualizações grátis.",
+   "Regicida": "Recebe 1 de ouro após vencer um combate entre jogadores. Se o inimigo tinha mais Vida que você, recebe 6 de ouro. Recebe 1 de ouro.",
+   "Sequência de Machadão": "Recebe um Olaf. O seu Olaf mais forte se torna um Atirador de ataque à distância com uma habilidade de alvo único que fica mais forte a cada conjuração.",
+   "Sequências Velozes": "Você recebe o dobro de progresso em sequências de vitórias e derrotas. Recebe 2 de ouro.",
+   "Show de Reencontro": "Recebe o equivalente a 10 de ouro em Campeões que compartilham uma característica.",
+   "Trabalho em Equipe": "Recebe um Duplicador de Campeão Inferior. Ganha mais um após 5 combates entre jogadores.\nEsse item permite que você copie um Campeão de custo 3 ou inferior.",
+   "Transformação em Boneco": "Perde todos os Campeões no seu tabuleiro e na sua reserva. Recebe um Boneco de Treinamento com 60% da Vida combinada deles. O Boneco recebe 1150 de Vida por Estágio. Recebe um Campeão aleatório de custo 2 e 2 Estrelas (exceto Tanques).",
+   "Um, Dois, Cinco!": "Recebe 1 componente aleatório, 2 de ouro e 1 Campeão aleatório de custo 5.",
+   "Voo de Lutador": "Seus Lutadores e Assassinos se movem mais rápido e recebem 10% de Velocidade de Ataque. Com menos de 50% de Vida, esses efeitos são dobrados.",
+   "Assinatura de Luxo": "Recebe um pacote com um Campeão de custo 5, um Campeão de custo 1 e 2 Estrelas e 5 de ouro.\nNo início dos próximos 2 Estágios, recebe o pacote novamente.",
+   "Atributos em Dose Dupla II": "Agora e a cada 5 rodadas, recebe 3 consumíveis que fortalecem atributos.",
+   "Boneco Sacrificial": "Recebe um Boneco de Treinamento com 60% de Durabilidade. Enquanto ele estiver vivo, todo o dano que seus Campeões sofreriam será redirecionado para ele.",
+   "Clonagem": "Após cada combate entre jogadores, recebe uma cópia de um Campeão aleatório em seu tabuleiro.\nSe você tiver menos de 3 Campeões únicos, poderá receber ouro em vez disso.",
+   "Coroa de Coreógrafo": "Recebe um Emblema de Coreógrafo, um Elmo Adaptativo e uma Syndra.",
+   "Coroa do Heartsteel": "Recebe um Emblema do Heartsteel, um Coração Inabalável e um K'Sante.",
+   "Coroa do Ionic Spark": "Recebe um Emblema do Ionic Spark, uma Capa Negatron e uma Elise.",
+   "Coroa do K/DA": "Recebe um Emblema do K/DA, um Bastão Desnecessariamente Grande e uma Neeko.",
+   "Coroa do Pentakill": "Recebe um Emblema do Pentakill, um Arco Recurvo e um Gnar.",
+   "Destino Dourado": "Recebe um Aprimoramento Ouro aleatório e 3 de ouro.",
+   "Emissário da Morte": "A cada 2 eliminações realizadas por Campeões Rock ou pelo Ídolo Infernal, ele recebe permanentemente 15 de Vida e 2% de Dano de Ataque e Poder de Habilidade. Recebe um Varus, um Olaf e uma Camille.",
+   "Estratégia de Investimento II": "Seus Campeões recebem 10 de Vida máxima permanente por juros obtidos. Seu máximo de juros aumenta em 2. Recebe 6 de ouro imediatamente.",
+   "Furto": "A cada rodada, recebe uma cópia de 1 Estrela do primeiro Campeão abatido por você no último combate. Na primeira vez que ganha o equivalente a 21 de ouro em Campeões dessa forma, recebe Luvas do Ladrão.",
+   "Jornada Empresarial": "Recebe um Emblema de Empresário e uma Leona. Quando Campeões recebem bônus de Empresário, há 50% de chance de obter 1 de ouro.\nApós coletar 35 de ouro através da característica Empresário, recebe um Dr. Mundo e uma Armadura de Warmog.",
+   "Jornada Empresarial+": "Recebe um Emblema de Empresário e uma Leona. Quando Campeões recebem bônus de Empresário, há 50% de chance de obter 1 de ouro.\nApós coletar 25 de ouro através da característica Empresário, recebe um Dr. Mundo e uma Armadura de Warmog.",
+   "Malandro Radiante": "Recebe Luvas do Ladrão Radiantes. Esse item equipa 2 itens Radiantes aleatórios a cada rodada.",
+   "Mente Vazia": "Caso não existam Campeões na sua reserva no fim do combate entre jogadores, você receberá 3 de EXP.",
+   "Monte um Amigo": "Recebe um Campeão aleatório de custo 1 e 3 Estrela(s). Recebe 9 de ouro.",
+   "O Ovo Dourado": "Recebe um ovo dourado que eclode em 11 rodadas e concede muitos espólios. Vencer um combate entre jogadores acelera o tempo de eclosão em uma rodada adicional.",
+   "Pinhata": "Recebe um Boneco de Treinamento com 3 Cintos do Gigante. Seus bonecos de treinamento concedem 1 de ouro a cada 700 de dano que sofrem.",
+   "Pista de Dança": "Ao vencer um combate, cada Campeão sobrevivente tem 5% de chance de conceder 1 de ouro. A chance aumenta em 15% para cada Coreógrafo que você tem em campo. Recebe 2 Coreógrafos.",
+   "Rock Sem Parar": "Campeões Rock recebem 10% de Dano de Ataque e de Poder de Habilidade. A cada 2s que o Ídolo Infernal viver, recebem 1% a mais. Recebe um Varus, um Olaf e uma Camille.",
+   "Se Liga": "Seus Campeões Jazz recebem 150% a mais de Vida e Amplificação de Dano da característica Jazz. Recebe um Lucian e um Galio.",
+   "Tempestade Crescente": "Seus Campeões Pentakill recebem 8 de Vida permanente toda vez que a característica Pentakill executa um inimigo. Recebe um Olaf, um Gnar e um Karthus.",
+   "Tiara de Acelerado": "Recebe um Emblema de Acelerado, um Arco Recurvo e um Bardo.",
+   "Tiara de Arcanista": "Recebe um Emblema de Arcanista, uma Lágrima da Deusa e um Swain.",
+   "Tiara de Coreógrafo": "Recebe um Emblema de Coreógrafo, um Cinto do Gigante e um Garen.",
+   "Tiara de Dizimador": "Recebe um Emblema de Dizimador, uma Cota de Malha e uma Briar.",
+   "Tiara de Hitmaker": "Recebe um Emblema de Hitmaker, uma Espada G.p.C. e uma Senna.",
+   "Tiara de Illbeats": "Recebe um Emblema de Illbeats, uma Lágrima da Deusa e um Draven.",
+   "Tiara de Jazz": "Recebe um Emblema de Jazz, um Arco Recurvo e um Bardo.",
+   "Tiara de Música Clássica": "Recebe um Emblema de Música Clássica, uma Lágrima da Deusa e uma Renata de 2 Estrelas.",
+   "Tiara de Rock": "Recebe um Emblema de Rock, um Bastão Desnecessariamente Grande e um Swain.",
+   "Tiara do Heartsteel": "Recebe um Emblema do Heartsteel, Luvas do Pugilista e um K'Sante.",
+   "Tiara do Ionic Spark": "Recebe um Emblema do Ionic Spark, um Bastão Desnecessariamente Grande e uma Briar.",
+   "Tiara do K/DA": "Recebe um Emblema do K/DA, um Bastão Desnecessariamente Grande e uma Kai'Sa.",
+   "Tiara do Pentakill": "Recebe um Emblema do Pentakill, uma Capa Negatron e um Viego.",
+   "Tiara do True Damage": "Recebe um Emblema do True Damage, um Cinto do Gigante e um Ekko.",
+   "Turnê Prismática do K/DA": "Recebe a Missão Prismática do K/DA, 3 Campeões K/DA, 2 Duplicadores Pequenos, um Duplicador de Campeão Inferior e 10 de ouro.\nChegue a 21 níveis de Estrela de Campeões K/DA!",
+   "Turnê Prismática do True Damage": "Recebe a Missão Prismática do True Damage, 3 Campeões True Damage, 3 componentes e 2 de ouro.\nObtenha a sequência certa de vitórias e derrotas com 5 True Damage ativos!",
+   "Turnê Prismática+ do K/DA": "Recebe a Missão Prismática do K/DA, 3 Campeões K/DA, 1 Duplicadores Pequenos, 1 Duplicadores de Campeão Inferiores e 6 atualizações grátis.\nChegue a 21 níveis de Estrela de Campeões K/DA!",
+   "Vigarista": "Você não ganha mais juros, mas recebe 3 de ouro no começo de cada rodada de combate entre jogadores. Recebe 3 de ouro imediatamente.\nJuros são o ouro extra que você ganha para cada 10 de ouro que economizar.",
+   "Corrosão": "Inimigos nas duas primeiras fileiras perdem 3 de Armadura e Resistência Mágica a cada 2s.",
+   "Dançando e Saltitando": "Recebe uma Lillia. Sua Lillia mais forte se torna uma Lutadora Mágica que saltita pelo tabuleiro e causa Dano Mágico cumulativo ao longo do tempo.",
+   "Jogada Anunciada": "Ajusta seu Combo de Vitórias para +4. Recebe 4 de ouro.",
+   "Marcas de Picada": "Recebe uma Elise. Sua Elise mais forte se torna uma Assassina Mágica com uma picada que ela reconjura contra inimigos com Vida baixa ao abater.",
+   "Um, Um, Dois, Dois, Três": "Recebe 2 Campeões de custo 1, 2 Campeões de custo 2 e 1 Campeão de custo 3.",
+   "A Jornada Imortal": "Recebe uma Xayah, uma Lança de Shojin e 10 de ouro.",
+   "Turnê Prismática do Heartsteel": "Recebe a Missão Prismática do Heartsteel, 3 Campeões Heartsteel, 1 Baú de Item da Sorte e 7 de ouro.\nCom Heartsteel (7) ativa, faça com que aliados Heartsteel causem dano, bloqueiem dano e curem Vida!",
+   "Turnê Prismática do Ionic Spark": "Recebe a Missão Prismática do Ionic Spark, 3 Campeões Ionic Spark, 1 Baú de Item da Sorte e 7 de ouro.\nCom Ionic Spark (7) ativa, colete autógrafos no Álbum ao longo de 10 rodadas e, depois, coloque 10 unidades Ionic Spark em campo!",
+   "Turnê Prismática do Pentakill": "Recebe a Missão Prismática do Pentakill, 3 Campeões Pentakill, um Baú de Item da Sorte e 7 de ouro.\nCom Pentakill (7) ativa, faça o Portador da Luz conseguir abates e alcance o nível 10!",
+   "Turnê Prismática+ do Heartsteel": "Recebe a Missão Prismática do Heartsteel, 3 Campeões Heartsteel, 3 componentes e 2 de ouro.\nCom Heartsteel (7) ativa, faça com que aliados Heartsteel causem dano, bloqueiem dano e curem Vida!",
+   "Turnê Prismática+ do Ionic Spark": "Recebe a Missão Prismática do Ionic Spark, 3 Campeãs Ionic Spark, 2 componentes e 10 de ouro.\nCom Ionic Spark (7) ativa, colete autógrafos no álbum ao longo de 10 rodadas e depois coloque 10 unidades Ionic Spark em campo!",
+   "Turnê Prismática+ do Pentakill": "Recebe a Missão Prismática do Pentakill, 3 Campeões Pentakill, 2 componentes e 10 de ouro.\nCom Pentakill (7) ativa, faça o Portador da Luz conseguir abates e alcance o nível 10!",
+   "Deleite de Componentes": "Em vez de cada componente, recebe uma Bigorna de Componentes com 4 escolhas, mais um componente aleatório.",
+   "Manter a União": "Suas unidades ganham Dano de Ataque e Poder de Habilidade por cada característica não única ativa na equipe.",
+   "Runa de Crítico": "Recebe 14 de ouro. Sua equipe recebe 1% de Chance de Acerto Crítico.",
+   "Sorte em Alta": "Recebe 12 de ouro e joga uma moeda. Se der cara, ganha 4 de ouro a mais.",
+   "Dados Viciados": "Rola um dado e ganha ouro igual ao resultado; depois joga uma moeda e ganha 1 de ouro se der cara.",
+   "Pacote de Cogumelos": "Recebe 6 cogumelos que dão 1 atualização, 2 de EXP ou 3 de Vida de Estrategista (pequena chance de virem gigantes e darem o dobro).",
+   "Taxa Cognitiva": "Recebe 8 de ouro e 1 de EXP.",
+   "Taxa Cognitiva+": "Recebe 12 de ouro e 3 de EXP.",
+   "Caixa Misteriosa+": "Recebe um Aprimoramento Ouro aleatório, mas perde 8 de ouro.",
+   "Caixa Misteriosa++": "Recebe um Aprimoramento Ouro aleatório, mas perde 14 de ouro.",
+   "Caixa Misteriosa II+": "Recebe um Aprimoramento Prismático aleatório, mas perde 12 de ouro.",
+   "Crescimento Explosivo": "Agora e no início das próximas 3 rodadas, recebe 7 de EXP.",
+   "Crescimento Explosivo+": "Agora e no início das próximas 3 rodadas, recebe 9 de EXP.",
+   "Toneladas de Atributos! II": "Sua equipe recebe Vida, Dano de Ataque, Poder de Habilidade, Armadura, Resistência Mágica, Velocidade de Ataque e Mana.",
+   "Bronze é Vida I": "Sua equipe recebe 2,5% de Amplificação de Dano para cada característica de tier Bronze.",
+   "Bronze é Vida II": "Amplificação de Dano, Armadura e Resistência Mágica para cada característica de tier Bronze.",
+   "Castigo": "Recebe 2 Mãos da Justiça; aliados que as equipam ganham Precisão e 15% de Chance de Acerto Crítico.",
+   "Conheça o Inimigo": "8% de Amplificação de Dano, que sobe pra 15% se você e o oponente tiverem alguma característica igual ativa.",
+   "Espera Recompensada": "Ao subir um Campeão pra 3 Estrelas pela primeira vez, ganha cópias dele a cada rodada. Também recebe um Duplicador de Campeão Inferior.",
+   "Graça de Desafiante": "No início do combate, aliados ganham 30% de Velocidade de Ataque por 4s; o bônus se renova a cada eliminação.",
+   "Monetização Maliciosa": "Recebe 6 de ouro. Pelas próximas 2 rodadas, Campeões inimigos dão 2 de ouro ao serem abatidos.",
+   "Acelerador Mecanizado": "Sua equipe recebe 12% de Velocidade de Ataque a cada 3s em combate.",
+   "Longo Prazo": "Você não ganha mais juros. Recebe 10 de ouro agora e 4 de EXP após cada combate entre jogadores.",
+   "Fabricante de Bastões": "Recebe 1 item completo aleatório criado a partir do Bastão Desnecessariamente Grande.",
+   "Fabricante de Espadas": "Recebe 1 item completo aleatório criado a partir da Espada G.p.C.",
+   "Canhão de Vidro": "Aliados que começam o combate na fileira de trás começam com 80% de Vida, mas recebem 16% de Amplificação de Dano.",
+   "Itens de Pandora": "Início da rodada: os itens na sua reserva são trocados aleatoriamente por outros.\nRecebe 1 componente aleatório.",
+   "Saco de Brindes": "Recebe 1 item completo aleatório.",
+   "Abraço em Grupo": "Início do combate: aliados concedem 7 de Armadura e Resistência Mágica a outros aliados adjacentes. Esse efeito acumula.",
+   "Armadura Improvisada": "Campeões sem itens equipados recebem 30 de Armadura e Resistência Mágica.",
+   "Bênção Celestial": "Sua equipe recebe 12% de Vampirismo Universal. A cura excedente é convertida em um Escudo (máximo de 200 de Vida).",
+   "Carga Elétrica": "A cada 4 ataques sofridos por um aliado, ele causa 25 – 80 de Dano Mágico (com base no Estágio atual) aos inimigos próximos (1s de Tempo de Recarga).",
+   "Ganhos de Capital": "Armazena ouro equivalente aos juros recebidos. Em 3-3, recebe ouro equivalente a 100% do ouro armazenado. Recebe 1 de ouro imediatamente.",
+   "Orbes Curativos": "Quando um inimigo morre, um aliado próximo se cura em 250 de Vida.",
+   "Serve para Algo": "Campeões sem itens têm 45% de chance de conceder 1 de ouro quando morrem.",
+   "Verticalidade": "Campeões recebem 1% de Dano de Ataque, 1% de Poder de Habilidade, 1,5 de Armadura e 1,5 de Resistência Mágica para cada aliado com quem compartilhem uma característica.",
+   "Sorte em Alta+": "Recebe 18 de ouro e joga uma moeda. Se der cara, ganha mais 6 de ouro.",
+   "Fabricante de Bastões II": "Recebe 1 item completo aleatório criado a partir do Bastão Desnecessariamente Grande agora e mais um daqui a 1 rodada.",
+   "Fabricante de Espadas II": "Recebe 1 item completo aleatório criado a partir da Espada G.p.C. agora e mais um daqui a 1 rodada.",
+   "Lótus Adornada": "Sua equipe recebe 15% de Chance de Acerto Crítico e Precisão.\nPrecisão: o dano de habilidades pode causar Acerto Crítico. Precisão adicional concede 10% de Dano de Acerto Crítico.",
+   "Chora, me Liga": "Recebe uma Lágrima da Deusa. Sua equipe recebe 1 de Regeneração de Mana. Após 12s em combate, aumenta esse valor para 3.",
+   "Sou Eu, Meu Bem!": "Recebe uma casa de campeonato no canto inferior direito. O Campeão nela recebe 15% de Amplificação de Dano e 15% de Velocidade de Ataque, além de conceder 1 de ouro a cada 5 eliminações.",
+   "Fabricante de Cintos II": "Recebe 1 item completo aleatório criado a partir do Cinto do Gigante imediatamente e mais um daqui a 1 rodada.",
+   "Estratégia de Investimento": "Seus Campeões recebem 8 de Vida máxima permanente por juros obtidos. Recebe 3 de ouro imediatamente.",
+   "Download de Conhecimento II": "Recebe 30 de EXP.",
+   "O Peso em Valor": "Na primeira vez que você aprimora um Campeão para 3 Estrelas, recebe uma cópia dele a cada rodada pelo resto da partida. Alcançar 3 Estrelas com o mesmo Campeão novamente concede cópias adicionais. Recebe um Duplicador de Campeão Inferior.",
+   "Lâminas Mais Mortais": "Recebe uma Lâmina Mortal. Lâminas Mortais recebem permanentemente 1% de Dano de Ataque sempre que o usuário consegue uma eliminação.",
+   "Bando de Ladrões II": "Recebe 2 unidade(s) de Luvas do Ladrão. Depois de 5 combates entre jogadores, recebe mais uma."
+  },
+  "icones": {
+   "Árvore de Características": "DA_TheTraitTree.png",
+   "Árvore de Características+": "DA_TheTraitTreePlus.png",
+   "Atualização Épica": "DA_EpicRolldown.png",
+   "Bilhete Prismático": "DA_PrismaticTicket.png",
+   "Ciência Louca": "DA_MadScience.png",
+   "Covil do Barão": "DA_BaronsLair.png",
+   "Derrota Planejada": "DA_CalculatedLoss.png",
+   "Dor em Paixão": "DA_TrueDamage19_PainIntoPassion.png",
+   "Jogada Mágica": "DA_MagicRoll.png",
+   "Mudança nos Graves II": "DA_TheDropGold.png",
+   "Posição Mantida": "DA_HoldTheLine.png",
+   "Proteção Prometida": "DA_PromisedProtection.png",
+   "Rainha dos Falsetes": "DA_KDA19_StarPower.png",
+   "Tudo que Brilha": "DA_AllThatShimmers.png",
+   "Guardiões Gêmeos": "DA_TwinGuardians.png",
+   "Mudança nos Graves": "DA_TheDrop.png",
+   "Quebrando Galhos": "DA_BranchingOut.png",
+   "Troca Sem Fim": "DA_RollingForDays.png",
+   "Aposta em Ouro": "DA_GoldenGamble.png",
+   "Aposta em Ouro+": "DA_GoldenGamblePlus.png",
+   "Aposta em Ouro++": "DA_GoldenGamblePlusPlus.png",
+   "Aprendizados Iniciais": "DA_EarlyLearnings.png",
+   "Arauto de Zeke": "DA_ZekesHeraldAugment.png",
+   "atualização.exe": "DA_Glitterbomb19_RerollExe.png",
+   "Atualizações Sortudas": "DA_Renegade19_HighRolling.png",
+   "Bigornas Agrupadas": "DA_NestingAnvils.png",
+   "Bigornas Agrupadas+": "DA_NestingAnvilsPlus.png",
+   "Caixa Misteriosa II": "DA_VIPAccessII.png",
+   "Cálice do Poder": "DA_ChaliceOfPowerAugment.png",
+   "Canhão de Vidro II": "DA_GlassCannon_Gold.png",
+   "Chamado ao Caos": "DA_CallToChaos.png",
+   "Código de Trapaça II": "DA_CheatCodeGold.png",
+   "Coleção Rara": "DA_19_RareCollection.png",
+   "Confusão Mental": "DA_ClutteredMind.png",
+   "Coroa de Pop Praiano": "DA_19_OceanSongCrown.png",
+   "Cozinha do Estrategista": "DA_TacticiansKitchen.png",
+   "Desmanche": "DA_SalvageBin.png",
+   "Desmanche+": "DA_SalvageBinPlus.png",
+   "Destino Prismático+": "DA_PrismaticDestinyPlus.png",
+   "Distribuição de Efeitos": "DA_OneBuffTwoBuff.png",
+   "Empurrão+": "DA_SlamminPlus.png",
+   "Entra no Mosh": "DA_SubmitToThePit.png",
+   "Esperando o Inesperado": "DA_ExpectedUnexpectedness.png",
+   "Espírito de Redenção": "DA_SpiritOfRedemption.png",
+   "Estrela do Show": "DA_StarOfTheShow.png",
+   "Estudo Paciente": "DA_PatientStudy.png",
+   "Fila em Dupla": "DA_DuoQueue.png",
+   "Forja Portátil": "DA_PortableForge.png",
+   "Fundação da Linha de Frente": "DA_FrontlineFoundation.png",
+   "Gerenciamento de Investidores": "DA_Augment19_Manager_StakeholderMeeting.png",
+   "Gerenciamento de Investidores+": "DA_Augment19_Manager_StakeholderMeetingLate.png",
+   "Investimento++": "DA_InvestedPlusPlus.png",
+   "Legião de Três": "DA_LegionOfThrees.png",
+   "Milhares de Cortes": "DA_Swiftstriker19_DeathByAThousandCuts.png",
+   "Núcleo de Negócios": "DA_CommerceCore.png",
+   "Oferta de Duplicador": "DA_DuplicatorDeal.png",
+   "Pacote de Reforço": "DA_BoosterPack.png",
+   "Pacote de Reforço+": "DA_BoosterPackPlus.png",
+   "Pacote de Reforço++": "DA_BoosterPackPlusPlus.png",
+   "Personalização Exclusiva": "DA_ExclusiveCustomization.png",
+   "Placa Solo": "DA_SoloPlate.png",
+   "Presentes Adicionais": "DA_BonusGift.png",
+   "Projeto da Retaguarda": "DA_BacklineBlueprint.png",
+   "Promoção de Cintos": "DA_BeltOverflow.png",
+   "Promoção de Espadas": "DA_SwordOverflow.png",
+   "Promoção de Varinhas": "DA_WandOverflow.png",
+   "Raízes Alastradas": "DA_SpreadingRoots.png",
+   "Raízes Alastradas+": "DA_SpreadingRootsPlus.png",
+   "Replicação": "DA_Replication.png",
+   "Reserva de Pandora": "DA_PandorasBench.png",
+   "Saco de Brindes Heroico": "DA_HeroicGrabBag.png",
+   "Saco de Brindes Heroico+": "DA_HeroicGrabBagPlus.png",
+   "Saco de Brindes Heroico++": "DA_HeroicGrabBagPlusPlus.png",
+   "Saco de Brindes Recheado": "DA_BigGrabBag.png",
+   "Salto Temporal": "DA_TimeSkip.png",
+   "Salva-vidas a Serviço": "DA_Renekton19_HeroAugment.png",
+   "Setor de Troca": "DA_TradeSector.png",
+   "Tecendo Magia": "DA_WovenMagic.png",
+   "Tesouros Enterrados III": "DA_BuriedTreasuresIII.png",
+   "Treinamento de Guarda-costas": "DA_BodyguardTraining.png",
+   "Três Passos à Frente": "DA_ThreeStepsAhead.png",
+   "Upando Solo": "DA_SoloLeveling.png",
+   "Vale a Espera II": "DA_WorththeWaitII.png",
+   "Abra o Caminho": "DA_CarveAPath.png",
+   "Aliado do Protetor": "DA_CaretakersAlly.png",
+   "Aprendiz de Conjurador": "DA_CasterApprentice.png",
+   "Aprendiz de Tanque": "DA_TankApprentice.png",
+   "Aulas de Boxe": "DA_BoxingLessons.png",
+   "Código de Trapaça": "DA_CheatCode.png",
+   "Compasso 3/4": "DA_ThreeFourTime.png",
+   "Conexões Perdidas": "DA_MissedConnections.png",
+   "Destino Prateado+": "DA_SilverDestinyPlus.png",
+   "Destino Prateado++": "DA_SilverDestinyPlusPlus.png",
+   "Download de Conhecimento": "DA_KnowledgeDownload.png",
+   "Entrega de Campeão+": "DA_ChampDeliveryPlus.png",
+   "Entrega de Campeão++": "DA_ChampDeliveryPlusPlus.png",
+   "Expedição": "DA_Expedition.png",
+   "Fabricante de Cintos": "DA_BeltSmith1.png",
+   "Fogo Concentrado": "DA_FocusedFire.png",
+   "Início Rápido": "DA_KickStart.png",
+   "Jogada Levemente Mágica": "DA_SlightlyMagicRoll.png",
+   "Lágrimas Abundantes": "DA_FlowingTears.png",
+   "Quebrando Galhos+": "DA_BranchingOutPlus.png",
+   "Quem Espera Sempre Alcança": "DA_PatienceIsAVirtue.png",
+   "Recursos de Ferro": "DA_IronAssets.png",
+   "Runa de Crítico+": "DA_CritQuintessence.png",
+   "Saco de Brindes Pequeno": "DA_SmallGrabBag.png",
+   "Turnê Mundial": "DA_WorldTour.png",
+   "Vida Cotidiana": "DA_SliceOfLife.png",
+   "A União Faz a Força": "DA_WeStickTogether.png",
+   "Abraço Coletivo II": "DA_GroupHugII.png",
+   "Aço Áureo": "DA_GildedSteel.png",
+   "Armado e Generoso": "DA_ArmedAndGenerous.png",
+   "Armadura Improvisada II": "DA_MakeshiftArmorII.png",
+   "Ascensão": "DA_Ascension.png",
+   "Bando de Ladrões II+": "DA_BandOfThievesIIPlus.png",
+   "Bando de Ladrões II++": "DA_BandOfThievesIIPlusPlus.png",
+   "Barganha Acirrada": "DA_HardBargain.png",
+   "Batalha das Bandas": "DA_BattleOfTheBands.png",
+   "Bênção Celestial II": "DA_CelestialBlessingII.png",
+   "Bênção Celestial III": "DA_CelestialBlessingIII.png",
+   "Caixa de Impulso": "DA_BoosterBox.png",
+   "Caixa de Pandora": "DA_PandorasBox.png",
+   "Cajado de Serafim": "DA_SeraphimsStaff.png",
+   "Caminho da Guerra": "DA_Warpath.png",
+   "Capuzes Mais Mortais": "DA_DeadlierCaps.png",
+   "Carga Elétrica II": "DA_ElectrochargeII.png",
+   "Código de Trapaça III": "DA_CheatCodePrismatic.png",
+   "Composição Máxima": "DA_MaxBuild.png",
+   "Conexão Cibernética": "DA_CyberneticUplink_Gold.png",
+   "Construção de Companheiro": "DA_ConstructACompanion.png",
+   "Coração de Aço": "DA_HeartOfSteel.png",
+   "Coroa de Acelerado": "DA_19_SwiftstrikerCrown.png",
+   "Coroa de Arcanista": "DA_19_ArcanistCrown.png",
+   "Coroa de Dizimador": "DA_19_MosherCrown.png",
+   "Coroa de Hitmaker": "DA_19_HitmakerCrown.png",
+   "Coroa de Illbeats": "DA_19_IllBeatsCrown.png",
+   "Coroa de Jazz": "DA_19_JazzCrown.png",
+   "Coroa de Música Clássica": "DA_19_VirtuososCrown.png",
+   "Coroa de Rock": "DA_19_DemonVisionCrown.png",
+   "Coroa do Amaldiçoado": "DA_CursedCrown.png",
+   "Coroa do Renegado": "DA_19_RenegadeCrown.png",
+   "Coroa do True Damage": "DA_19_TrueDamageCrown.png",
+   "Despertar da Alma": "DA_SoulAwakening.png",
+   "Destino Dourado+": "DA_GoldDestinyPlus.png",
+   "Destino Prismático": "DA_PrismaticDestiny.png",
+   "Doces Deleites": "DA_SweetTreats.png",
+   "Dose Quádrupla": "DA_18_FOURcing.png",
+   "Double Kill Veloz": "DA_SpeedyDoubleKill.png",
+   "Dragão Dourado": "DA_TheGoldenDragon.png",
+   "Dueto Estranho II": "DA_DangerousDuetII.png",
+   "Dueto Estranho III": "DA_DangerousDuetIII.png",
+   "Empréstimo Avançado": "DA_AdvancedLoan.png",
+   "Empréstimo Avançado+": "DA_AdvancedLoanPlus.png",
+   "Empurrão": "DA_Slammin.png",
+   "Encrenca em Dobro": "DA_DoubleTrouble.png",
+   "Entrega Aérea de Campeão": "DA_ChampionAirdrop.png",
+   "Época": "DA_Epoch.png",
+   "Época+": "DA_EpochPlus.png",
+   "Escada de Características": "DA_TraitLadder.png",
+   "Escalamento de Fim de Jogo": "DA_LateGameScaling.png",
+   "Espresso": "DA_ThatsThatEspresso.png",
+   "Esquema de Pirâmide": "DA_19_PyramidScheme.png",
+   "Essência de Escamaluz": "DA_ShimmerscaleEssence.png",
+   "Festa de Aniversário": "DA_BirthdayReunion.png",
+   "Flexível": "DA_Flexible.png",
+   "Forja na Força": "DA_ForgedInStrength.png",
+   "Forja Viva": "DA_LivingForge.png",
+   "Forje uma Amizade": "DA_ForgeAFriend.png",
+   "Fortuna em Dose Quádrupla": "DA_GoodFOURtune.png",
+   "Fundo de Garantia": "DA_HedgeFund.png",
+   "Ganhos de Capital II": "DA_CapitalGainsII.png",
+   "Gigante e Poderoso": "DA_GiantAndMighty.png",
+   "Grande Solo": "DA_Augment19_Heartsteel_BigSolo.png",
+   "Ilumine o Céu": "DA_IonicSpark19_LightUpTheSky.png",
+   "Imortalizados no Teatro": "DA_Classical19_CombatAugment.png",
+   "Implantes Cibernéticos": "DA_CyberneticImplants_Gold.png",
+   "Investimento+": "DA_InvestedPlus.png",
+   "Itens de Pandora II": "DA_PandorasItemsIIMinus.png",
+   "Itens de Pandora II+": "DA_PandorasItemsIIPlus.png",
+   "Itens de Pandora II++": "DA_PandorasItemsIIPlusPlus.png",
+   "Itens de Pandora III": "DA_PandorasItemsIII.png",
+   "Lótus Adornada II": "DA_JeweledLotus_II.png",
+   "Luvas da Sorte": "DA_LuckyGloves.png",
+   "Luvas da Sorte+": "DA_LuckyGlovesPlus.png",
+   "Maratona de Compras": "DA_ShoppingSpree.png",
+   "Missão de Componente": "DA_ComponentQuest.png",
+   "Mobilidade Crescente": "DA_UpwardMobility.png",
+   "Monção Monetária": "DA_MoneyMonsoon.png",
+   "Mostruário de Armadura": "DA_ArmorStand.png",
+   "NÃO PIVOTO": "DA_NoScoutNoPivot.png",
+   "Nossos Corações se Alinharam": "DA_IonicSpark19_OurHeartsAligned.png",
+   "Novo Nível!": "DA_LevelUp.png",
+   "O Caos em Minhas Veias": "DA_KDA19_RunningWild.png",
+   "Orbes Curativos II": "DA_HealingOrbsII.png",
+   "Otimização": "DA_Min_Max.png",
+   "Panelinha": "DA_CookingPot.png",
+   "Pense Grande": "DA_19_AimHigh.png",
+   "Pequeno Esquadrão": "DA_Augment19_Heartsteel_SmallSquad.png",
+   "Plot Armor": "DA_PlotArmor.png",
+   "Portal de Zz'rot": "DA_ZZRotAugment.png",
+   "Presente de Aniversário": "DA_BirthdayPresent.png",
+   "Presentes Adicionais+": "DA_BonusGiftPlus.png",
+   "Presságio de Randuin": "DA_RanduinsOmenAugment.png",
+   "Proteção do Infinito": "DA_InfinityProtection.png",
+   "Relíquias Radiantes": "DA_RadiantRelic.png",
+   "Reviravolta": "DA_ComebackStory.png",
+   "Royalties": "DA_Royalties.png",
+   "Saco de Brindes do Urf": "DA_UrfsGrabBag.png",
+   "Sede de Riqueza": "DA_MoneyHungry_NotBroken.png",
+   "Sede de Riqueza+": "DA_MoneyHungryPlus.png",
+   "Sempre Brilhando Intensamente": "DA_IonicSpark19_ForeverBurningBrighter.png",
+   "Setor de Troca+": "DA_TradeSectorPlus.png",
+   "Show de Reencontro II": "DA_ReunionShowII.png",
+   "Sobrecarga Cognitiva": "DA_CognitiveOverload.png",
+   "Sorte do Protetor": "DA_CaretakersFavor.png",
+   "Tesouro Desenterrado": "DA_Oceansong19_EconAugment.png",
+   "Tiara de Pop Praiano": "DA_19_OceanSongCirclet.png",
+   "Tiara de Renegado": "DA_19_RenegadeCirclet.png",
+   "Tibbers! Não Dá pra Ver o Palco": "DA_Annie19_HeroAugment.png",
+   "Toneladas de Atributos!": "DA_TonsOfStatsI.png",
+   "URF": "DA_URF.png",
+   "Vale a Espera": "DA_WorththeWait.png",
+   "Verticalidade II": "DA_VerticalityII.png",
+   "Verticalidade III": "DA_VerticalityIII.png",
+   "Viktória Arcana": "DA_ArcaneViktory.png",
+   "Voo de Lutador II": "DA_FighterFlightII.png",
+   "A Torre": "DA_TheTower.png",
+   "Aprendiz de Atirador": "DA_MarksmanApprentice.png",
+   "Aprendiz de Lutador": "DA_FighterApprentice.png",
+   "Arcos Reserva": "DA_BackupBows.png",
+   "Ascensão Parcial": "DA_PartialAscension.png",
+   "Atributos em Dose Dupla": "DA_StatsOnStats.png",
+   "Bando de Ladrões": "DA_BandOfThieves.png",
+   "Caixa Misteriosa": "DA_VIPAccess.png",
+   "Cintos Adicionais": "DA_ExtraBuckles.png",
+   "Colher de Prata": "DA_SilverSpoon.png",
+   "Compasso 4/4": "DA_FourFourTime.png",
+   "Criação Engenhosa": "DA_CraftedCrafting.png",
+   "Destino Prateado": "DA_SilverDestiny.png",
+   "Dueto Estranho": "DA_DangerousDuet.png",
+   "Ele é Elétrico": "DA_Kennen19_HeroAugment.png",
+   "Em Busca do Centro": "DA_FindYourCenter.png",
+   "Entrega de Campeão": "DA_ChampDelivery.png",
+   "Especialista em Fim de Jogo": "DA_LateGameSpecialist.png",
+   "Foco no Futuro": "DA_FutureFocused.png",
+   "Forja Latente": "DA_LatentForge.png",
+   "Jovens, Selvagens e Livres": "DA_YoungAndWildAndFree.png",
+   "Mantendo o Andamento": "DA_Steamroll.png",
+   "Pacote de Cogumelos II": "DA_BundleOShrooms.png",
+   "Poder Aprimorado": "DA_AugmentedPower.png",
+   "Porradão 2000": "DA_Sett19_HeroAugment.png",
+   "Recombobulador": "DA_Recombobulator.png",
+   "Regicida": "DA_Kingslayer.png",
+   "Sequência de Machadão": "DA_Olaf19_HeroAugment.png",
+   "Sequências Velozes": "DA_QuickStreaks.png",
+   "Show de Reencontro": "DA_ReunionShowI.png",
+   "Trabalho em Equipe": "DA_TeamBuilding.png",
+   "Transformação em Boneco": "DA_Dummify.png",
+   "Um, Dois, Cinco!": "DA_OneTwoFive.png",
+   "Voo de Lutador": "DA_FighterFlight.png",
+   "Assinatura de Luxo": "DA_LuxurySubscription.png",
+   "Atributos em Dose Dupla II": "DA_StatsOnStatsII.png",
+   "Boneco Sacrificial": "DA_Omelas.png",
+   "Clonagem": "DA_Cloning.png",
+   "Coroa de Coreógrafo": "DA_19_ChoreographerCrown.png",
+   "Coroa do Heartsteel": "DA_19_HeartsteelCrown.png",
+   "Coroa do Ionic Spark": "DA_19_IonicSparkCrown.png",
+   "Coroa do K/DA": "DA_19_KDACrown.png",
+   "Coroa do Pentakill": "DA_19_PentakillCrown.png",
+   "Destino Dourado": "DA_GoldDestiny.png",
+   "Emissário da Morte": "DA_DemonVision19_Deathbringer.png",
+   "Estratégia de Investimento II": "DA_InvestmentStrategy.png",
+   "Furto": "DA_Pilfer.png",
+   "Jornada Empresarial": "DA_Augment19_Manager_ManagementTrack.png",
+   "Jornada Empresarial+": "DA_Augment19_Manager_ManagementTrackPlus.png",
+   "Malandro Radiante": "DA_RadiantRascal.png",
+   "Mente Vazia": "DA_ClearMind.png",
+   "Monte um Amigo": "DA_BuildABud.png",
+   "O Ovo Dourado": "DA_GoldenEgg.png",
+   "Pinhata": "DA_Pinata.png",
+   "Pista de Dança": "DA_Choreographer19_DanceParty.png",
+   "Rock Sem Parar": "DA_DemonVision19_RockAllNite.png",
+   "Se Liga": "DA_Jazz19_DigOnThis.png",
+   "Tempestade Crescente": "DA_Pentakill19_GatheringStorm.png",
+   "Tiara de Acelerado": "DA_19_SwiftstrikerCirclet.png",
+   "Tiara de Arcanista": "DA_19_ArcanistCirclet.png",
+   "Tiara de Coreógrafo": "DA_19_ChoreographerCirclet.png",
+   "Tiara de Dizimador": "DA_19_MosherCirclet.png",
+   "Tiara de Hitmaker": "DA_19_HitmakerCirclet.png",
+   "Tiara de Illbeats": "DA_19_IllBeatsCirclet.png",
+   "Tiara de Jazz": "DA_19_JazzCirclet.png",
+   "Tiara de Música Clássica": "DA_19_VirtuososCirclet.png",
+   "Tiara de Rock": "DA_19_DemonVisionCirclet.png",
+   "Tiara do Heartsteel": "DA_19_HeartsteelCirclet.png",
+   "Tiara do Ionic Spark": "DA_19_IonicSparkCirclet.png",
+   "Tiara do K/DA": "DA_19_KDACirclet.png",
+   "Tiara do Pentakill": "DA_19_PentakillCirclet.png",
+   "Tiara do True Damage": "DA_19_TrueDamageCirclet.png",
+   "Turnê Prismática do K/DA": "DA_19_KDAPrismaticTour.png",
+   "Turnê Prismática do True Damage": "DA_19_TrueDamagePrismaticTour.png",
+   "Turnê Prismática+ do K/DA": "DA_19_KDAPrismaticTourPlus.png",
+   "Vigarista": "DA_Hustler.png",
+   "Corrosão": "DA_Corrosion.png",
+   "Dançando e Saltitando": "DA_Lillia19_HeroAugment.png",
+   "Jogada Anunciada": "DA_CalledShot.png",
+   "Marcas de Picada": "DA_Elise19_HeroAugment.png",
+   "Um, Um, Dois, Dois, Três": "DA_OneTwosThree.png",
+   "A Jornada Imortal": "DA_Heavenscale19_TheImmortalJourney.png",
+   "Turnê Prismática do Heartsteel": "DA_19_HeartsteelPrismaticTour.png",
+   "Turnê Prismática do Ionic Spark": "DA_19_IonicSparkPrismaticTour.png",
+   "Turnê Prismática do Pentakill": "DA_19_PentakillPrismaticTour.png",
+   "Turnê Prismática+ do Heartsteel": "DA_19_HeartsteelPrismaticTourPlus.png",
+   "Turnê Prismática+ do Ionic Spark": "DA_19_IonicSparkPrismaticTourPlus.png",
+   "Turnê Prismática+ do Pentakill": "DA_19_PentakillPrismaticTourPlus.png",
+   "Sorte em Alta": "DA_FeelingLucky.png",
+   "Tudo que Brilha+": "DA_AllThatShimmers+.png",
+   "Fabricante de Bastões": "DA_StaffSmith1.png",
+   "Fabricante de Espadas": "DA_SwordSmith1.png",
+   "Canhão de Vidro": "DA_GlassCannon_Silver.png",
+   "Itens de Pandora": "DA_PandorasItemsI.png",
+   "Saco de Brindes": "DA_ItemGrabBag.png",
+   "Abraço em Grupo": "DA_GroupHugI.png",
+   "Armadura Improvisada": "DA_MakeshiftArmorI.png",
+   "Bênção Celestial": "DA_CelestialBlessingI.png",
+   "Carga Elétrica": "DA_ElectrochargeI.png",
+   "Ganhos de Capital": "DA_CapitalGainsI.png",
+   "Orbes Curativos": "DA_HealingOrbsI.png",
+   "Serve para Algo": "DA_GoodForSomethingI.png",
+   "Verticalidade": "DA_VerticalityI.png",
+   "Sorte em Alta+": "DA_FeelingLucky.png",
+   "Fabricante de Bastões II": "DA_Staffsmith.png",
+   "Fabricante de Espadas II": "DA_Swordsmith.png",
+   "Lótus Adornada": "DA_JeweledLotus_I.png",
+   "Chora, me Liga": "DA_CryMeARiver.png",
+   "Sou Eu, Meu Bem!": "DA_ItsMeBaby.png",
+   "Fabricante de Cintos II": "DA_BeltSmith2.png",
+   "Estratégia de Investimento": "DA_InvestmentStrategyI.png",
+   "Download de Conhecimento II": "DA_GainGold.png",
+   "O Peso em Valor": "DA_18_WeightTheWorth.png",
+   "Lâminas Mais Mortais": "DA_DeadlierBlades.png",
+   "Bando de Ladrões II": "DA_BandOfThievesII.png"
+  }
+ },
+ "sinergias": {
+  "desc": {
+   "Arcanista": "A equipe ganha Poder de Habilidade; os Arcanistas ganham mais. Bônus maior em 2/4/6.",
+   "Guarda-costas": "Enquanto um Guarda-costas estiver vivo, a equipe ganha Armadura e Resistência Mágica; os Guarda-costas ganham mais.",
+   "Coreógrafo": "Aliados nas 2 fileiras da frente ganham Escudo; os de trás ganham Amplificação de Dano. Coreógrafos ganham o dobro.",
+   "Collab": "Causar ou levar dano várias vezes dá Dano de Ataque e Poder de Habilidade aos Collab, e pode dar cópias deles. Os campeões Collab mudam a cada partida.",
+   "Bis": "Quando a habilidade de um Bis lança um projétil, ele lança mais um, mais fraco (25% no 2 e 50% no 4).",
+   "Líder de Banda": "A equipe ganha Vida; os Líderes de Banda ganham mais, e o bônus aumenta depois que eles usam a habilidade.",
+   "Hitmaker": "Hitmakers ganham Dano de Ataque. Os que têm mais itens viram Big Shots e ganham ainda mais (1 Big Shot no 2, 2 no 4).",
+   "Colosso": "Colossos ganham Durabilidade, que aumenta conforme a Vida deles cai.",
+   "Empresário": "Você ganha uma casa de Holofote: quem começa o combate nela ganha AD e AP (3: + Mana; 4: + solta ouro).",
+   "Prodígio": "A equipe ganha Regeneração de Mana; os Prodígios ganham mais. No 5, o aliado com menos Vida se cura com o dano das habilidades deles.",
+   "Renegado": "Renegados ganham Chance e Dano de Acerto Crítico. No 5, também ganham Durabilidade.",
+   "Dizimador": "Dizimadores ganham Velocidade de Ataque e Onivampirismo, que aumentam quanto menos Vida eles têm.",
+   "Acelerado": "A equipe ganha Velocidade de Ataque; os Acelerados ganham mais a cada acúmulo.",
+   "Disparador Elusivo": "Ataques e habilidades ricocheteiam em outros inimigos (1/2/3 ricochetes no 2/3/4), cada um mais fraco.",
+   "8-bit": "Conta o dano da equipe (o da Miss Fortune vale triplo). Bater o recorde dá prêmio.",
+   "Pop Praiano": "Coloque instrumentos no tabuleiro que dão Velocidade de Ataque e Mana a quem estiver do lado (3: 1 instrumento; 5: 2; 7: brisa que cura e dá Mana).",
+   "Mestra das Batidas": "Rell monta com 50% de Vida e se cura; montada, a cada 3 ataques solta um golpe mágico em linha.",
+   "Boy Band": "Rakan ganha 2 clones que você posiciona, com metade da Vida dele e os mesmos itens.",
+   "Música Clássica": "Inimigos atingidos ficam Cativados. Dá Amplificação de Dano que cresce com o tempo (2: 8%; 4: 20% e rosas que curam; 6: 35% e chance de mandar o inimigo pro seu banco).",
+   "Compositor": "Instrumentos Místicos aparecem na loja e dão Poder de Habilidade. O Malzahar pode desbloquear o Barão Na'Shor.",
+   "Country": "Alistar fica forte, com muita Vida, e ganha Durabilidade no início do combate.",
+   "Discoteca": "A equipe se cura aos poucos; depois de várias habilidades, ativa a Febre da Discoteca (Velocidade de Ataque).",
+   "EDM": "Melhora as habilidades dos campeões EDM.",
+   "Emo": "Amumu ganha Armadura e Resistência Mágica se começar o combate sem aliados do lado.",
+   "Freestyle": "A passiva da Akali muda entre os dois lados do disco do True Damage.",
+   "Gótica": "O primeiro ataque da Zeri em cada combate rouba Dano de Ataque do inimigo.",
+   "Gu Feng": "Ganham atributos que crescem com o nível do jogador (2: AD/AP e resistências; 3: + Vida; 4: escolha de Pergaminho).",
+   "Heartsteel": "Dá bônus pra equipe conforme o número de membros; no 3 e no 5 você escolhe Preferências; no 7, bônus extra.",
+   "Hypador": "Os Hyperpop guardam Hype extra quando causam ou levam muito dano.",
+   "Hyperpop": "Dá Vida e Velocidade de Ataque e gera Hype depois do combate e a cada abate (2: 100 Vida/10% VA até 5: 350 Vida/33% VA).",
+   "Illbeats": "Distribua Decibéis num mixer pra escolher bônus de atributos que a equipe também recebe (2: 10; 3: 15; 4: 18).",
+   "Indie": "Seraphine coloca campeões aleatórios depois do combate e evolui conforme você junta 3 estrelas.",
+   "Estrela em Ascensão": "Seraphine coloca campeões aleatórios depois do combate e evolui conforme você junta 3 estrelas.",
+   "Superestrela": "Seraphine coloca campeões aleatórios depois do combate e evolui conforme você junta 3 estrelas.",
+   "Ionic Spark": "Fãs mandam presentes de tempos em tempos: Vida, cura, Velocidade de Ataque, AD/AP e, no topo, ouro e consumíveis.",
+   "Jazz": "Dá Vida e Amplificação de Dano para cada característica ativa na equipe (sem contar as únicas).",
+   "K/DA": "Músicas lançadas dão poderes que vão crescendo: menos custo de Mana, Escudo, Velocidade de Ataque, atordoamento e mais.",
+   "Mariachi": "Nidalee muda de forma conforme a Vida dela e quando usa a habilidade.",
+   "Coração Melódico": "A Gwen mais forte fica protegida pela Névoa e não pode ser alvo no começo do combate.",
+   "Banda de um Monstro Só": "Barão Na'Shor ocupa 2 casas, é imparável e rouba atributos dos inimigos depois de usar a habilidade.",
+   "Pentakill": "Dá AD e AP e executa inimigos com pouca Vida, que viram carniçais aliados (3: 15%; 5: 30%; 7: 35% e invoca a Donzela de Ferro).",
+   "Produtora": "Sona escolhe uma banda pra destacar e transforma AD e Velocidade de Ataque extras em Poder de Habilidade.",
+   "R&B": "Reduz o dano recebido de habilidades (1: 6%); no 2, liga a alma de Mel e Rell, que se curam.",
+   "Magnata das Gravações": "Dá Contratos de Gravação que fortalecem os campeões contratados.",
+   "Rock": "Invoca o Ídolo Infernal, que cura e solta rajadas com base no dano dos Rock (3: invoca; 5: rajada grande; 7: raios).",
+   "Synthwave": "Com 35% de Vida, ganha um Escudo baseado na cura recebida no combate.",
+   "Dançarino de Tango": "Twisted Fate faz dupla com um aliado, que ganha Velocidade de Ataque e causa queimadura e ferida.",
+   "True Damage": "Lado A: dano verdadeiro extra (3: 18%; 5: 30%). Lado B: gera Bling (economia), cura e EXP.",
+   "Abençoada pelo Vento": "O tornado da Janna arremessa os inimigos pro alto no início do combate.",
+   "Instrumento Místico": "Instrumentos que aparecem na loja com o Compositor e dão Poder de Habilidade."
+  },
+  "icones": {
+   "Freestyle": "DA_Akali_TrueDamage19_UniqueTrait.png",
+   "Country": "DA_Alistar19_UniqueTrait.png",
+   "Emo": "DA_Amumu19_UniqueTrait.png",
+   "Arcanista": "DA_Arcanist19.png",
+   "Banda de um Monstro Só": "DA_BaronNashor19_UniqueTrait.png",
+   "Guarda-costas": "DA_Bodyguard19.png",
+   "Coreógrafo": "DA_Choreographer19.png",
+   "Collab": "DA_Collab19.png",
+   "Rock": "DA_DemonVision19.png",
+   "Magnata das Gravações": "DA_DrMundo19_UniqueTrait.png",
+   "EDM": "DA_EDM19.png",
+   "Bis": "DA_Encore19.png",
+   "Líder de Banda": "DA_Frontman19.png",
+   "Synthwave": "DA_Garen19_UniqueTrait.png",
+   "Hyperpop": "DA_GlitterBomb19.png",
+   "Coração Melódico": "DA_Gwen19_UniqueTrait.png",
+   "Heartsteel": "DA_Heartsteel19.png",
+   "Gu Feng": "DA_Heavenscale19.png",
+   "Hitmaker": "DA_Hitmaker19.png",
+   "Illbeats": "DA_Illbeats19.png",
+   "Ionic Spark": "DA_IonicSpark19.png",
+   "Abençoada pelo Vento": "DA_Janna19_UniqueTrait.png",
+   "Jazz": "DA_Jazz19.png",
+   "Colosso": "DA_Juggernaut19.png",
+   "K/DA": "DA_KDA19.png",
+   "Compositor": "DA_Malzahar19_UniqueTrait.png",
+   "Empresário": "DA_Manager19.png",
+   "8-bit": "DA_MissFortune19_UniqueTrait.png",
+   "Dizimador": "DA_Mosher19.png",
+   "Instrumento Místico": "DA_MysticInstrument19.png",
+   "Mariachi": "DA_Nidalee19_UniqueTrait.png",
+   "Discoteca": "DA_Nunu19_UniqueTrait.png",
+   "Pop Praiano": "DA_OceanSong19.png",
+   "Pentakill": "DA_Pentakill19.png",
+   "Prodígio": "DA_Prodigy19.png",
+   "Boy Band": "DA_Rakan19_UniqueTrait.png",
+   "Mestra das Batidas": "DA_Rell19_UniqueTrait.png",
+   "Renegado": "DA_Renegade19.png",
+   "R&B": "DA_RnB19.png",
+   "Indie": "DA_Seraphine19_IndieTrait.png",
+   "Estrela em Ascensão": "DA_Seraphine19_RisingStarTrait.png",
+   "Superestrela": "DA_Seraphine19_SuperstarTrait.png",
+   "Produtora": "DA_Sona19_UniqueTrait.png",
+   "Acelerado": "DA_Swiftstriker19.png",
+   "Hypador": "DA_Teemo19_UniqueTrait.png",
+   "Disparador Elusivo": "DA_Trickshot19.png",
+   "True Damage": "DA_TrueDamage19.png",
+   "Dançarino de Tango": "DA_TwistedFate19_UniqueTrait.png",
+   "Música Clássica": "DA_Virtuosos19.png",
+   "Gótica": "DA_Zeri19_UniqueTrait.png"
+  }
+ },
+ "campeoes_info": {
+  "Seraphine": {
+   "itens": [
+    "Morellonomicon",
+    "Lança de Shojin",
+    "Cajado do Vazio"
+   ],
+   "desbloqueio": "Atualize a loja 4 vezes antes do carrossel do Estágio 2."
+  },
+  "Jinx": {
+   "itens": [
+    "Lâmina da Fúria de Guinsoo",
+    "Gume do Infinito",
+    "Último Sussurro"
+   ],
+   "desbloqueio": "3 itens em um campeão Ionic Spark ou Hitmaker."
+  },
+  "Vayne": {
+   "itens": [
+    "Lâmina da Fúria de Guinsoo",
+    "Gume do Infinito",
+    "Fúria do Cráquem"
+   ],
+   "desbloqueio": "5 níveis de estrela diferentes de Rock ou Disparador Elusivo."
+  },
+  "Ahri": {
+   "itens": [
+    "Manopla Adornada",
+    "Capuz da Morte de Rabadon",
+    "Lança de Shojin"
+   ]
+  },
+  "Alune": {
+   "itens": [
+    "Morellonomicon",
+    "Lança de Shojin",
+    "Cajado do Vazio"
+   ],
+   "desbloqueio": "4 campeões diferentes Heartsteel ou Prodígios em campo."
+  },
+  "Thresh": {
+   "itens": [
+    "Stemmaguarda",
+    "Placa Gargolítica",
+    "Semblante Espiritual"
+   ],
+   "desbloqueio": "Inimigos passam 275s Cativados pela Música Clássica."
+  },
+  "Jhin": {
+   "itens": [
+    "Lâmina Mortal",
+    "Gume do Infinito",
+    "Último Sussurro"
+   ]
+  },
+  "Vladimir": {
+   "itens": [
+    "Morellonomicon",
+    "Efeito Azul",
+    "Elmo Adaptativo"
+   ],
+   "desbloqueio": "Só 1 campeão nas 2 fileiras da frente."
+  },
+  "Neeko": {
+   "itens": [
+    "Manopla Adornada",
+    "Lança de Shojin",
+    "Mangual do Guerreiro"
+   ]
+  },
+  "Akali (K/DA)": {
+   "itens": [
+    "Limiar da Noite",
+    "Mão da Justiça",
+    "Efeito Vermelho"
+   ],
+   "desbloqueio": "12 níveis de estrela diferentes de K/DA, sem a Akali True Damage liberada."
+  },
+  "Mel": {
+   "itens": [
+    "Morellonomicon",
+    "Lança de Shojin",
+    "Cajado do Vazio"
+   ]
+  },
+  "Ziggs": {
+   "itens": [
+    "Lâmina da Fúria de Guinsoo",
+    "Manopla Adornada",
+    "Mangual do Guerreiro"
+   ]
+  },
+  "Teemo": {
+   "itens": [
+    "Manopla Adornada",
+    "Lança de Shojin",
+    "Mangual do Guerreiro"
+   ],
+   "desbloqueio": "Junte 900 de Hype do Hyperpop."
+  },
+  "Yuumi": {
+   "itens": [
+    "Efeito Azul",
+    "Manopla Adornada",
+    "Mangual do Guerreiro"
+   ]
+  },
+  "Zac": {
+   "itens": [
+    "Stemmaguarda",
+    "Placa Gargolítica",
+    "Semblante Espiritual"
+   ],
+   "desbloqueio": "5 campeões diferentes Pop Praiano ou Colossos em campo."
+  },
+  "Graves": {
+   "itens": [
+    "Mão da Justiça",
+    "Sinal de Sterak",
+    "Mangual do Guerreiro"
+   ]
+  },
+  "Shyvana": {
+   "itens": [
+    "Placa Gargolítica",
+    "Semblante Espiritual",
+    "Armadura de Warmog"
+   ]
+  },
+  "Gwen": {
+   "itens": [
+    "Manopla Adornada",
+    "Mão da Justiça",
+    "Sedenta por Sangue"
+   ],
+   "desbloqueio": "Faça os fãs do Ionic Spark aclamarem 250 vezes."
+  },
+  "Yorick": {
+   "itens": [
+    "Placa Gargolítica",
+    "Semblante Espiritual",
+    "Armadura de Warmog"
+   ]
+  },
+  "Garen": {
+   "itens": [
+    "Placa Gargolítica",
+    "Sinal de Sterak",
+    "Armadura de Warmog"
+   ]
+  },
+  "Locke": {
+   "itens": [
+    "Limiar da Noite",
+    "Mão da Justiça",
+    "Manopla Adornada"
+   ]
+  },
+  "Taliyah": {
+   "itens": [
+    "Manopla Adornada",
+    "Capuz da Morte de Rabadon",
+    "Lança de Shojin"
+   ],
+   "desbloqueio": "Um campeão de cada custo (1 a 5) começando o combate em casas de Pop Praiano."
+  },
+  "Dr. Mundo": {
+   "itens": [
+    "Placa Gargolítica",
+    "Semblante Espiritual",
+    "Armadura de Warmog"
+   ]
+  },
+  "Vi": {
+   "itens": [
+    "Sedenta por Sangue",
+    "Sinal de Sterak",
+    "Determinação Titânica"
+   ]
+  },
+  "Zeri": {
+   "itens": [
+    "Gume do Infinito",
+    "Último Sussurro",
+    "Lança de Shojin"
+   ]
+  },
+  "Leona": {
+   "itens": [
+    "Placa Gargolítica",
+    "Juramento do Protetor",
+    "Armadura de Warmog"
+   ]
+  },
+  "Pyke": {
+   "itens": [
+    "Limiar da Noite",
+    "Mão da Justiça",
+    "Gume do Infinito"
+   ],
+   "desbloqueio": "Termine um combate com 85 de ouro ou mais."
+  },
+  "Kayle": {
+   "itens": [
+    "Lâmina da Fúria de Guinsoo",
+    "Manopla Adornada",
+    "Cajado do Vazio"
+   ],
+   "desbloqueio": "4 campeões diferentes Pentakill ou Acelerados em campo."
+  },
+  "Mordekaiser": {
+   "itens": [
+    "Sedenta por Sangue",
+    "Limiar da Noite",
+    "Lâmina da Fúria de Guinsoo"
+   ],
+   "desbloqueio": "9 níveis de estrela diferentes de Pentakill."
+  },
+  "Viego": {
+   "itens": [
+    "Limiar da Noite",
+    "Mão da Justiça",
+    "Gume do Infinito"
+   ]
+  },
+  "Yone": {
+   "itens": [
+    "Limiar da Noite",
+    "Mão da Justiça",
+    "Gume do Infinito"
+   ]
+  },
+  "Aphelios": {
+   "itens": [
+    "Lâmina da Fúria de Guinsoo",
+    "Gume do Infinito",
+    "Último Sussurro"
+   ],
+   "desbloqueio": "Alune ou Yone de 2 estrelas."
+  },
+  "Ekko": {
+   "itens": [
+    "Stemmaguarda",
+    "Placa Gargolítica",
+    "Semblante Espiritual"
+   ]
+  },
+  "Malzahar": {
+   "itens": [
+    "Pistola Laminar Hextec",
+    "Manopla Adornada",
+    "Mangual do Guerreiro"
+   ]
+  },
+  "Jax": {
+   "itens": [
+    "Sedenta por Sangue",
+    "Lança de Shojin",
+    "Determinação Titânica"
+   ]
+  },
+  "Amumu": {
+   "itens": [
+    "Stemmaguarda",
+    "Placa Gargolítica",
+    "Armadura de Warmog"
+   ]
+  },
+  "Briar": {
+   "itens": [
+    "Sedenta por Sangue",
+    "Sinal de Sterak",
+    "Determinação Titânica"
+   ]
+  },
+  "Braum": {
+   "itens": [
+    "Placa Gargolítica",
+    "Coração Inabalável",
+    "Armadura de Warmog"
+   ]
+  },
+  "Kai'Sa": {
+   "itens": [
+    "Lâmina da Fúria de Guinsoo",
+    "Último Sussurro",
+    "Efeito Vermelho"
+   ]
+  },
+  "Draven": {
+   "itens": [
+    "Efeito Azul",
+    "Gume do Infinito",
+    "Mangual do Guerreiro"
+   ]
+  },
+  "Yasuo": {
+   "itens": [
+    "Sedenta por Sangue",
+    "Gume do Infinito",
+    "Sinal de Sterak"
+   ],
+   "desbloqueio": "6 níveis de estrela diferentes de True Damage ou Dizimadores."
+  },
+  "Senna": {
+   "itens": [
+    "Gume do Infinito",
+    "Último Sussurro",
+    "Lança de Shojin"
+   ]
+  },
+  "Akali (True Damage)": {
+   "itens": [
+    "Limiar da Noite",
+    "Mão da Justiça",
+    "Manopla Adornada"
+   ],
+   "desbloqueio": "Receba 320 de Ostentação do True Damage, sem a Akali K/DA liberada."
+  },
+  "Aurora": {
+   "itens": [
+    "Manopla Adornada",
+    "Lança de Shojin",
+    "Mangual do Guerreiro"
+   ]
+  },
+  "Xayah": {
+   "itens": [
+    "Gume do Infinito",
+    "Último Sussurro",
+    "Lança de Shojin"
+   ]
+  },
+  "Lee Sin": {
+   "itens": [
+    "Sedenta por Sangue",
+    "Sinal de Sterak",
+    "Limiar da Noite"
+   ],
+   "desbloqueio": "Cause 40 de dano a jogadores enquanto a Xayah estiver em campo."
+  },
+  "Janna": {
+   "itens": [
+    "Morellonomicon",
+    "Lança de Shojin",
+    "Manopla Adornada"
+   ],
+   "desbloqueio": "Receba 25 de juros enquanto a Xayah estiver em campo."
+  },
+  "Ashe": {
+   "itens": [
+    "Lâmina da Fúria de Guinsoo",
+    "Último Sussurro",
+    "Efeito Vermelho"
+   ],
+   "desbloqueio": "Um campeão Pop Praiano com 2 itens."
+  },
+  "Renekton": {
+   "itens": [
+    "Mão da Justiça",
+    "Gume do Infinito",
+    "Sinal de Sterak"
+   ]
+  },
+  "Bard": {
+   "itens": [
+    "Manopla Adornada",
+    "Dente de Na'Shor",
+    "Mangual do Guerreiro"
+   ]
+  },
+  "Smeech": {
+   "itens": [
+    "Sedenta por Sangue",
+    "Sinal de Sterak",
+    "Determinação Titânica"
+   ],
+   "desbloqueio": "Ative 9 ou mais características não únicas."
+  },
+  "Nasus": {
+   "itens": [
+    "Centelha Iônica",
+    "Capa de Fogo Solar",
+    "Armadura de Warmog"
+   ]
+  },
+  "Renata Glasc": {
+   "itens": [
+    "Cajado do Arcanjo",
+    "Efeito Azul",
+    "Pistola Laminar Hextec"
+   ]
+  },
+  "Gragas": {
+   "itens": [
+    "Stemmaguarda",
+    "Placa Gargolítica",
+    "Semblante Espiritual"
+   ]
+  },
+  "Qiyana": {
+   "itens": [
+    "Lâmina Mortal",
+    "Limiar da Noite",
+    "Mão da Justiça"
+   ]
+  },
+  "Evelynn": {
+   "itens": [
+    "Mão da Justiça",
+    "Manopla Adornada",
+    "Capuz da Morte de Rabadon"
+   ],
+   "desbloqueio": "3 campeões diferentes K/DA ou Renegados em campo."
+  },
+  "Lucian": {
+   "itens": [
+    "Último Sussurro",
+    "Efeito Vermelho",
+    "Lança de Shojin"
+   ]
+  },
+  "Ezreal": {
+   "itens": [
+    "Efeito Azul",
+    "Gume do Infinito",
+    "Mangual do Guerreiro"
+   ]
+  },
+  "Taric": {
+   "itens": [
+    "Stemmaguarda",
+    "Proteção Imutável",
+    "Juramento do Protetor"
+   ]
+  },
+  "Olaf": {
+   "itens": [
+    "Lâmina da Fúria de Guinsoo",
+    "Gume do Infinito",
+    "Fúria do Cráquem"
+   ]
+  },
+  "Karthus": {
+   "itens": [
+    "Manopla Adornada",
+    "Lança de Shojin",
+    "Mangual do Guerreiro"
+   ]
+  },
+  "Annie": {
+   "itens": [
+    "Stemmaguarda",
+    "Placa Gargolítica",
+    "Armadura de Warmog"
+   ]
+  },
+  "Lulu": {
+   "itens": [
+    "Cajado do Arcanjo",
+    "Efeito Azul",
+    "Lança de Shojin"
+   ],
+   "desbloqueio": "Faça seus campeões Hyperpop conjurarem 10 vezes com a característica ativa."
+  },
+  "Katarina": {
+   "itens": [
+    "Limiar da Noite",
+    "Mão da Justiça",
+    "Manopla Adornada"
+   ]
+  },
+  "Yunara": {
+   "itens": [
+    "Lâmina da Fúria de Guinsoo",
+    "Último Sussurro",
+    "Gume do Infinito"
+   ]
+  },
+  "Sett": {
+   "itens": [
+    "Mão da Justiça",
+    "Gume do Infinito",
+    "Mangual do Guerreiro"
+   ]
+  },
+  "Kobuko": {
+   "itens": [
+    "Stemmaguarda",
+    "Placa Gargolítica"
+   ],
+   "desbloqueio": "Ziggs de 2 estrelas com 1 item."
+  },
+  "Elise": {
+   "itens": [
+    "Manopla Adornada",
+    "Mangual do Guerreiro",
+    "Mão da Justiça"
+   ]
+  },
+  "Kayn": {
+   "itens": [
+    "Sinal de Sterak",
+    "Gume do Infinito",
+    "Mão da Justiça"
+   ]
+  },
+  "Lillia": {
+   "itens": [
+    "Determinação Titânica",
+    "Sedenta por Sangue",
+    "Cajado do Arcanjo"
+   ]
+  },
+  "Kennen": {
+   "itens": [
+    "Mangual do Guerreiro",
+    "Manopla Adornada",
+    "Mão da Justiça"
+   ]
+  },
+  "Gnar": {
+   "itens": [
+    "Lâmina da Fúria de Guinsoo",
+    "Gume do Infinito",
+    "Último Sussurro"
+   ]
+  },
+  "Zoe": {
+   "itens": [
+    "Manopla Adornada",
+    "Lança de Shojin",
+    "Capuz da Morte de Rabadon"
+   ]
+  },
+  "Samira": {
+   "itens": [
+    "Lâmina Mortal",
+    "Último Sussurro",
+    "Lança de Shojin"
+   ],
+   "desbloqueio": "2 itens em um campeão Música Clássica, Renegado ou Disparador Elusivo."
+  },
+  "Illaoi": {
+   "itens": [
+    "Placa Gargolítica",
+    "Semblante Espiritual",
+    "Juramento do Protetor"
+   ]
+  },
+  "Tristana": {
+   "itens": [
+    "Gume do Infinito",
+    "Lâmina Mortal",
+    "Lança de Shojin"
+   ],
+   "desbloqueio": "Consiga 5 abates com Hyperpop ativa."
+  },
+  "Galio": {
+   "itens": [
+    "Armadura de Warmog",
+    "Placa Gargolítica",
+    "Capa de Fogo Solar"
+   ]
+  },
+  "Syndra": {
+   "itens": [
+    "Capuz da Morte de Rabadon",
+    "Lança de Shojin",
+    "Manopla Adornada"
+   ]
+  },
+  "K'Sante": {
+   "itens": [
+    "Placa Gargolítica",
+    "Semblante Espiritual",
+    "Capa de Fogo Solar"
+   ]
+  },
+  "Swain": {
+   "itens": [
+    "Capa de Fogo Solar",
+    "Semblante Espiritual",
+    "Placa Gargolítica"
+   ]
+  },
+  "Tibbers": {
+   "itens": [
+    "Placa Gargolítica",
+    "Armadura de Warmog",
+    "Garra do Dragão"
+   ],
+   "desbloqueio": "Annie de 2 estrelas com 1 item."
+  },
+  "Wukong": {
+   "itens": [
+    "Placa Gargolítica",
+    "Armadura de Warmog",
+    "Semblante Espiritual"
+   ],
+   "desbloqueio": "Aliados causam 25.000 de dano enquanto a Xayah está em campo."
+  },
+  "Alistar": {
+   "itens": [
+    "Juramento do Protetor"
+   ],
+   "desbloqueio": "Uma Cota de Malha equipada em um Conjurador ou Atirador."
+  },
+  "Rell": {
+   "itens": [
+    "Armadura de Warmog",
+    "Placa Gargolítica"
+   ]
+  },
+  "Nidalee": {
+   "itens": [
+    "Mangual do Guerreiro",
+    "Manopla Adornada",
+    "Lança de Shojin"
+   ]
+  },
+  "Nunu & Willump": {
+   "itens": [
+    "Luvas do Ladrão",
+    "Elmo Adaptativo",
+    "Mangual do Guerreiro"
+   ]
+  },
+  "Twisted Fate": {
+   "itens": [
+    "Manopla Adornada",
+    "Lâmina da Fúria de Guinsoo",
+    "Pistola Laminar Hextec"
+   ]
+  },
+  "Miss Fortune": {
+   "itens": [
+    "Lâmina Mortal",
+    "Gume do Infinito",
+    "Lança de Shojin"
+   ]
+  },
+  "Rakan": {
+   "itens": [
+    "Luvas do Ladrão",
+    "Efeito Azul",
+    "Fúria do Cráquem"
+   ],
+   "desbloqueio": "Vença 4 combates seguidos no nível 8+ e perca 3 combates seguidos no nível 8+."
+  },
+  "Sona": {
+   "itens": [
+    "Capuz da Morte de Rabadon",
+    "Efeito Azul",
+    "Manopla Adornada"
+   ],
+   "desbloqueio": "Deixe campeões Collab inspirados 20 vezes em combates contra jogadores."
+  },
+  "Baron Nashor": {
+   "desbloqueio": "Junte os 5 instrumentos do Barão e cause 60.000 de dano com seu Malzahar mais forte.",
+   "itens": [
+    "Sedenta por Sangue",
+    "Mão da Justiça",
+    "Emblema de Prodígio"
+   ]
+  },
+  "Camille": {
+   "itens": [
+    "Luvas do Ladrão",
+    "Sedenta por Sangue",
+    "Mão da Justiça"
+   ]
+  },
+  "Lux": {
+   "itens": [
+    "Manopla Adornada",
+    "Mata-Gigantes",
+    "Luvas do Ladrão"
+   ]
+  },
+  "Varus": {
+   "itens": [
+    "Lança de Shojin",
+    "Gume do Infinito",
+    "Lâmina da Fúria de Guinsoo"
+   ]
+  }
+ },
+ "campeoes_info_fonte": "Itens: SeeMeta (mais usados no patch 19.1). Desbloqueio: SeeMeta (do cliente do jogo)."
 }
