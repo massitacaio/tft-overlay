@@ -123,6 +123,14 @@ class Overlay:
         except Exception:
             return 0
 
+    def version_name(self):
+        try:
+            with open(VERSION_FILE, encoding="utf-8") as f:
+                d = json.load(f)
+            return d.get("nome") or f"1.{int(d.get('versao', 0))}"
+        except Exception:
+            return "?"
+
     def manual_update(self):
         """Botão ⟳: procura atualização no GitHub agora."""
         if not UPDATE_URL:
@@ -146,7 +154,7 @@ class Overlay:
             local = self.local_version()
             if int(remote.get("versao", 0)) <= local:
                 if manual:
-                    self.update_msg = f"Você já está na versão mais nova (versão {local})."
+                    self.update_msg = f"Você já está na versão mais nova (versão {self.version_name()})."
                     self._msg_temp = True
                     self._update_ready = True
                 return
@@ -170,7 +178,7 @@ class Overlay:
                         code_changed = True
             with open(VERSION_FILE, "w", encoding="utf-8") as f:
                 json.dump(remote, f, ensure_ascii=False, indent=1)
-            v = remote.get("versao")
+            v = remote.get("nome") or f"1.{remote.get('versao')}"
             if code_changed:
                 self.update_msg = f"Atualizado pra versão {v}! Feche e abra o overlay de novo."
             else:
@@ -713,8 +721,8 @@ class Overlay:
              "eco": self.render_eco, "qual": self.render_qual, "aprim": self.render_aprim}[self.tab]()
             if self.tab in ("comp", "niveis", "posicao"):
                 n = len(self.data.get("comps", []))
-                self.label(f"Clique numa comp acima ou F9 pra trocar ({self.comp_idx + 1}/{n})    F8: esconder",
-                           fg=DIM, size=7, pady=(8, 0))
+                self.label(f"Clique numa comp acima ou F9 pra trocar ({self.comp_idx + 1}/{n})    F8: esconder"
+                           f"    v{self.version_name()}", fg=DIM, size=7, pady=(8, 0))
         self.root.update_idletasks()
         self.root.geometry(f"{WIDTH}x{self.root.winfo_reqheight()}")
 
@@ -976,16 +984,28 @@ class Overlay:
             self.label(desc.get("artefatos", ""), fg=DIM, size=7, pady=(0, 4))
             ag = tk.Frame(self.body, bg=BG)
             ag.pack(fill="x")
+            ag.columnconfigure(0, weight=1, uniform="art")
+            ag.columnconfigure(1, weight=1, uniform="art")
+            infos = self.data.get("descricoes", {})
             for i, n in enumerate(arts):
-                cell = tk.Frame(ag, bg=BG)
-                cell.grid(row=i // 2, column=i % 2, sticky="w", padx=(0, 6), pady=1)
+                cell = tk.Frame(ag, bg=BG2, cursor="question_arrow")
+                cell.grid(row=i // 2, column=i % 2, sticky="nwe", padx=1, pady=1)
                 img = self.icon("itens", n, 20)
+                parts = [cell]
                 if img:
-                    self.tip(tk.Label(cell, image=img, bg=BG), n)
-                    cell.winfo_children()[-1].pack(side="left", padx=(0, 3))
-                lb = tk.Label(cell, text=n, bg=BG, fg=SOFT, font=(FONT, 7))
-                lb.pack(side="left")
-                self.tip(lb, n)
+                    il = tk.Label(cell, image=img, bg=BG2)
+                    il.pack(side="left", padx=(3, 3), pady=2)
+                    parts.append(il)
+                txt = tk.Frame(cell, bg=BG2)
+                txt.pack(side="left", fill="x", expand=True, pady=1)
+                parts.append(txt)
+                lb = tk.Label(txt, text=n, bg=BG2, fg=FG, font=(FONT, 7, "bold"), anchor="w",
+                              justify="left", wraplength=140)
+                lb.pack(fill="x")
+                parts.append(lb)
+                for w in parts:
+                    self.tip(w, n)
+            self.label("Passe o mouse no artefato pra ver o que ele dá.", fg=DIM, size=7, pady=(4, 0))
             return
 
         has_emblem = has_tact = False

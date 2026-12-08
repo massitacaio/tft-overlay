@@ -5590,128 +5590,128 @@
    "atributos": ""
   },
   "Adagas Oscilantes": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Vel. de Ataque que acumula",
+   "efeito": "Artefato: Cada ataque dá +5% de Velocidade de Ataque (acumula). A cada 3 ataques, ganha também 2% de Dano de Ataque e Poder de Habilidade."
   },
   "Alvorada de Pratânia": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Imune a atordoamento",
+   "efeito": "Artefato: Os ataques atordoam o alvo por 0,8s, mas a Velocidade de Ataque fica travada em 0,5. Quem usa fica imune a atordoamento."
   },
   "Armaguarda da Caçadora": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "+20 Armadura/RM/PH por abate",
+   "efeito": "Artefato: Cada abate ou assistência dá +20 de Armadura, Resistência Mágica e Poder de Habilidade."
   },
   "Auronúcleo": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "-10 de Mana máxima",
+   "efeito": "Artefato: Reduz a Mana máxima em 10 e, a cada habilidade usada, mais 5% (mínimo de 15 de Mana). Ótimo pra quem usa a habilidade toda hora."
   },
   "Canhão Fumegante": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "+1 Alcance (+1 por abate)",
+   "efeito": "Artefato: Ganha 1 de alcance de ataque, e mais 1 a cada abate."
   },
   "Carapaça do Manda-Chuva": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Armadura, RM e Vida ao apanhar",
+   "efeito": "Artefato: Ao levar dano, ganha Armadura, Resistência Mágica e Vida (até 35 acúmulos). Cheio, solta ouro de vez em quando. Único: só 1 por campeão."
   },
   "Coletor de Ouro": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Executa com menos de 12%",
+   "efeito": "Artefato: Ataques e habilidades executam inimigos com menos de 12% da Vida máxima; cada execução tem 33% de chance de dar ouro. Único: só 1 por campeão."
   },
   "Desafio da Morte": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Armadura, DA, VA e Onivampirismo",
+   "efeito": "Artefato: 50% do dano que recebe é aplicado aos poucos em 4s e não pode matar. Único: só 1 por campeão."
   },
   "Esmagacascos": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "+400 Vida, DA e PH se sozinho",
+   "efeito": "Artefato: No início do combate, se não tiver aliado do lado, ganha Vida, Dano de Ataque e Poder de Habilidade."
   },
   "Faca de Statikk": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Raio a cada 3 ataques",
+   "efeito": "Artefato: A cada 3º ataque, causa dano mágico (15 + 35% do PH) em até 6 inimigos."
   },
   "Fishbones": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "+2 de Alcance",
+   "efeito": "Artefato: Os ataques vão em inimigos aleatórios em vez do mais próximo."
   },
   "Foco do Horizonte": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Raio ao atordoar",
+   "efeito": "Artefato: Ao atordoar um inimigo, um raio cai nele causando dano mágico igual a 30% da Vida máxima dele."
   },
   "Força do Infinito": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Um pouco de tudo",
+   "efeito": "Artefato: Dá Vida, Dano de Ataque, Poder de Habilidade, Armadura, Resistência Mágica e Velocidade de Ataque de uma vez (no set anterior: +300 Vida e +30 de cada)."
   },
   "Hidra Titânica": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Dano extra em área",
+   "efeito": "Artefato: Os ataques causam dano físico extra (2% da Vida máxima + 4% do DA) no alvo e nos inimigos do lado."
   },
   "Imbatível": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "+15% Vida, imune a atordoar",
+   "efeito": "Artefato: Fica bem mais lento pra andar, mas puxa o alvo atual pra perto dele."
   },
   "Insígnia do Lumescudo": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Escudo pro aliado mais fraco",
+   "efeito": "Artefato: A cada 3s, dá ao aliado com menos Vida um Escudo de 70% da Armadura + Resistência Mágica de quem usa, por 5s. Ao morrer, dá esse escudo a todos os aliados."
   },
   "Joia da Ruína": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Reduz Resist. Mágica",
+   "efeito": "Artefato: Cada dano mágico tira 3 de Resistência Mágica do alvo. Se o alvo já estiver com 0, ganha 4 de Mana."
   },
   "Limite da Razão": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Dano mágico extra e cura",
+   "efeito": "Artefato: Os ataques causam dano mágico extra e curam quem usa em 25% desse dano (aumenta com o estágio)."
   },
   "Luvinhas": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Velocidade de movimento",
+   "efeito": "Artefato: Encolhe quem usa: anda mais rápido e fica imune a lentidão, queimadura e ferida."
   },
   "Lâmina do Apostador": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Até +30% Vel. de Ataque",
+   "efeito": "Artefato: Ganha 1% de Velocidade de Ataque por ouro guardado (até 30 de ouro). Cada ataque tem 6% de chance de dar ouro. Único: só 1 por campeão."
   },
   "Machadinha Infernal": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Dano físico extra por Vida",
+   "efeito": "Artefato: Os ataques causam dano físico extra com base na Vida máxima. Quanto menos Vida, mais Velocidade de Ataque."
   },
   "Manazane": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "+110 Mana após 1ª habilidade",
+   "efeito": "Artefato: Depois de usar a habilidade pela primeira vez no combate, ganha 110 de Mana ao longo de 5s."
   },
   "Manopla do Vazio": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Explode ao morrer",
+   "efeito": "Artefato: No início do combate guarda 30% da Vida máxima (+2,5% por segundo). Ao morrer, solta isso como dano mágico dividido entre os inimigos a até 4 casas. Único: só 1 por campeão."
   },
   "Pacto Eterno": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Escudo e Mana com aliado",
+   "efeito": "Artefato: No início do combate faz um pacto com o aliado de mais Vida: ganha Mana quando ele usa a habilidade e dá escudo nele a cada 6s. Se ele morrer, ganha Regeneração de Mana e Poder de Habilidade."
   },
   "Paradoxo de Zhonya": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Invulnerável com 40% de Vida",
+   "efeito": "Artefato: Uma vez por combate, ao chegar em 40% de Vida, fica invulnerável e impossível de ser alvo por 3s. Único: só 1 por campeão."
   },
   "Perdição de Lich": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Dano mágico após habilidade",
+   "efeito": "Artefato: O primeiro ataque depois de usar a habilidade causa dano mágico extra (aumenta com o estágio)."
   },
   "Suco de Chapéu": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "+1% DA e PH por chapéu",
+   "efeito": "Artefato: Ganha um chapéu a cada abate ou assistência; cada chapéu dá 1% de Dano de Ataque e Poder de Habilidade. Ao morrer, perde 20% dos chapéus."
   },
   "Tormenta de Luden": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Dano mágico que transborda",
+   "efeito": "Artefato: O dano que sobra ao matar, mais 130, atinge os 2 inimigos mais próximos do alvo como dano mágico."
   },
   "Égide da Alvorada": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Rouba Armadura",
+   "efeito": "Artefato: A cada 2,5s rouba 3 de Armadura dos inimigos do lado e cura com base na Armadura de quem usa. Com a Égide do Crepúsculo junto, a cada 1,25s."
   },
   "Égide do Crepúsculo": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Rouba Resist. Mágica",
+   "efeito": "Artefato: A cada 2,5s rouba 3 de Resistência Mágica dos inimigos do lado e causa dano mágico com base na RM de quem usa. Com a Égide da Alvorada junto, a cada 1,25s."
   },
   "Ídolo Proibido": {
-   "efeito": "Artefato: não se monta. Vem de bigorna de artefato, aprimoramentos ou portais.",
-   "atributos": ""
+   "atributos": "Escudos viram Vida",
+   "efeito": "Artefato: Os escudos que recebe dão 40% do valor como Vida máxima em vez de escudo."
   }
  },
  "early_unidades": {
