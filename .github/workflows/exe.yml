@@ -1,0 +1,34 @@
+name: Gerar exe
+on:
+  push:
+    branches: [exe]
+    paths: ["build/**", ".github/workflows/exe.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyinstaller
+      - run: pyinstaller --onefile --windowed --noconfirm --icon build/icone.ico --name "TFT Overlay" build/launcher.py
+      - name: Teste rapido (abre e baixa os arquivos)
+        shell: pwsh
+        run: |
+          mkdir teste; copy "dist/TFT Overlay.exe" teste/
+          $p = Start-Process "teste/TFT Overlay.exe" -PassThru
+          Start-Sleep 25
+          Get-ChildItem teste
+          if ($p.HasExited) { "SAIU codigo $($p.ExitCode)" } else { "RODANDO OK"; Stop-Process $p }
+          if (!(Test-Path teste/tft_overlay.py)) { exit 1 }
+      - name: Publica o exe no branch exe-out
+        shell: bash
+        run: |
+          mkdir out && cp "dist/TFT Overlay.exe" out/
+          cd out && git init -q && git checkout -q -b exe-out
+          git add . && git -c user.name=bot -c user.email=bot@x commit -qm "exe gerado"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" exe-out
